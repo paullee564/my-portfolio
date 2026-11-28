@@ -1,311 +1,662 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T02:55:31.288462+00:00",
+  "generatedAt": "2026-11-28T03:17:49.595569+00:00",
   "title": "Design System: Paul Lee Portfolio",
   "extensions": {
     "colorMeta": {
+      "highlight": {
+        "role": "primary",
+        "displayName": "Highlighter Yellow",
+        "canonical": "#ffe14d",
+        "oklch": "oklch(90.9% 0.163 97.5)",
+        "tonalRamp": [
+          "#110b00",
+          "#2d2500",
+          "#4e4200",
+          "#706114",
+          "#968219",
+          "#bda523",
+          "#deca6b",
+          "#fef0ac"
+        ]
+      },
       "wood": {
         "role": "secondary",
         "displayName": "Walnut",
         "canonical": "#4a2f1f",
+        "oklch": "oklch(33.4% 0.048 51.1)",
         "tonalRamp": [
-          "#2f241d",
-          "#573e30",
-          "#82583f",
-          "#b1714b",
-          "#bf9277",
-          "#cdb2a3",
-          "#dfd2cb",
-          "#f5f2f0"
+          "#130804",
+          "#312118",
+          "#523d31",
+          "#755b4c",
+          "#9a7b69",
+          "#bb9e8e",
+          "#ddc3b5",
+          "#ffeade"
         ]
       },
       "wood-deep": {
         "role": "secondary",
         "displayName": "Deep Walnut",
         "canonical": "#2b1b12",
+        "oklch": "oklch(24.0% 0.030 50.2)",
         "tonalRamp": [
-          "#2f241d",
-          "#573e30",
-          "#82573f",
-          "#b16f4b",
-          "#bf9177",
-          "#cdb2a3",
-          "#dfd2cb",
-          "#f5f2f0"
+          "#100906",
+          "#2d231d",
+          "#4c3f37",
+          "#6e5d54",
+          "#927e73",
+          "#b3a197",
+          "#d6c5bd",
+          "#f9ebe4"
         ]
       },
       "wood-text": {
         "role": "neutral",
         "displayName": "Wood Text",
         "canonical": "#f3e9dc",
+        "oklch": "oklch(93.8% 0.020 74.7)",
         "tonalRamp": [
-          "#31281b",
-          "#5b462c",
-          "#896638",
-          "#bb8641",
-          "#c6a070",
-          "#d1bb9e",
-          "#e1d7c9",
-          "#f5f3ef"
+          "#0e0b07",
+          "#29241e",
+          "#474139",
+          "#676056",
+          "#8a8175",
+          "#aca499",
+          "#cfc8bf",
+          "#f3ede6"
         ]
       },
       "wood-text-soft": {
         "role": "neutral",
         "displayName": "Soft Wood Text",
         "canonical": "#d2bea6",
+        "oklch": "oklch(81.2% 0.040 72.3)",
         "tonalRamp": [
-          "#2e271f",
-          "#534534",
-          "#7c6345",
-          "#a78155",
-          "#b79d7e",
-          "#c9baa7",
-          "#ddd6cd",
-          "#f4f2f0"
-        ]
-      },
-      "paper": {
-        "role": "neutral",
-        "displayName": "Paper",
-        "canonical": "#f7f6f2",
-        "tonalRamp": [
-          "#2c2921",
-          "#4f4a38",
-          "#746c4d",
-          "#9b8f60",
-          "#b0a786",
-          "#c4bfac",
-          "#dbd9cf",
-          "#f4f3f1"
-        ]
-      },
-      "card": {
-        "role": "neutral",
-        "displayName": "Card Stock",
-        "canonical": "#fcfcfa",
-        "tonalRamp": [
-          "#2c2c21",
-          "#4f4f37",
-          "#75754c",
-          "#9d9d5f",
-          "#b1b185",
-          "#c5c5ab",
-          "#dbdbcf",
-          "#f4f4f1"
-        ]
-      },
-      "ink": {
-        "role": "neutral",
-        "displayName": "Ink",
-        "canonical": "#171717",
-        "tonalRamp": [
-          "#262626",
-          "#434343",
-          "#616161",
-          "#7e7e7e",
-          "#9b9b9b",
-          "#b8b8b8",
-          "#d5d5d5",
-          "#f2f2f2"
-        ]
-      },
-      "ink-soft": {
-        "role": "neutral",
-        "displayName": "Soft Ink",
-        "canonical": "#56544f",
-        "tonalRamp": [
-          "#272725",
-          "#454441",
-          "#64625d",
-          "#838078",
-          "#9f9c97",
-          "#bab9b6",
-          "#d6d6d4",
-          "#f2f2f2"
+          "#100a04",
+          "#2c2318",
+          "#4c4031",
+          "#6e5e4c",
+          "#917f69",
+          "#b3a28e",
+          "#d5c7b5",
+          "#f9ecde"
         ]
       },
       "ink-label": {
         "role": "secondary",
         "displayName": "Label Green",
         "canonical": "#1f5a41",
+        "oklch": "oklch(42.2% 0.074 162.2)",
         "tonalRamp": [
-          "#1b3128",
-          "#2c5b47",
-          "#388967",
-          "#41ba87",
-          "#70c5a1",
-          "#9fd1bc",
-          "#c9e1d7",
-          "#eff5f3"
+          "#001007",
+          "#0c2c1e",
+          "#244b39",
+          "#3c6d56",
+          "#579075",
+          "#81b299",
+          "#aad5bf",
+          "#d5f8e6"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#f7f6f2",
+        "oklch": "oklch(97.3% 0.005 95.1)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#434240",
+          "#62615e",
+          "#83827f",
+          "#a6a5a2",
+          "#cac9c6",
+          "#efeeec"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Card Stock",
+        "canonical": "#fcfcfa",
+        "oklch": "oklch(99.1% 0.003 106.4)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252524",
+          "#424241",
+          "#616160",
+          "#828281",
+          "#a5a5a3",
+          "#c9c9c8",
+          "#eeeeed"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#171717",
+        "oklch": "oklch(20.5% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#56544f",
+        "oklch": "oklch(44.6% 0.008 88.7)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262522",
+          "#43423e",
+          "#63615d",
+          "#84827d",
+          "#a7a5a0",
+          "#cbc9c5",
+          "#f0eeeb"
         ]
       },
       "rule": {
         "role": "neutral",
         "displayName": "Pencil Rule",
         "canonical": "#dcdad3",
+        "oklch": "oklch(88.8% 0.010 93.6)",
         "tonalRamp": [
-          "#292824",
-          "#49463e",
-          "#6a6657",
-          "#8c866f",
-          "#a5a091",
-          "#bebbb2",
-          "#d8d7d2",
-          "#f3f3f2"
+          "#0c0b09",
+          "#262522",
+          "#43423e",
+          "#63615c",
+          "#84827c",
+          "#a7a59f",
+          "#cac9c4",
+          "#f0eeea"
         ]
       },
-      "highlight": {
-        "role": "primary",
-        "displayName": "Highlighter Yellow",
-        "canonical": "#ffe14d",
+      "screen": {
+        "role": "neutral",
+        "displayName": "Screen",
+        "canonical": "#121418",
+        "oklch": "oklch(19.1% 0.009 264.3)",
         "tonalRamp": [
-          "#3c3510",
-          "#746313",
-          "#b3970e",
-          "#fad001",
-          "#f2d544",
-          "#ecdb84",
-          "#eee6bc",
-          "#f8f6ec"
+          "#0a0b0d",
+          "#242528",
+          "#404246",
+          "#5f6166",
+          "#808288",
+          "#a3a5aa",
+          "#c7c9cd",
+          "#edeef2"
+        ]
+      },
+      "screen-window": {
+        "role": "neutral",
+        "displayName": "Screen Window",
+        "canonical": "#181b20",
+        "oklch": "oklch(22.1% 0.011 260.7)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232528",
+          "#404246",
+          "#5e6167",
+          "#7f8389",
+          "#a2a5ab",
+          "#c6c9ce",
+          "#eceff3"
+        ]
+      },
+      "screen-line": {
+        "role": "neutral",
+        "displayName": "Screen Line",
+        "canonical": "#2a2e36",
+        "oklch": "oklch(30.1% 0.016 264.3)",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#23252a",
+          "#3f4248",
+          "#5d6169",
+          "#7e828c",
+          "#a1a5ae",
+          "#c5c9d1",
+          "#ebeef5"
+        ]
+      },
+      "screen-text": {
+        "role": "neutral",
+        "displayName": "Screen Text",
+        "canonical": "#eef0f4",
+        "oklch": "oklch(95.5% 0.006 264.5)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242527",
+          "#414244",
+          "#606164",
+          "#808286",
+          "#a3a5a8",
+          "#c8c9cc",
+          "#edeef1"
+        ]
+      },
+      "screen-muted": {
+        "role": "neutral",
+        "displayName": "Screen Muted",
+        "canonical": "#8b93a1",
+        "oklch": "oklch(66.1% 0.023 261.7)",
+        "tonalRamp": [
+          "#090b10",
+          "#21252c",
+          "#3d424b",
+          "#5b626d",
+          "#7b8390",
+          "#9ea5b2",
+          "#c3c9d4",
+          "#eaeff8"
+        ]
+      },
+      "room-dark": {
+        "role": "tertiary",
+        "displayName": "Room Dark",
+        "canonical": "#120c08",
+        "oklch": "oklch(16.1% 0.013 56.1)",
+        "tonalRamp": [
+          "#0d0a09",
+          "#282421",
+          "#46413d",
+          "#67605b",
+          "#89807b",
+          "#aba39e",
+          "#cec8c3",
+          "#f3ede9"
+        ]
+      },
+      "wall-slate": {
+        "role": "tertiary",
+        "displayName": "Slate Wall",
+        "canonical": "#3f4f5f",
+        "oklch": "oklch(42.0% 0.034 248.6)",
+        "tonalRamp": [
+          "#060c12",
+          "#1d262f",
+          "#38434f",
+          "#556372",
+          "#738496",
+          "#98a7b7",
+          "#bdcbd9",
+          "#e5f0fc"
+        ]
+      },
+      "wall-slate-side": {
+        "role": "tertiary",
+        "displayName": "Lit Slate",
+        "canonical": "#4a5b6b",
+        "oklch": "oklch(46.3% 0.034 247.0)",
+        "tonalRamp": [
+          "#060c12",
+          "#1d262f",
+          "#38434f",
+          "#546371",
+          "#738596",
+          "#97a7b7",
+          "#bdcbd9",
+          "#e4f0fb"
+        ]
+      },
+      "oak": {
+        "role": "tertiary",
+        "displayName": "Oak Floor",
+        "canonical": "#8a5a38",
+        "oklch": "oklch(51.3% 0.080 55.2)",
+        "tonalRamp": [
+          "#170600",
+          "#371e0c",
+          "#5a3922",
+          "#805639",
+          "#a77653",
+          "#c79a7c",
+          "#e8c0a6",
+          "#feeadd"
+        ]
+      },
+      "rug-rust": {
+        "role": "tertiary",
+        "displayName": "Rust Rug",
+        "canonical": "#8f4936",
+        "oklch": "oklch(48.8% 0.100 36.1)",
+        "tonalRamp": [
+          "#1b0301",
+          "#3d190f",
+          "#633225",
+          "#8b4e3d",
+          "#b56c58",
+          "#d59280",
+          "#f4b9a9",
+          "#ffe9e3"
+        ]
+      },
+      "walnut": {
+        "role": "tertiary",
+        "displayName": "Desk Walnut",
+        "canonical": "#5a3a24",
+        "oklch": "oklch(38.1% 0.057 54.7)",
+        "tonalRamp": [
+          "#140802",
+          "#322014",
+          "#543c2c",
+          "#785a46",
+          "#9e7a62",
+          "#be9d88",
+          "#dfc3b0",
+          "#feeade"
+        ]
+      },
+      "brass": {
+        "role": "tertiary",
+        "displayName": "Lamp Brass",
+        "canonical": "#b8925a",
+        "oklch": "oklch(68.3% 0.087 76.2)",
+        "tonalRamp": [
+          "#150800",
+          "#332102",
+          "#553d16",
+          "#7a5b2c",
+          "#a07b44",
+          "#c09f70",
+          "#e1c49c",
+          "#ffebd0"
+        ]
+      },
+      "shade-green": {
+        "role": "tertiary",
+        "displayName": "Shade Green",
+        "canonical": "#24453a",
+        "oklch": "oklch(36.1% 0.044 170.3)",
+        "tonalRamp": [
+          "#030e0a",
+          "#172923",
+          "#30483f",
+          "#4b695e",
+          "#698b7e",
+          "#8eada1",
+          "#b6d0c6",
+          "#def4ec"
+        ]
+      },
+      "night-sky": {
+        "role": "tertiary",
+        "displayName": "Night Sky",
+        "canonical": "#0d1a2e",
+        "oklch": "oklch(21.8% 0.044 258.7)",
+        "tonalRamp": [
+          "#060b14",
+          "#1d2532",
+          "#384353",
+          "#546277",
+          "#73839d",
+          "#97a6bd",
+          "#bdcade",
+          "#e5efff"
+        ]
+      },
+      "lamp-warm": {
+        "role": "tertiary",
+        "displayName": "Lamp Warm (light)",
+        "canonical": "#ffd29a",
+        "oklch": "oklch(89.0% 0.088 72.4)",
+        "tonalRamp": [
+          "#150800",
+          "#352002",
+          "#573c16",
+          "#7c5a2c",
+          "#a27a44",
+          "#c39e70",
+          "#e3c39c",
+          "#ffebd3"
+        ]
+      },
+      "moonlight": {
+        "role": "tertiary",
+        "displayName": "Moonlight (light)",
+        "canonical": "#9db4d8",
+        "oklch": "oklch(76.5% 0.058 259.3)",
+        "tonalRamp": [
+          "#050b17",
+          "#1b2536",
+          "#344359",
+          "#50627e",
+          "#6e83a5",
+          "#93a6c5",
+          "#b9cae5",
+          "#e6effe"
+        ]
+      },
+      "hover-glow": {
+        "role": "tertiary",
+        "displayName": "Hover Glow (emissive)",
+        "canonical": "#ffb35c",
+        "oklch": "oklch(82.3% 0.136 67.6)",
+        "tonalRamp": [
+          "#170600",
+          "#381e00",
+          "#5e3803",
+          "#885304",
+          "#b67000",
+          "#d5964e",
+          "#f4bd82",
+          "#ffebd7"
         ]
       }
     },
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "The name on the résumé sheet only."
+        "purpose": "The name on the intro card."
+      },
+      "display-note": {
+        "displayName": "Display Note",
+        "purpose": "The Contact note's line."
       },
       "headline": {
         "displayName": "Headline",
-        "purpose": "Story headings with one marked phrase."
+        "purpose": "Every story heading, last phrase marked."
       },
       "title": {
         "displayName": "Title",
-        "purpose": "Project and role titles inside stories."
+        "purpose": "README project titles; 800 at 115% for smaller titles."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Results, stats and facts, tabular."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Long prose in stories, max 62ch."
+        "purpose": "Long prose, max 62ch."
       },
       "label": {
         "displayName": "Label",
-        "purpose": "Definition-list labels in label green; nav at 600."
+        "purpose": "Definition labels, tooltip names, small headings."
       },
       "screen": {
         "displayName": "Screen",
-        "purpose": "Monospace file list on the laptop display only."
+        "purpose": "Monospace on screen surfaces only."
       }
     },
     "shadows": [
       {
-        "name": "on-desk",
+        "name": "paper-object",
         "value": "0 1px 1px rgb(25 12 4 / .3), 0 12px 24px -10px rgb(20 9 2 / .7)",
-        "purpose": "Every paper, card and plastic object lying on the desk."
+        "purpose": "Intro card, portrait, ID badge."
       },
       {
-        "name": "held",
-        "value": "0 2px 2px rgb(25 12 4 / .3), 0 30px 44px -14px rgb(20 9 2 / .75)",
-        "purpose": "An object while dragged, with scale 1.035."
+        "name": "album-print",
+        "value": "0 2px 2px rgb(0 0 0 / .3), 0 20px 30px -14px rgb(0 0 0 / .8)",
+        "purpose": "Prints on the dark album page."
       },
       {
-        "name": "prop",
-        "value": "filter: drop-shadow(0 6px 8px rgb(20 9 2 / .55))",
-        "purpose": "SVG props: mug, plant, pencil."
+        "name": "book-cover",
+        "value": "0 14px 24px -10px rgb(0 0 0 / .8)",
+        "purpose": "Book thumbnail on the album page."
       },
       {
-        "name": "lamp-light",
-        "value": "radial-gradient(38% 50% at var(--lx) var(--ly), rgb(255 222 170 / .6), rgb(255 196 128 / .26) 45%, transparent 75%); mix-blend-mode: soft-light",
-        "purpose": "Warm pool under the lamp; follows the lamp when dragged."
+        "name": "code-window",
+        "value": "0 0 0 1px #2a2e36, 0 30px 60px -30px rgb(0 0 0 / .8)",
+        "purpose": "The Work story's window."
       },
       {
-        "name": "lamp-off",
-        "value": "rgb(8 4 2 / .55)",
-        "purpose": "Dark wash over the desk when the lamp is off."
+        "name": "room-tip",
+        "value": "0 10px 24px -8px rgb(0 0 0 / .6)",
+        "purpose": "Hover tooltip over the canvas."
       },
       {
         "name": "story-scrim",
         "value": "rgb(20 10 4 / .5)",
-        "purpose": "Behind an opening or closing story panel."
+        "purpose": "Behind a zooming story."
       },
       {
-        "name": "book-spine",
-        "value": "linear-gradient(90deg, rgb(0 0 0 / .35), rgb(255 255 255 / .12) 60%, transparent) over left 7%",
-        "purpose": "Paperback binding shading."
+        "name": "story-focus",
+        "value": "0 0 0 4px #ffe14d, fading to transparent over 1.8s (held to 40%)",
+        "purpose": "The part of a story an object targeted."
       },
       {
-        "name": "walnut-ground",
-        "value": "radial-gradient(120% 90% at 60% 30%, transparent 40%, rgb(20 10 4 / .45) 100%), fractalNoise grain SVG (baseFrequency 0.004 0.11, 900x300), linear-gradient(180deg, #553524, #45291b)",
-        "purpose": "The desk surface and page ground."
+        "name": "hover-glow",
+        "value": "MeshStandardMaterial emissive #ffb35c, emissiveIntensity 0.28 on every material of the hotspot",
+        "purpose": "Hovered room object (fine pointers)."
+      }
+    ],
+    "lighting": [
+      {
+        "name": "renderer",
+        "value": "ACESFilmicToneMapping, exposure 1.15, sRGB output, PCFSoftShadowMap, pixel ratio <= 1.75",
+        "purpose": "Whole scene."
+      },
+      {
+        "name": "hemisphere",
+        "value": "HemisphereLight #c9d6ff / #3a2a20, 0.55",
+        "purpose": "Cool ambient with a warm floor bounce."
+      },
+      {
+        "name": "moon",
+        "value": "DirectionalLight #9db4d8, 0.7, from (3, 5, 2)",
+        "purpose": "Cool moonlight."
+      },
+      {
+        "name": "fill",
+        "value": "PointLight #ffd9a8, 6 (1.5 with lamp off), range 9, decay 2, at (0, 2.7, 0.2)",
+        "purpose": "Faint warm room fill."
+      },
+      {
+        "name": "lamp",
+        "value": "SpotLight #ffd29a, 22, range 6, angle 0.95, penumbra 0.7, decay 2, shadow map 1024, bias -0.0004; bulb #fff4d6 emissive #ffe4b0 x2.5",
+        "purpose": "Key light onto the desk; the only warm key."
+      },
+      {
+        "name": "lamp-toggle",
+        "value": "level eases toward on/off at 0.12 per frame (instant under reduced motion); spot 22*level, fill 1.5+4.5*level, bulb 2.5*level",
+        "purpose": "Clicking the lamp."
+      }
+    ],
+    "camera": [
+      {
+        "name": "lens",
+        "value": "PerspectiveCamera, fov 34 (wide) / 44 (tall), near 0.1, far 100",
+        "purpose": "Framing."
+      },
+      {
+        "name": "home-wide",
+        "value": "position (6.1, 4.4, 6.6), target (0.05, 1.1, -0.6)",
+        "purpose": "Three-quarter view."
+      },
+      {
+        "name": "home-tall",
+        "value": "position (5.6, 4.6, 6.9), target (-0.7, 0.75, -0.6)",
+        "purpose": "Stage taller than wide."
+      },
+      {
+        "name": "view-offset",
+        "value": "shift right by min(0.22*width, 0.5*intro card right edge) while the card overlays",
+        "purpose": "Keep the room clear of the intro card."
+      },
+      {
+        "name": "orbit",
+        "value": "no pan, damping 0.08, rotateSpeed 0.5, azimuth home-0.5..home+0.32 rad, polar 0.75..1.3, distance 5..13; click = press+release within 6px",
+        "purpose": "Limited look-around."
       }
     ],
     "motion": [
       {
         "name": "ease-out-quart",
         "value": "cubic-bezier(.25, 1, .5, 1)",
-        "purpose": "Hover and held scale, nav underline, lamp fade, story content rise."
+        "purpose": "Hover, nav underline, intro step-aside, story content rise, focus flash."
       },
       {
         "name": "zoom",
         "value": "cubic-bezier(0.32, 0.72, 0, 1)",
-        "purpose": "Story panel grow and shrink: steep start, soft landing."
+        "purpose": "Story panel grow and shrink."
+      },
+      {
+        "name": "camera-ease",
+        "value": "cubic ease-in-out (4t^3 / 1-(-2t+2)^3/2)",
+        "purpose": "Camera flights."
+      },
+      {
+        "name": "fly-in",
+        "value": "850ms to max(1.1, 2.6*object size) along current view direction; orbit limits lifted",
+        "purpose": "Click on a room object, before the story opens."
+      },
+      {
+        "name": "fly-home",
+        "value": "900ms back to home, then limits restored",
+        "purpose": "After the story closes."
+      },
+      {
+        "name": "intro-step-aside",
+        "value": "opacity 0 and translate -12px, 300ms ease-out-quart while data-room-flight is set",
+        "purpose": "During flights."
       },
       {
         "name": "story-open",
-        "value": "panel transform from object (incl. rotation, 6px radius) to full screen 520ms zoom; scrim 0 to 1 420ms ease-out; content translateY(14px) and fade 280ms delay 240ms ease-out-quart",
-        "purpose": "Clicking an object or a nav link."
+        "value": "panel from object outline (6px radius) to full screen 520ms zoom; scrim 420ms ease-out; content translateY(14px)+fade 280ms delay 240ms",
+        "purpose": "Opening a story."
       },
       {
         "name": "story-close",
-        "value": "content fade 120ms ease-out; panel shrink onto object 400ms delay 60ms zoom; scrim fade 380ms delay 60ms; mid-open close reverses running animations",
-        "purpose": "Back to desk, Escape, browser Back."
+        "value": "content fade 120ms; panel shrink 400ms delay 60ms zoom; scrim 380ms delay 60ms; mid-open close reverses",
+        "purpose": "Closing a story."
       },
       {
         "name": "story-reduced",
-        "value": "opacity crossfade 180ms in, 150ms out",
-        "purpose": "prefers-reduced-motion or no origin object."
+        "value": "crossfade 180ms in, 150ms out; no camera flights",
+        "purpose": "prefers-reduced-motion or no origin."
       },
       {
-        "name": "lamp-toggle",
-        "value": "opacity 400ms ease-out-quart",
-        "purpose": "Light pool and off wash."
-      },
-      {
-        "name": "desk-hover",
-        "value": "scale 1.015, 200ms ease-out-quart",
-        "purpose": "Fine pointers only."
+        "name": "tooltip",
+        "value": "opacity 150ms ease; follows pointer +16px",
+        "purpose": "Hover."
       },
       {
         "name": "press",
-        "value": "scale 0.97 (buttons) / 0.96 (Back to desk), 120ms ease",
+        "value": "scale 0.97 (buttons) / 0.96 (close pill), 120ms ease",
         "purpose": "Press feedback."
-      },
-      {
-        "name": "desk-drag",
-        "value": "5px threshold; 1:1 tracking; velocity from last 80ms of samples; friction v *= 0.0025^dt; spring +overflow*60*dt past an 8px inset; stop under 4px/s; dt capped at 32ms",
-        "purpose": "Mouse and pen from 768px. Touch never drags; reduced motion zeroes release velocity; only picked-up objects rise in z-order."
-      },
-      {
-        "name": "reduced-motion",
-        "value": "transitions 0.01ms, no CSS animation",
-        "purpose": "prefers-reduced-motion: reduce."
       }
     ],
     "breakpoints": [
       {
         "name": "sm",
-        "value": "640px"
+        "value": "640px: story gutters widen"
       },
       {
         "name": "md",
-        "value": "48rem (768px): free-placed desk, drag, props and lamp"
+        "value": "48rem (768px): intro card overlays the room; code window splits"
       },
       {
         "name": "lg",
-        "value": "1024px: story 5:7 split"
-      },
-      {
-        "name": "xl",
-        "value": "1280px: footer desk hint"
+        "value": "1024px: profile and badge stories split; top padding 6rem"
       }
     ]
   },
@@ -314,139 +665,146 @@
       "name": "Primary Action",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "Solid ink button printed on paper; the résumé PDF.",
-      "html": "<button class=\"ds-action ds-action-primary\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" fill=\"none\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Z\"/><path d=\"M14 3v5h5M9 13h6M9 17h6\"/></svg>Résumé (PDF)</button>",
-      "css": ".ds-action{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:2.75rem;padding:0 1.1rem;border:0;border-radius:6px;font-family:Archivo,system-ui,sans-serif;font-weight:700;font-size:.95rem;cursor:pointer;transition:background-color 200ms ease,translate 160ms cubic-bezier(.25,1,.5,1),scale 120ms ease,box-shadow 200ms ease}.ds-action:active{scale:.97}.ds-action:focus-visible{outline:2px solid #ffe14d;outline-offset:3px}.ds-action-primary{background:#171717;color:#f7f6f2}.ds-action-primary:hover{background:#333;translate:0 -1px}"
+      "description": "Résumé (PDF): ink fill on paper.",
+      "html": "<button class=\"ds-action ds-action-primary\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Z\"/><path d=\"M14 3v5h5M9 13h6M9 17h6\"/></svg>Résumé (PDF)</button>",
+      "css": ".ds-action{display:inline-flex;align-items:center;gap:.55rem;min-height:2.75rem;padding:0 1.1rem;border:0;border-radius:6px;font:700 .95rem Archivo,system-ui,sans-serif;cursor:pointer;transition:background-color 200ms ease,translate 160ms cubic-bezier(.25, 1, .5, 1),scale 120ms ease} .ds-action-primary{background:#171717;color:#f7f6f2} .ds-action-primary:hover{background:#333;translate:0 -1px} .ds-action:active{scale:.97} .ds-action:focus-visible{outline:2px solid #ffe14d;outline-offset:3px}"
     },
     {
       "name": "Quiet Action",
       "kind": "button",
       "refersTo": "button-quiet",
-      "description": "Outlined secondary action on paper; email and social links.",
-      "html": "<button class=\"ds-action ds-action-quiet\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" fill=\"none\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/><path d=\"m22 7-10 6L2 7\"/></svg>Email me</button>",
-      "css": ".ds-action{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:2.75rem;padding:0 1.1rem;border:0;border-radius:6px;font-family:Archivo,system-ui,sans-serif;font-weight:700;font-size:.95rem;cursor:pointer;transition:background-color 200ms ease,translate 160ms cubic-bezier(.25,1,.5,1),scale 120ms ease,box-shadow 200ms ease}.ds-action:active{scale:.97}.ds-action:focus-visible{outline:2px solid #ffe14d;outline-offset:3px}.ds-action-quiet{background:transparent;color:#171717;box-shadow:inset 0 0 0 1.5px color-mix(in oklab,#171717 22%,transparent)}.ds-action-quiet:hover{box-shadow:inset 0 0 0 1.5px #171717;translate:0 -1px}"
+      "description": "Email, GitHub, LinkedIn: an inset ink ring.",
+      "html": "<button class=\"ds-quiet\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/><path d=\"m22 7-10 6L2 7\"/></svg>Email me</button>",
+      "css": ".ds-quiet{display:inline-flex;align-items:center;gap:.55rem;min-height:2.75rem;padding:0 1.1rem;border:0;border-radius:6px;background:transparent;color:#171717;box-shadow:inset 0 0 0 1.5px rgb(23 23 23 / .22);font:700 .95rem Archivo,system-ui,sans-serif;cursor:pointer;transition:box-shadow 200ms ease,translate 160ms cubic-bezier(.25, 1, .5, 1),scale 120ms ease} .ds-quiet:hover{box-shadow:inset 0 0 0 1.5px #171717;translate:0 -1px} .ds-quiet:active{scale:.97} .ds-quiet:focus-visible{outline:2px solid #ffe14d;outline-offset:3px}"
     },
     {
       "name": "Header Nav",
       "kind": "nav",
       "refersTo": "nav-link",
-      "description": "Sticky deep-walnut bar; each link opens a story from its object.",
-      "html": "<nav class=\"ds-nav\"><span class=\"ds-nav-name\">Paul Lee</span><span><button class=\"ds-nav-link\">About</button><button class=\"ds-nav-link\">Work</button><button class=\"ds-nav-link\">Experience</button><button class=\"ds-nav-link\">Life</button><button class=\"ds-nav-link\">Contact</button></span></nav>",
-      "css": ".ds-nav{display:flex;align-items:center;justify-content:space-between;height:4rem;padding:0 1.5rem;background:#2b1b12;border-bottom:1px solid rgb(255 255 255 / .15);font-family:Archivo,system-ui,sans-serif;}.ds-nav-name{color:#f3e9dc;font-weight:700}.ds-nav-link{position:relative;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .75rem;background:none;border:0;color:#d2bea6;font:600 .875rem Archivo,system-ui,sans-serif;cursor:pointer;transition:color 200ms ease}.ds-nav-link::after{content:\"\";position:absolute;left:.75rem;right:.75rem;bottom:.55rem;height:2px;background:#ffe14d;transform:scaleX(0);transform-origin:left;transition:transform 300ms cubic-bezier(.25,1,.5,1)}.ds-nav-link:hover{color:#f3e9dc}.ds-nav-link:hover::after{transform:scaleX(1)}.ds-nav-link:focus-visible{outline:2px solid #ffe14d;outline-offset:3px}"
+      "description": "Sticky deep-walnut bar; links open stories.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-name\">Paul Lee</a><span><button class=\"ds-nav-link\">About</button><button class=\"ds-nav-link\">Work</button><button class=\"ds-nav-link\">Life</button></span></nav>",
+      "css": ".ds-nav{display:flex;justify-content:space-between;align-items:center;height:4rem;padding:0 2rem;background:#2b1b12;border-bottom:1px solid rgb(255 255 255 / .15);font-family:Archivo,system-ui,sans-serif} .ds-nav-name{color:#f3e9dc;font-weight:700} .ds-nav-link{position:relative;min-height:2.75rem;padding:0 .75rem;border:0;background:none;color:#d2bea6;font:600 .875rem Archivo,system-ui,sans-serif;cursor:pointer;transition:color 200ms ease} .ds-nav-link::after{content:'';position:absolute;left:.75rem;right:.75rem;bottom:.55rem;height:2px;background:#ffe14d;transform:scaleX(0);transform-origin:left;transition:transform 300ms cubic-bezier(.25, 1, .5, 1)} .ds-nav-link:hover{color:#f3e9dc} .ds-nav-link:hover::after{transform:scaleX(1)} .ds-nav-link:focus-visible{outline:2px solid #ffe14d;outline-offset:3px}"
     },
     {
-      "name": "Résumé Sheet",
+      "name": "Intro Card",
       "kind": "card",
-      "refersTo": "resume-sheet",
-      "description": "The paper sheet carrying the name, intro and marked ask, lying on walnut.",
-      "html": "<div class=\"ds-wood\"><div class=\"ds-sheet\"><h1 class=\"ds-display\">Paul<br>Lee</h1><p class=\"ds-ask\"><span class=\"ds-mark\">Looking for a Summer 2027 SWE internship.</span></p></div></div>",
-      "css": ".ds-wood{padding:2rem;background:linear-gradient(180deg,#553524,#45291b)}.ds-sheet{background:#f7f6f2;color:#171717;border-radius:3px;padding:1.75rem;rotate:-1.2deg;box-shadow:0 1px 1px rgb(25 12 4 / .3),0 12px 24px -10px rgb(20 9 2 / .7);font-family:Archivo,system-ui,sans-serif;}.ds-display{margin:0;font-size:4rem;font-weight:800;font-stretch:125%;letter-spacing:-.035em;line-height:.88}.ds-ask{margin:1rem 0 0;font-weight:600}.ds-mark{background:linear-gradient(transparent 58%,#ffe14d 58%,#ffe14d 92%,transparent 92%);padding-inline:.06em}"
+      "refersTo": "intro-card",
+      "description": "Paper card over the room: name, intro, marked ask, Résumé.",
+      "html": "<section class=\"ds-intro\"><h1>Paul<br>Lee</h1><p>Computer science student building software that makes complex systems easier to use.</p><p class=\"ds-ask\"><mark>Looking for a Summer 2027 SWE internship.</mark></p></section>",
+      "css": ".ds-intro{width:22rem;padding:2rem;background:#f7f6f2;color:#171717;border-radius:3px;rotate:-1deg;box-shadow:0 1px 1px rgb(25 12 4 / .3),0 12px 24px -10px rgb(20 9 2 / .7);font-family:Archivo,system-ui,sans-serif} .ds-intro h1{margin:0;font-size:4.5rem;font-weight:800;font-stretch:125%;line-height:.88;letter-spacing:-.035em} .ds-intro p{margin:1rem 0 0;line-height:1.35} .ds-ask{font-weight:600} .ds-ask mark{color:inherit;background:linear-gradient(transparent 58%,#ffe14d 58%,#ffe14d 92%,transparent 92%)}"
     },
     {
-      "name": "Polaroid",
-      "kind": "card",
-      "refersTo": "polaroid",
-      "description": "Card-stock photo frame with a caption in the deep bottom border.",
-      "html": "<div class=\"ds-wood\"><figure class=\"ds-polaroid\"><div class=\"ds-photo\"></div><figcaption>Hi, I’m Paul</figcaption></figure></div>",
-      "css": ".ds-wood{padding:2rem;background:linear-gradient(180deg,#553524,#45291b)}.ds-polaroid{margin:0;width:11rem;background:#fcfcfa;padding:.7rem .7rem 0;border-radius:2px;rotate:5deg;box-shadow:0 1px 1px rgb(25 12 4 / .3),0 12px 24px -10px rgb(20 9 2 / .7);font-family:Archivo,system-ui,sans-serif;transition:scale 200ms cubic-bezier(.25,1,.5,1)}.ds-polaroid:hover{scale:1.015}.ds-photo{aspect-ratio:1;background:linear-gradient(135deg,#8a9bb0,#cdd6df)}.ds-polaroid figcaption{padding:.7rem .15rem .9rem;font-size:.9rem;font-weight:600;line-height:1.25;color:#171717}"
-    },
-    {
-      "name": "Sticky Note",
-      "kind": "card",
-      "refersTo": "sticky-note",
-      "description": "Highlighter-yellow square that opens Contact.",
-      "html": "<div class=\"ds-wood\"><button class=\"ds-sticky\"><span class=\"ds-sticky-title\">Say hi</span><span class=\"ds-sticky-mail\">hello@example.com</span></button></div>",
-      "css": ".ds-wood{padding:2rem;background:linear-gradient(180deg,#553524,#45291b)}.ds-sticky{display:block;width:10rem;text-align:left;border:0;background:#ffe14d;color:#171717;padding:1.1rem 1.1rem 1.3rem;border-radius:1px;rotate:6deg;cursor:grab;box-shadow:0 1px 1px rgb(25 12 4 / .3),0 12px 24px -10px rgb(20 9 2 / .7);font-family:Archivo,system-ui,sans-serif;transition:scale 200ms cubic-bezier(.25,1,.5,1)}.ds-sticky:hover{scale:1.015}.ds-sticky:focus-visible{outline:2px solid #ffe14d;outline-offset:3px}.ds-sticky-title{display:block;font-size:1.5rem;font-weight:800;font-stretch:120%;letter-spacing:-.025em}.ds-sticky-mail{display:block;margin-top:.5rem;font-size:.75rem;font-weight:600}"
-    },
-    {
-      "name": "Internship Badge",
-      "kind": "card",
-      "refersTo": "badge",
-      "description": "Card-stock clip badge with a pill slot and a row of result numbers; opens Experience.",
-      "html": "<div class=\"ds-wood\"><div class=\"ds-badge\"><span class=\"ds-slot\"></span><span class=\"ds-co\">Company</span><span class=\"ds-role\">Software Engineering Intern</span><span class=\"ds-nums\"><span>40%</span><span>3x</span><span>12</span></span></div></div>",
-      "css": ".ds-wood{padding:2rem;background:linear-gradient(180deg,#553524,#45291b)}.ds-badge{width:11rem;background:#fcfcfa;color:#171717;border-radius:6px;padding:1rem;rotate:-7deg;box-shadow:0 1px 1px rgb(25 12 4 / .3),0 12px 24px -10px rgb(20 9 2 / .7);font-family:Archivo,system-ui,sans-serif;}.ds-slot{display:block;width:28%;height:.45rem;margin:0 auto .9rem;border-radius:999px;background:#2b1b12}.ds-co{display:block;font-size:1.125rem;font-weight:800;font-stretch:112%;letter-spacing:-.025em}.ds-role{display:block;margin-top:.25rem;font-size:.875rem;font-weight:600}.ds-nums{display:flex;gap:.75rem;margin-top:.75rem;padding-top:.75rem;border-top:1px solid #dcdad3;font-size:.875rem;font-weight:700;font-variant-numeric:tabular-nums}"
-    },
-    {
-      "name": "Laptop",
+      "name": "Room Tooltip",
       "kind": "custom",
-      "refersTo": "laptop",
-      "description": "Laptop opened flat: black-glass screen with a mono file list over an aluminium deck; opens Work.",
-      "html": "<div class=\"ds-wood\"><div class=\"ds-laptop\"><div class=\"ds-screen\"><div class=\"ds-display-mono\"><div class=\"ds-bar\"><i></i><i></i><i></i><span>~/projects</span></div><div class=\"ds-files\"><span><b>transit-app/</b>2k riders</span><span><b>study-bot/</b>300 users</span></div></div></div><div class=\"ds-hinge\"></div><div class=\"ds-deck\"><div class=\"ds-keys\"></div><div class=\"ds-pad\"></div></div></div></div>",
-      "css": ".ds-wood{padding:2rem;background:linear-gradient(180deg,#553524,#45291b)}.ds-laptop{width:20rem;border-radius:10px;background:#c7cad0;rotate:-2deg;box-shadow:0 1px 1px rgb(25 12 4 / .3),0 12px 24px -10px rgb(20 9 2 / .7);}.ds-screen{background:#1b1d21;border-radius:10px 10px 2px 2px;padding:3.5%}.ds-display-mono{background:#0f1115;border-radius:3px;color:#d9dde4;font:.72rem/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;aspect-ratio:16/10;overflow:hidden}.ds-bar{display:flex;gap:.35rem;align-items:center;padding:.45rem .6rem;border-bottom:1px solid #23262c;color:#8b93a1}.ds-bar i{width:.5rem;height:.5rem;border-radius:50%;background:#3a3f48}.ds-bar span{margin-left:.5rem}.ds-files{display:grid;gap:.6rem;padding:.6rem .75rem;color:#9aa3b2}.ds-files b{display:block;color:#fff;font-weight:600}.ds-hinge{height:6px;background:linear-gradient(#9da1a8,#b9bcc2)}.ds-deck{padding:4% 5% 5%;background:#cfd2d7;border-radius:0 0 10px 10px}.ds-keys{height:0;padding-bottom:34%;border-radius:4px;background-color:#2a2c31;background-image:linear-gradient(90deg,#cfd2d7 1.5px,transparent 1.5px),linear-gradient(#cfd2d7 1.5px,transparent 1.5px);background-size:calc(100% / 14) 20%,100% 20%}.ds-pad{width:38%;margin:4% auto 0;height:0;padding-bottom:20%;border-radius:5px;background:#c2c5cb;box-shadow:inset 0 0 0 1px #b3b6bc}"
+      "refersTo": "room-tip",
+      "description": "Follows the pointer over a hovered room object.",
+      "html": "<div class=\"ds-tip\"><strong>Laptop</strong><span>My projects</span></div>",
+      "css": ".ds-tip{display:inline-grid;gap:.1rem;padding:.5rem .75rem;border-radius:6px;background:#f7f6f2;color:#171717;box-shadow:0 10px 24px -8px rgb(0 0 0 / .6);font:.85rem Archivo,system-ui,sans-serif} .ds-tip strong{font-weight:800} .ds-tip span{color:#56544f}"
     },
     {
-      "name": "Story Panel",
+      "name": "Back to the Room",
+      "kind": "button",
+      "refersTo": "story-close",
+      "description": "Sticky close pill on every story; inverts on dark tones.",
+      "html": "<button class=\"ds-close\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\"><path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/></svg>Back to the room</button>",
+      "css": ".ds-close{display:inline-flex;align-items:center;gap:.45rem;min-height:2.75rem;padding:0 1rem;border:0;border-radius:999px;background:#171717;color:#f7f6f2;font:700 .875rem Archivo,system-ui,sans-serif;cursor:pointer;transition:scale 120ms ease,background-color 200ms ease} .ds-close:hover{background:#333} .ds-close:active{scale:.96} .ds-close:focus-visible{outline:2px solid #ffe14d;outline-offset:3px}"
+    },
+    {
+      "name": "Code Window",
       "kind": "custom",
-      "refersTo": "story-panel-card",
-      "description": "Full-screen story in the material of its object, with the sticky Back to desk pill and a marked headline.",
-      "html": "<div class=\"ds-story\"><button class=\"ds-close\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/></svg>Back to desk</button><h2 class=\"ds-head\">Where I’ve <em>shipped.</em></h2><p class=\"ds-body\">One story per object, read in that object’s material.</p></div>",
-      "css": ".ds-story{background:#fcfcfa;color:#171717;padding:1.5rem 2rem 2.5rem;font-family:Archivo,system-ui,sans-serif;}.ds-close{float:right;display:inline-flex;align-items:center;gap:.45rem;min-height:2.75rem;padding:0 1rem;border:0;border-radius:999px;background:#171717;color:#f7f6f2;font:700 .875rem Archivo,system-ui,sans-serif;cursor:pointer;transition:scale 120ms ease,background-color 200ms ease}.ds-close:hover{background:#333}.ds-close:active{scale:.96}.ds-close:focus-visible{outline:2px solid #ffe14d;outline-offset:3px}.ds-head{clear:both;margin:1rem 0 0;max-width:16ch;font-size:2.5rem;font-weight:750;font-stretch:112%;line-height:1.02;letter-spacing:-.03em}.ds-head em{font-style:normal;background:linear-gradient(transparent 58%,#ffe14d 58%,#ffe14d 92%,transparent 92%);padding-inline:.06em}.ds-body{max-width:62ch;font-size:1.0625rem;line-height:1.7;color:#56544f}"
+      "refersTo": "code-window",
+      "description": "The laptop's story: project tabs and a README.",
+      "html": "<div class=\"ds-win\"><div class=\"ds-bar\"><i></i><i></i><i></i><span>~/projects/transit-tracker</span></div><div class=\"ds-cols\"><div class=\"ds-tabs\"><button class=\"ds-tab\" aria-selected=\"true\">transit-tracker/</button><button class=\"ds-tab\">study-planner/</button></div><div class=\"ds-readme\"><p class=\"ds-mono\">README.md</p><h3>Transit Tracker</h3><p><b>40%</b> faster trip lookups</p><span class=\"ds-chip\">React</span> <span class=\"ds-chip\">Python</span></div></div></div>",
+      "css": ".ds-win{border-radius:12px;overflow:hidden;background:#181b20;color:#eef0f4;box-shadow:0 0 0 1px #2a2e36,0 30px 60px -30px rgb(0 0 0 / .8);font-family:Archivo,system-ui,sans-serif} .ds-bar{display:flex;gap:.45rem;align-items:center;padding:.75rem 1rem;border-bottom:1px solid #2a2e36;font:.8rem ui-monospace,Menlo,monospace;color:#8b93a1} .ds-bar i{width:.7rem;height:.7rem;border-radius:50%;background:#3a3f48} .ds-bar span{margin-left:.6rem} .ds-cols{display:grid;grid-template-columns:12rem 1fr} .ds-tabs{display:flex;flex-direction:column;gap:.25rem;padding:.75rem;border-right:1px solid #2a2e36} .ds-tab{text-align:left;padding:.7rem .8rem;border:0;border-radius:6px;background:none;color:#c9ced8;font:.85rem ui-monospace,Menlo,monospace;cursor:pointer;transition:background-color 150ms ease} .ds-tab:hover{background:#22262d} .ds-tab[aria-selected=true]{background:#2a2f38;color:#fff;box-shadow:inset 2px 0 0 #ffe14d} .ds-tab:focus-visible{outline:2px solid #ffe14d;outline-offset:3px} .ds-readme{padding:1.75rem} .ds-mono{margin:0;font:.875rem ui-monospace,Menlo,monospace;color:#8b93a1} .ds-readme h3{margin:.75rem 0;font-size:2rem;font-weight:800;font-stretch:115%;letter-spacing:-.025em} .ds-readme b{font-size:3rem;font-weight:800;font-stretch:120%;color:#ffe14d} .ds-chip{display:inline-block;margin-top:1rem;padding:.3rem .6rem;border-radius:4px;background:#23272e;color:#d9dde4;font:.8rem ui-monospace,Menlo,monospace}"
+    },
+    {
+      "name": "ID Badge",
+      "kind": "card",
+      "refersTo": "id-badge",
+      "description": "The internship badge on the Experience story.",
+      "html": "<div class=\"ds-badge\"><span class=\"ds-slot\"></span><div class=\"ds-photo\"></div><p class=\"ds-name\">Paul Lee</p><p class=\"ds-role\">Software Engineering Intern</p><p class=\"ds-period\">Summer 2026</p></div>",
+      "css": ".ds-badge{width:16rem;padding:1.1rem 1.1rem 1.3rem;background:#fcfcfa;color:#171717;border-radius:10px;rotate:-2deg;box-shadow:0 1px 1px rgb(25 12 4 / .3),0 12px 24px -10px rgb(20 9 2 / .7);font-family:Archivo,system-ui,sans-serif} .ds-slot{display:block;width:28%;height:.45rem;margin:0 auto .9rem;border-radius:999px;background:#2b1b12} .ds-photo{aspect-ratio:1;border-radius:3px;background:#dcdad3} .ds-name{margin:1rem 0 0;font-size:1.5rem;font-weight:800;font-stretch:115%} .ds-role{margin:.25rem 0 0;font-weight:600} .ds-period{margin:1rem 0 0;padding-top:.75rem;border-top:1px solid #dcdad3;font-size:.875rem;font-weight:600}"
+    },
+    {
+      "name": "Album Print and Hobby Tag",
+      "kind": "card",
+      "refersTo": "album-print",
+      "description": "Prints and tags on the deep-walnut album page.",
+      "html": "<div class=\"ds-album\"><figure class=\"ds-print\"><div class=\"ds-img\"></div><figcaption>Sourdough, attempt six</figcaption></figure><span class=\"ds-tag\">Running</span><span class=\"ds-tag\">Baking</span></div>",
+      "css": ".ds-album{display:flex;gap:1rem;align-items:flex-start;flex-wrap:wrap;padding:2rem;background:#2b1b12;font-family:Archivo,system-ui,sans-serif} .ds-print{margin:0;width:12rem;padding:.7rem .7rem 0;background:#fcfcfa;color:#171717;border-radius:2px;rotate:-2.5deg;box-shadow:0 2px 2px rgb(0 0 0 / .3),0 20px 30px -14px rgb(0 0 0 / .8)} .ds-img{aspect-ratio:1;background:#c9a27c} .ds-print figcaption{padding:.75rem .2rem .9rem;font-size:.95rem;font-weight:600} .ds-tag{padding:.55rem .95rem;border-radius:4px;background:#f3e9dc;color:#171717;font-weight:700}"
+    },
+    {
+      "name": "Giant Note",
+      "kind": "custom",
+      "refersTo": "story-panel-highlight",
+      "description": "The Contact story: the panel is the sticky note.",
+      "html": "<div class=\"ds-note\"><h2>Let's build something useful.</h2><a href=\"#\">paul@example.com</a></div>",
+      "css": ".ds-note{padding:3rem 2rem;background:#ffe14d;color:#171717;font-family:Archivo,system-ui,sans-serif} .ds-note h2{margin:0;font-size:4rem;font-weight:800;font-stretch:125%;line-height:.88;letter-spacing:-.035em} .ds-note a{display:inline-block;margin-top:1.5rem;color:#171717;font-size:2rem;font-weight:800;font-stretch:110%;text-decoration:underline;text-decoration-color:rgb(23 23 23 / .35);text-decoration-thickness:2px;text-underline-offset:.22em;transition:text-decoration-color 200ms ease} .ds-note a:hover{text-decoration-color:#171717} .ds-note a:focus-visible{outline:2px solid #171717;outline-offset:3px}"
     }
   ],
   "narrative": {
-    "northStar": "The Desk Under the Lamp",
-    "overview": "The whole site is one desk seen from directly overhead: dark walnut with long stretched grain, darker toward its edges, lit by a warm pool from a brass desk lamp in the top-right corner. Everything that carries content is a real flat object lying on it: the résumé sheet, polaroids, a laptop opened flat with the project list on its screen, a clip-on internship badge, a paperback, a highlighter-yellow sticky note. Around them sit the things that make it a real desk: a coffee mug with a ring stain, a potted plant, a pencil, a small Rubik's cube. Nothing scrolls below the desk.\n\nObjects lie at slight angles the way things land, cast soft shadows onto the wood, and can be picked up with a mouse or pen and thrown. Clicking a content object zooms it: its outline grows, straightens and fills the screen in that object's own material, and the story is read there. Back to desk shrinks it home onto the object. The lamp is a switch; turning it off dims the whole desk.\n\nThe palette is wood under paper: two warm wood tones for ground and chrome, cool white paper and card, near-black ink, and one accent, highlighter yellow, used the way a marker is. Type is one variable family, Archivo, pushed wide and heavy for the name and headings and left at normal width for reading; monospace appears only on the laptop's screen. The build refuses the hero-plus-card-grid page, cream paper, and the previous Rubik's-cube world (the cube on the desk is a toy, not a system).",
+    "northStar": "The Room at Night",
+    "overview": "The site is Paul's room, rendered in real 3D with Three.js: a cut-away corner seen in a three-quarter view, slate-blue walls, an oak plank floor, a rust rug, and a walnut desk under a brass lamp with a green enamel shade. The lamp is the scene's warm key light and really casts shadows; a night window on the back wall and a cool hemisphere and moon light hold the rest of the room in blue. Everything that carries content is an object in it: the lit laptop, the internship badge on the cork board, framed photos, a model bus, running shoes, dumbbells, a plate of donuts, a book and a Rubik's cube on the shelf, a sticky note and the résumé on the desk.\n\nA paper intro card sits over the room's left side: the name in wide black Archivo, the intro, the internship ask struck with a yellow marker, and the Résumé button. The room is pushed right with a camera view offset so the card hides nothing. Hovering an object warms it with an amber glow and names it in a paper tooltip. Clicking flies the camera to it, then its story zooms out of the object's on-screen outline in the language of that object: a code window for the laptop, the ID badge beside a results readout, a dark album page of prints for the photos and hobbies, a giant yellow note for the sticky, a profile page for the portrait. Closing shrinks the story back and flies home. Without WebGL the earlier flat walnut desk stands in, with the same stories.\n\nOver the 3D world, HTML speaks one language: cool white paper and card, near-black ink, one highlighter yellow, and Archivo pushed wide for display. The build refuses the hero-plus-card-grid page and a flat list of hobbies.",
     "keyCharacteristics": [
-      "Walnut ground: a stretched fractal-noise grain over a warm vertical gradient with a dark radial vignette.",
-      "A lamp-light overlay (soft-light radial pool) that follows the lamp when it is dragged, and a dark overlay that fades in when the lamp is switched off.",
-      "One accent: highlighter yellow as marker strokes, the sticky note, the Contact story, focus rings, selection and the nav underline.",
-      "Archivo variable: 125% width and 800 for the name, 112% for story headings, normal width for body.",
-      "Soft two-layer shadows under paper objects; drop-shadow filters under illustrated props; a deeper shadow and 103.5% scale while held.",
-      "Click-to-zoom stories: 520ms open on a steep-start curve, 400ms close, reversible mid-flight, linkable by #hash.",
-      "Physical drag on mouse and pen from 768px: 1:1 tracking, friction glide, spring back inside the desk. Touch never drags."
+      "One real 3D room of simple shapes and flat materials, warm lamp against cool moonlight, ACES filmic tone mapping at 1.15 exposure, soft shadows.",
+      "Hover is an emissive glow on the whole object plus a paper tooltip; click is a camera flight and a zoom.",
+      "Every story takes its object's material: paper, card, highlight, screen or album.",
+      "One accent: highlighter yellow, a marker stroke on light tones and plain yellow ink on dark ones.",
+      "Archivo variable: 125% width and 800 for display, 112% to 120% for headings and figures, normal width for reading. Monospace only on screens.",
+      "The lamp is a switch: lights fade, never snap."
     ],
     "rules": [
       {
         "name": "The One Marker Rule",
-        "body": "Yellow is the only accent and it behaves like a highlighter: a stroke behind words, a sticky note, a focus ring, the Contact panel. No yellow text, no yellow borders, no second accent.",
+        "body": "Yellow is the only accent. On light tones it is a marker band behind words, never a text colour; on dark tones (screen, album) it is the colour of the marked words. No second accent.",
         "section": "colors"
       },
       {
-        "name": "The Wood and Paper Rule",
-        "body": "Content sits on paper or card; ground and chrome are wood. Text on wood uses only wood-text or wood-text-soft; text on paper uses ink, ink-soft or ink-label.",
+        "name": "The Room Palette Stays in the Room Rule",
+        "body": "Scene material colours never become HTML fills, text or story tones; the HTML never adds colours to the scene. The two meet only through the sticky note and badge textures, which are drawn in the HTML palette.",
         "section": "colors"
       },
       {
-        "name": "The Props Are Not Palette Rule",
-        "body": "Prop material colors live only inside their illustrations. They never become UI fills, text colors or story tones.",
+        "name": "The Warm Lamp, Cool Room Rule",
+        "body": "The lamp (lamp-warm) and the faint warm fill are the only warm light; the hemisphere (#c9d6ff sky, #3a2a20 ground) and the moon (moonlight) keep everything else blue.",
         "section": "colors"
       },
       {
         "name": "The Stretch Means Heading Rule",
-        "body": "Width above 100% is reserved for the name, headings and object titles. Body copy, captions and buttons stay at normal width.",
+        "body": "Width above 100% is for display, headings, titles and figures only. Body, captions, buttons and tags stay at normal width.",
         "section": "typography"
       },
       {
         "name": "The Screen Owns Mono Rule",
-        "body": "Monospace appears only on the laptop's display. Numbers elsewhere use Archivo with tabular figures.",
+        "body": "Monospace appears only on screen surfaces (the code window, the laptop's texture). Numbers elsewhere are Archivo with tabular figures.",
         "section": "typography"
       },
       {
-        "name": "The On-The-Desk Rule",
-        "body": "Only things lying on the desk cast shadows. If it is printed on paper, part of the chrome, or a story panel, it is flat.",
+        "name": "The Real Light Rule",
+        "body": "In the room, depth comes from the lights and shadow maps, never from painted gradients or outlines on meshes.",
         "section": "elevation"
       },
       {
-        "name": "The Light Is a Layer Rule",
-        "body": "Lighting is an overlay over the whole desk, never a per-object glow.",
+        "name": "The Objects Lift Rule",
+        "body": "In HTML, only things that are objects (a card, a photo, a badge, a print) cast shadows. Panels and print are flat.",
         "section": "elevation"
       }
     ],
     "dos": [
-      "Do add new content as a new object lying on the desk, with the lying-on-the-desk shadow, a small rotation, and its own story panel in its material.",
-      "Do mark one key phrase per heading with the yellow marker stroke, and switch it to an ink underline on a yellow panel.",
-      "Do keep objects physical: 1:1 drag on mouse and pen, glide and spring on release, never drag on touch, and stop dead under reduced motion.",
-      "Do open and close every story with the zoom from and back to its object, and crossfade under reduced motion.",
-      "Do gate hover effects behind `(hover: hover) and (pointer: fine)`.",
-      "Do keep text on the wood to wood-text and soft wood-text, and colored ink on paper to label green."
+      "Do add new content as a new object in the room, built from simple shapes in the room palette, with a label and hint, and give it a story in its own material or a focus target inside an existing one.",
+      "Do keep the lamp the only warm key light and the rest of the room cool.",
+      "Do fly the camera in (850ms) before a story opens and back home (900ms) after it closes, and skip both flights under reduced motion.",
+      "Do mark one key phrase per story heading: a yellow band on light tones, yellow ink on dark ones, an ink underline on the yellow note.",
+      "Do gate hover, glow and tooltips behind fine pointers; touch taps straight through to the flight.",
+      "Do keep every room object reachable as a keyboard button."
     ],
     "donts": [
-      "Don't add a second accent color or lift prop material colors into the UI.",
-      "Don't shadow anything printed on paper, the header, or a story panel.",
-      "Don't use monospace outside the laptop screen, or stretched Archivo for body copy.",
-      "Don't put content below the desk or lay it out as a hero over a grid of identical cards.",
-      "Don't use cream paper; paper and card stay cool white against the walnut.",
-      "Don't bring back the Rubik's-cube sticker palette as section colors; the toy cube is the only place those colors appear."
+      "Don't add a second accent, or carry room material colours into the HTML.",
+      "Don't let the orbit pan or swing behind the cut-away walls; keep it within the home limits.",
+      "Don't use monospace outside screen surfaces, or stretched Archivo for body copy.",
+      "Don't shadow story panels, the header or printed text.",
+      "Don't lay the site out as a hero over a grid of cards, or let a hobby exist only as a list item; each one also lives as an object in the room.",
+      "Don't import detailed models or textures that break the simple-shapes look; photos appear only as framed prints and textures."
     ]
   }
 }

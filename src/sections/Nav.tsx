@@ -9,7 +9,7 @@ const stops: { id: StoryId; label: string }[] = [
   { id: 'contact', label: 'Contact' },
 ]
 
-/* Header links open the same stories as the desk objects, zooming out of the matching object. */
+/* Header links open the same stories as the objects. They zoom out of a matching desk object when one exists (the flat fallback); in the 3D room they crossfade. */
 export function Header() {
   const { open } = useStory()
   return (
