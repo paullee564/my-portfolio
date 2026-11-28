@@ -19,13 +19,3 @@ export function Icon({ name, className = 'size-5' }: { name: IconName; className
     </svg>
   )
 }
-
-/* One story's content, laid out inside the full-screen panel it zooms into. */
-export function Section({ id, heading, children }: { id: string; heading: ReactNode; children: ReactNode }) {
-  return (
-    <article aria-labelledby={`${id}-heading`} className="mx-auto grid max-w-6xl gap-8 px-5 pb-20 pt-24 sm:px-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16 lg:pt-28">
-      <h2 id={`${id}-heading`} className="section-heading lg:sticky lg:top-28 lg:self-start">{heading}</h2>
-      <div className="min-w-0">{children}</div>
-    </article>
-  )
-}

@@ -9,11 +9,12 @@ import { Icon } from './ui'
 
 
 /* Each story opens in the material of the object it came from. */
-const stories: Record<StoryId, { title: string; tone: 'card' | 'paper' | 'highlight'; body: () => ReactNode }> = {
-  about: { title: 'About', tone: 'card', body: () => <About /> },
-  work: { title: 'Work', tone: 'paper', body: () => <Work /> },
+type Tone = 'card' | 'paper' | 'highlight' | 'screen' | 'album'
+const stories: Record<StoryId, { title: string; tone: Tone; body: (focus?: string) => ReactNode }> = {
+  about: { title: 'About', tone: 'paper', body: () => <About /> },
+  work: { title: 'Work', tone: 'screen', body: (focus) => <Work focus={focus} /> },
   experience: { title: 'Experience', tone: 'card', body: () => <Experience /> },
-  life: { title: 'Life', tone: 'card', body: () => <Life /> },
+  life: { title: 'Life', tone: 'album', body: () => <Life /> },
   contact: { title: 'Contact', tone: 'highlight', body: () => <Contact /> },
 }
 const isStory = (value: string): value is StoryId => value in stories
@@ -49,6 +50,8 @@ export function StoryProvider({ children }: { children: ReactNode }) {
   const scrimRef = useRef<HTMLDivElement>(null)
   const origin = useRef<HTMLElement | null>(null)
   const focusTarget = useRef<string | undefined>(undefined)
+  const [focus, setFocus] = useState<string | undefined>(undefined)
+  const onClosed = useRef<(() => void) | undefined>(undefined)
   const phase = useRef<'closed' | 'opening' | 'open' | 'closing'>('closed')
   const running = useRef<Animation[]>([])
 
@@ -65,7 +68,10 @@ export function StoryProvider({ children }: { children: ReactNode }) {
       origin.current.style.visibility = ''
       origin.current.focus({ preventScroll: true })
     }
+    const done = onClosed.current
+    onClosed.current = undefined
     setOpenId(null)
+    done?.()
   }, [])
 
   const animateClose = useCallback(() => {
@@ -107,10 +113,12 @@ export function StoryProvider({ children }: { children: ReactNode }) {
     }
   }, [animateClose])
 
-  const open = useCallback((id: StoryId, from?: HTMLElement | null, focusId?: string) => {
+  const open = useCallback((id: StoryId, from?: HTMLElement | null, focusId?: string, closed?: () => void) => {
     if (phase.current !== 'closed') return
     origin.current = from ?? findOrigin(id)
     focusTarget.current = focusId
+    onClosed.current = closed
+    setFocus(focusId)
     history.pushState({ story: id }, '', `#${id}`)
     setOpenId(id)
   }, [])
@@ -148,7 +156,12 @@ export function StoryProvider({ children }: { children: ReactNode }) {
       if (phase.current !== 'opening') return
       phase.current = 'open'
       running.current = []
-      if (target) target.scrollIntoView({ block: 'start', behavior: reducedMotion() ? 'auto' : 'smooth' })
+      if (target) {
+        target.scrollIntoView({ block: 'center', behavior: reducedMotion() ? 'auto' : 'smooth' })
+        // Point at what was clicked in the room: a brief marker flash on the matching part of the story.
+        target.classList.add('story-focus')
+        window.setTimeout(() => target.classList.remove('story-focus'), 1800)
+      }
     }, () => {})
   }, [openId])
 
@@ -159,6 +172,7 @@ export function StoryProvider({ children }: { children: ReactNode }) {
       if (phase.current !== 'closed' && !isStory(hash)) animateClose()
       else if (phase.current === 'closed' && isStory(hash)) {
         origin.current = findOrigin(hash)
+        setFocus(undefined)
         setOpenId(hash)
       }
     }
@@ -193,9 +207,9 @@ export function StoryProvider({ children }: { children: ReactNode }) {
         <div ref={panelRef} className={`story-panel tone-${story?.tone ?? 'paper'}`}>
           <div ref={contentRef}>
             <button type="button" className="story-close" onClick={requestClose}>
-              <Icon name="close" className="size-4" />Back to desk
+              <Icon name="close" className="size-4" />Back to the room
             </button>
-            {story?.body()}
+            {story?.body(focus)}
           </div>
         </div>
       </dialog>

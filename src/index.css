@@ -208,6 +208,36 @@ a, button { -webkit-tap-highlight-color: transparent; }
   .tone-paper { background: var(--color-paper); }
   .tone-card { background: var(--color-card); }
   .tone-highlight { background: var(--color-highlight); }
+  .tone-screen { background: #121418; color: #eef0f4; }
+  .tone-album { background: #2b1b12; color: var(--color-wood-text); }
+  .tone-screen .section-heading em, .tone-album .section-heading em { background: none; color: var(--color-highlight); }
+  .tone-screen .story-close, .tone-album .story-close { background: var(--color-paper); color: var(--color-ink); }
+
+  /* Work: a window on the laptop. */
+  .os-window { border-radius: 12px; overflow: hidden; background: #181b20; box-shadow: 0 0 0 1px #2a2e36, 0 30px 60px -30px rgb(0 0 0 / .8); }
+  .os-titlebar { display: flex; align-items: center; gap: 0.45rem; padding: 0.75rem 1rem; border-bottom: 1px solid #2a2e36; font-family: var(--font-mono); font-size: 0.8rem; color: #8b93a1; }
+  .os-titlebar i { width: 0.7rem; height: 0.7rem; border-radius: 50%; background: #3a3f48; }
+  .os-titlebar span { margin-left: 0.6rem; }
+  .os-sidebar { display: flex; gap: 0.25rem; padding: 0.75rem; border-bottom: 1px solid #2a2e36; overflow-x: auto; }
+  @media (width >= 48rem) { .os-sidebar { flex-direction: column; border-bottom: 0; border-right: 1px solid #2a2e36; } }
+  .os-file { min-width: 11rem; text-align: left; padding: 0.7rem 0.8rem; border-radius: 6px; color: #c9ced8; transition: background-color 150ms ease; }
+  .os-file[aria-selected="true"] { background: #2a2f38; color: #fff; box-shadow: inset 2px 0 0 var(--color-highlight); }
+  .os-readme { padding: clamp(1.25rem, 3vw, 2.5rem); min-height: 28rem; }
+  .os-chip { font-family: var(--font-mono); font-size: 0.8rem; padding: 0.3rem 0.6rem; border-radius: 4px; background: #23272e; color: #d9dde4; }
+
+  /* Experience: the ID badge. */
+  .id-badge { background: var(--color-card); border-radius: 10px; padding: 1.1rem 1.1rem 1.3rem; }
+
+  /* Life: prints on an album page. */
+  .print { background: #fcfcfa; padding: 0.7rem 0.7rem 0; border-radius: 2px; box-shadow: 0 2px 2px rgb(0 0 0 / .3), 0 20px 30px -14px rgb(0 0 0 / .8); color: var(--color-ink); }
+  .print figcaption { padding: 0.75rem 0.2rem 0.9rem; font-size: 0.95rem; font-weight: 600; }
+  .hobby-tag { padding: 0.55rem 0.95rem; border-radius: 4px; background: #f3e9dc; color: var(--color-ink); font-weight: 700; }
+  .record { width: 7rem; height: 7rem; border-radius: 50%; background: radial-gradient(circle, var(--color-highlight) 0 16%, #111 16.5% 18%, #1c1c1c 18.5%), repeating-radial-gradient(circle, #1a1a1a 0 2px, #222 2px 4px); }
+
+  /* What was clicked in the room gets a brief marker flash when its story opens. */
+  .story-focus { animation: story-focus 1.8s var(--ease-out-quart); }
+  @keyframes story-focus { 0%, 40% { box-shadow: 0 0 0 4px var(--color-highlight); } 100% { box-shadow: 0 0 0 4px transparent; } }
+
   .tone-highlight .section-heading em, .tone-highlight .mark { background: none; text-decoration: underline; text-decoration-thickness: 0.12em; text-underline-offset: 0.12em; }
   .story-close {
     position: sticky; top: 1rem; z-index: 2; float: right; margin: 1rem 1rem 0 0;
@@ -216,5 +246,33 @@ a, button { -webkit-tap-highlight-color: transparent; }
     transition: scale 120ms ease, background-color 200ms ease;
   }
   .story-close:active { scale: 0.96; }
-  @media (hover: hover) and (pointer: fine) { .story-close:hover { background: #333; } }
+  @media (hover: hover) and (pointer: fine) { .story-close:hover { background: #333; } .os-file:hover { background: #22262d; } }
+}
+
+/* ---------- The room ---------- */
+@layer components {
+  .room-stage { position: relative; height: calc(100svh - 4rem); min-height: 560px; background: radial-gradient(90% 80% at 60% 40%, #2a1d14, #120c08); overflow: hidden; }
+  .room, .room-canvas { position: absolute; inset: 0; }
+  .room-canvas canvas { display: block; width: 100%; height: 100%; }
+  .room-loading { position: absolute; inset: auto 0 2rem; text-align: center; color: var(--color-wood-text-soft); font-size: 0.9rem; }
+  .intro { position: absolute; z-index: 5; left: clamp(1rem, 4vw, 4rem); top: clamp(1rem, 6vh, 4rem); width: clamp(20rem, 30vw, 27rem); padding: clamp(1.25rem, 2.4vw, 2rem); rotate: -1deg; }
+  /* While the camera flies to an object, the intro card steps out of the way. */
+  .intro { transition: opacity 300ms var(--ease-out-quart), translate 300ms var(--ease-out-quart); }
+  :root[data-room-flight] .intro { opacity: 0; translate: -12px 0; pointer-events: none; }
+  .room-tip { position: fixed; left: 0; top: 0; z-index: 30; pointer-events: none; display: grid; gap: 0.1rem; padding: 0.5rem 0.75rem; border-radius: 6px; background: var(--color-paper); color: var(--color-ink); box-shadow: 0 10px 24px -8px rgb(0 0 0 / .6); font-size: 0.85rem; opacity: 0; transition: opacity 150ms ease; }
+  .room-tip[data-visible="true"] { opacity: 1; }
+  .room-tip strong { font-weight: 800; }
+  .room-tip span { color: var(--color-ink-soft); }
+  .room-hint { position: absolute; z-index: 4; right: clamp(1rem, 4vw, 4rem); bottom: 1.25rem; color: var(--color-wood-text-soft); font-size: 0.85rem; pointer-events: none; }
+  .room-list { position: absolute; z-index: 6; left: 1rem; bottom: 1rem; }
+  .room-list ul { display: flex; flex-wrap: wrap; gap: 0.4rem; max-width: 40rem; }
+  .room-list button { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .room-list button:focus-visible { position: static; width: auto; height: auto; clip-path: none; padding: 0.5rem 0.8rem; border-radius: 6px; background: var(--color-paper); color: var(--color-ink); font-size: 0.85rem; font-weight: 700; }
+
+  @media (width < 48rem) {
+    .room-stage { height: auto; min-height: 0; display: flex; flex-direction: column; overflow: visible; }
+    .intro { position: relative; left: auto; top: auto; width: auto; margin: 1rem; rotate: 0deg; }
+    .room { position: relative; inset: auto; height: 78svh; }
+    .room-hint { left: 1rem; right: 1rem; text-align: center; }
+  }
 }
