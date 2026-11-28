@@ -1,4 +1,3 @@
-import { useDarkMode, useReveal } from './hooks'
 import { profile } from './content'
 import { Header, MobileNav } from './sections/Nav'
 import { Hero } from './sections/Hero'
@@ -9,15 +8,12 @@ import { Life } from './sections/Life'
 import { Contact } from './sections/Contact'
 
 function App() {
-  const [darkMode, toggleDarkMode] = useDarkMode()
-  useReveal()
-
   return (
-    <div className="grain min-h-[100dvh] overflow-x-clip bg-cream text-ink transition-colors duration-500 dark:bg-night dark:text-paper">
-      <a href="#top" className="sr-only rounded-full bg-night px-4 py-2 text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50">Skip to content</a>
-      <Header darkMode={darkMode} onToggleTheme={toggleDarkMode} />
+    <div className="min-h-[100dvh] overflow-x-clip">
+      <a href="#top" className="sr-only rounded-md bg-body px-4 py-2 font-semibold text-plastic focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50">Skip to content</a>
+      <Header />
 
-      <main id="top" className="mx-auto max-w-6xl px-4 pb-32 sm:px-8 md:pb-24">
+      <main id="top" className="mx-auto max-w-7xl px-4 pb-28 sm:px-8 md:pb-16">
         <Hero />
         <About />
         <Work />
@@ -25,8 +21,8 @@ function App() {
         <Life />
         <Contact />
 
-        <footer className="mt-10 flex flex-col justify-between gap-2 border-t border-ink/10 pt-6 text-xs text-ink/60 sm:flex-row dark:border-white/10 dark:text-white/60">
-          <p>© {new Date().getFullYear()} {profile.name} · Designed &amp; coded in Charlottesville</p>
+        <footer className="flex flex-col justify-between gap-2 border-t border-plastic-line pt-6 text-sm text-body-soft sm:flex-row">
+          <p>© {new Date().getFullYear()} {profile.name} · Designed and built in Charlottesville</p>
           <p>React · TypeScript · Tailwind</p>
         </footer>
       </main>

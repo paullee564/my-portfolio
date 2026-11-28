@@ -1,46 +1,65 @@
+import { useEffect, useState, type CSSProperties } from 'react'
 import { profile } from '../content'
-import { Icon } from '../components/ui'
+import { faces, type FaceName } from '../components/faces'
+import { Swatch } from '../components/ui'
 
-const stops = [
-  { id: 'about', label: 'About' },
-  { id: 'work', label: 'Work' },
-  { id: 'experience', label: 'Experience' },
-  { id: 'life', label: 'Life' },
-  { id: 'contact', label: 'Contact' },
+const stops: { id: string; label: string; face: FaceName }[] = [
+  { id: 'about', label: 'About', face: 'yellow' },
+  { id: 'work', label: 'Work', face: 'blue' },
+  { id: 'experience', label: 'Experience', face: 'orange' },
+  { id: 'life', label: 'Life', face: 'green' },
+  { id: 'contact', label: 'Contact', face: 'red' },
 ]
 
-export function Header({ darkMode, onToggleTheme }: { darkMode: boolean; onToggleTheme: () => void }) {
+export function Header() {
   return (
-    <header className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 pt-5 sm:px-8 sm:pt-6">
-      <a href="#top" className="flex items-center gap-2.5 text-lg font-bold tracking-tight">
-        <span className="grid size-9 place-items-center rounded-xl bg-night font-mono text-xs text-butter shadow-[inset_0_1px_0_rgb(255_255_255/.15)] dark:bg-butter dark:text-night">{profile.initials}</span>
-        {profile.name}
-      </a>
-      <nav className="hidden items-center gap-1 rounded-full bg-white/60 p-1.5 text-sm font-semibold shadow-[0_8px_30px_-12px_rgb(27_35_50/.25)] ring-1 ring-ink/5 backdrop-blur md:flex dark:bg-white/5 dark:ring-white/10" aria-label="Main navigation">
-        {stops.map((stop, index) => (
-          <a key={stop.id} href={`#${stop.id}`} className="nav-link rounded-full px-3.5 py-2"><span className="mr-1.5 font-mono text-[10px] text-coral">0{index + 1}</span>{stop.label}</a>
-        ))}
-      </nav>
-      <button type="button" onClick={onToggleTheme} className="grid size-10 place-items-center rounded-full bg-white shadow-[0_8px_24px_-10px_rgb(27_35_50/.3)] ring-1 ring-ink/5 transition duration-500 ease-spring hover:rotate-12 active:scale-95 dark:bg-white/10 dark:ring-white/15" aria-label={`Switch to ${darkMode ? 'light' : 'dark'} mode`}>
-        <Icon name={darkMode ? 'sun' : 'moon'} className="size-4" />
-      </button>
+    <header className="sticky top-0 z-40 border-b border-plastic-line bg-plastic">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-6 px-4 sm:px-8">
+        <a href="#top" className="flex items-center gap-2.5 text-base font-bold tracking-tight">
+          <span aria-hidden="true" className="grid size-6 grid-cols-3 gap-[2px] rounded-[4px] bg-black p-[2px]">
+            {(['white', 'white', 'yellow', 'blue', 'white', 'orange', 'green', 'red', 'white'] as FaceName[]).map((face, index) => (
+              <span key={index} className="rounded-[1px]" style={{ background: faces[face].sticker }} />
+            ))}
+          </span>
+          {profile.name}
+        </a>
+        <nav aria-label="Main navigation" className="hidden md:block">
+          <ul className="flex items-center gap-1 text-sm font-semibold">
+            {stops.map((stop) => (
+              <li key={stop.id}>
+                <a href={`#${stop.id}`} className="nav-link" style={{ '--nav-accent': faces[stop.face].sticker } as CSSProperties}>{stop.label}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+        <a href={profile.resume} target="_blank" rel="noreferrer" className="action action-primary !min-h-9 !px-3.5 text-sm md:hidden">Résumé</a>
+      </div>
     </header>
   )
 }
 
 export function MobileNav() {
+  /* Hidden while the hero cube is on screen, so it never covers the cube or doubles its side buttons. */
+  const [overHero, setOverHero] = useState(() => typeof IntersectionObserver !== 'undefined')
+  useEffect(() => {
+    const hero = document.getElementById('intro')
+    if (!hero || typeof IntersectionObserver === 'undefined') return
+    const observer = new IntersectionObserver(([entry]) => setOverHero(Boolean(entry?.isIntersecting)), { threshold: 0.15 })
+    observer.observe(hero)
+    return () => observer.disconnect()
+  }, [])
+
   return (
-    <nav className="fixed inset-x-3 bottom-3 z-40 md:hidden" aria-label="Section navigation">
-      <ol className="route-bar flex items-center justify-between rounded-full bg-night/90 px-2 py-2 shadow-[0_20px_40px_-12px_rgb(27_35_50/.6)] ring-1 ring-white/10 backdrop-blur-xl">
+    <nav aria-label="Section navigation" inert={overHero} data-hidden={overHero} className="mobile-nav fixed inset-x-0 bottom-0 z-40 border-t border-plastic-line bg-plastic pb-[env(safe-area-inset-bottom)] md:hidden">
+      <ul className="grid grid-cols-5">
         {stops.map((stop) => (
-          <li key={stop.id} className="relative z-10">
-            <a href={`#${stop.id}`} className="flex flex-col items-center gap-1 rounded-full px-2 py-1 text-[11px] font-bold text-white/85 transition active:scale-95 active:text-butter">
-              <span className="size-2.5 rounded-full border-2 border-butter bg-night" aria-hidden="true" />
-              {stop.label}
+          <li key={stop.id}>
+            <a href={`#${stop.id}`} className="flex flex-col items-center gap-1.5 py-2.5 text-[0.72rem] font-semibold text-body-soft active:text-body">
+              <Swatch face={stop.face} />{stop.label}
             </a>
           </li>
         ))}
-      </ol>
+      </ul>
     </nav>
   )
 }

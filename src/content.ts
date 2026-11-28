@@ -9,8 +9,6 @@
 export interface Metric {
   value: string
   label: string
-  /* 0–1. When present, a progress bar is drawn under the metric. */
-  ratio?: number
 }
 
 export interface Photo {
@@ -19,31 +17,14 @@ export interface Photo {
   caption?: string
 }
 
-/*
- * The illustration on the right of each project card. `kind` picks the design:
- *  - steps:      numbered chips (the simple default for new projects)
- *  - factsLabel: a nutrition-label style card of facts
- *  - phone:      a wireframe phone with sticker labels
- *  - cards:      offset notification cards, one per step
- */
-export type ProjectVisual =
-  | { kind: 'steps'; steps: string[] }
-  | { kind: 'factsLabel'; title: string; subtitle: string; rows: [string, string][]; meter?: { label: string; percent: number }; footnote?: string }
-  | { kind: 'phone'; stickers: [string, string] }
-  | { kind: 'cards'; steps: string[]; highlight?: number }
-
 export interface Project {
   title: string
   period: string
   description: string
   impact: string
   tags: string[]
-  visual: ProjectVisual
-  /* Card colors: a CSS background and whether the text should be light. */
-  background: string
-  dark: boolean
-  /* Spans the full width and gets a "Latest" badge. Use on one project. */
-  featured?: boolean
+  /* The one number shown on the project's sticker. */
+  stat: Metric
 }
 
 export interface Role {
@@ -90,21 +71,7 @@ export const projects: Project[] = [
     description: 'Turns recipes from blog text, PDFs, and scanned images into traceable per-serving nutrition facts.',
     impact: 'JSON-LD extraction and Tesseract OCR, a deterministic ingredient parser, and USDA FoodData Central matching. Built test-first with 210 backend tests and 91% core coverage.',
     tags: ['Python', 'FastAPI', 'PostgreSQL', 'Redis', 'React', 'TypeScript', 'Docker'],
-    visual: {
-      kind: 'factsLabel',
-      title: 'Pipeline Facts',
-      subtitle: 'Per recipe imported',
-      rows: [
-        ['Input formats', 'Blog · PDF · scan'],
-        ['Ingredient data', 'USDA FoodData Central'],
-        ['Backend tests', '210'],
-      ],
-      meter: { label: 'Core coverage', percent: 91 },
-      footnote: 'Parse → classify → match → compute per-serving macro- and micronutrients.',
-    },
-    background: 'linear-gradient(155deg, #d3defd 0%, #aec2f6 100%)',
-    dark: false,
-    featured: true,
+    stat: { value: '210', label: 'Backend tests, 91% core coverage' },
   },
   {
     title: 'Hoos In Love',
@@ -112,9 +79,7 @@ export const projects: Project[] = [
     description: 'A React Native dating app for the UVA community, built with Project Code.',
     impact: 'A 15-table relational schema for swipes, matches, chats, and safety tools, plus compatibility scoring and multi-photo onboarding.',
     tags: ['React Native', 'PostgreSQL', 'Supabase'],
-    visual: { kind: 'phone', stickers: ['15 tables', 'It’s a match'] },
-    background: 'linear-gradient(155deg, #f8dc8f 0%, #f0bd4a 100%)',
-    dark: false,
+    stat: { value: '15', label: 'Tables in the relational schema' },
   },
   {
     title: 'UVA Sustainability Marketplace',
@@ -122,9 +87,7 @@ export const projects: Project[] = [
     description: 'A full-stack marketplace for the UVA community, built and deployed by an Agile team of four.',
     impact: 'Notification triggers, a transaction-state and buyer-request system, and a moderator dashboard with role-based suspension.',
     tags: ['Django', 'Python', 'PostgreSQL', 'AWS S3', 'Heroku'],
-    visual: { kind: 'cards', steps: ['Buyer request sent', 'Seller approved', 'Chat opened'], highlight: 1 },
-    background: 'linear-gradient(155deg, #2f5068 0%, #1d3346 100%)',
-    dark: true,
+    stat: { value: '4', label: 'People on the Agile team' },
   },
 ]
 
@@ -136,9 +99,9 @@ export const roles: Role[] = [
     period: 'May — Aug. 2026',
     summary: 'Built autonomous AI agents in Python for codebase Q&A, Kubernetes diagnostics, and merge-request review.',
     results: [
-      { value: '80%', label: 'GitLab codebase agent correct on a 50-question test set', ratio: 0.8 },
-      { value: '17/20', label: 'Kubernetes failure scenarios diagnosed correctly', ratio: 0.85 },
-      { value: '60%', label: 'Failing builds resolved by the MR reviewer across 30 MRs', ratio: 0.6 },
+      { value: '80%', label: 'GitLab codebase agent correct on a 50-question test set' },
+      { value: '17/20', label: 'Kubernetes failure scenarios diagnosed correctly' },
+      { value: '60%', label: 'Failing builds resolved by the MR reviewer across 30 MRs' },
       { value: '3', label: 'Agent frameworks benchmarked for an air-gapped environment' },
     ],
   },
