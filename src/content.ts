@@ -146,3 +146,6 @@ export const onRepeat = {
   title: 'True Romance',
   artist: 'Citizens!',
 }
+
+/* The anchor a project's index card on the desk opens straight to. */
+export const projectId = (title: string) => `project-${title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`

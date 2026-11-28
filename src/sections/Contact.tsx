@@ -3,7 +3,7 @@ import { Icon, Section } from '../components/ui'
 
 export function Contact() {
   return (
-    <Section id="contact" face="red" heading={<>Let&apos;s build something <em>useful.</em></>}>
+    <Section id="contact" heading={<>Let&apos;s build something <em>useful.</em></>}>
       <p className="prose-body">Open to Summer 2027 software engineering internships. Email is the fastest way to reach me.</p>
       <a href={`mailto:${profile.email}`} className="text-link mt-6 inline-block break-all text-[clamp(1.5rem,4vw,2.5rem)] font-bold tracking-tight [font-stretch:110%]">{profile.email}</a>
       <div className="mt-8 flex flex-wrap gap-3">

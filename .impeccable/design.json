@@ -1,361 +1,293 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-19T02:28:05Z",
+  "generatedAt": "2026-11-28T02:55:31.288462+00:00",
   "title": "Design System: Paul Lee Portfolio",
   "extensions": {
     "colorMeta": {
-      "plastic": {
-        "role": "neutral",
-        "displayName": "Black Plastic",
-        "canonical": "#121212",
-        "tonalRamp": [
-          "oklch(15% 0.0 89.9)",
-          "oklch(25% 0.0 89.9)",
-          "oklch(35% 0.0 89.9)",
-          "oklch(45% 0.0 89.9)",
-          "oklch(55% 0.0 89.9)",
-          "oklch(68% 0.0 89.9)",
-          "oklch(82% 0.0 89.9)",
-          "oklch(95% 0.0 89.9)"
-        ]
-      },
-      "plastic-raised": {
-        "role": "neutral",
-        "displayName": "Raised Plastic",
-        "canonical": "#1c1c1c",
-        "tonalRamp": [
-          "oklch(15% 0.0 89.9)",
-          "oklch(25% 0.0 89.9)",
-          "oklch(35% 0.0 89.9)",
-          "oklch(45% 0.0 89.9)",
-          "oklch(55% 0.0 89.9)",
-          "oklch(68% 0.0 89.9)",
-          "oklch(82% 0.0 89.9)",
-          "oklch(95% 0.0 89.9)"
-        ]
-      },
-      "plastic-line": {
-        "role": "neutral",
-        "displayName": "Plastic Seam",
-        "canonical": "#2a2a2a",
-        "tonalRamp": [
-          "oklch(15% 0.0 89.9)",
-          "oklch(25% 0.0 89.9)",
-          "oklch(35% 0.0 89.9)",
-          "oklch(45% 0.0 89.9)",
-          "oklch(55% 0.0 89.9)",
-          "oklch(68% 0.0 89.9)",
-          "oklch(82% 0.0 89.9)",
-          "oklch(95% 0.0 89.9)"
-        ]
-      },
-      "plastic-gap": {
-        "role": "neutral",
-        "displayName": "Gap Black",
-        "canonical": "#070707",
-        "tonalRamp": [
-          "oklch(15% 0.0 89.9)",
-          "oklch(25% 0.0 89.9)",
-          "oklch(35% 0.0 89.9)",
-          "oklch(45% 0.0 89.9)",
-          "oklch(55% 0.0 89.9)",
-          "oklch(68% 0.0 89.9)",
-          "oklch(82% 0.0 89.9)",
-          "oklch(95% 0.0 89.9)"
-        ]
-      },
-      "body": {
-        "role": "neutral",
-        "displayName": "Sticker Paper",
-        "canonical": "#f2f2ee",
-        "tonalRamp": [
-          "oklch(15% 0.002 106.5)",
-          "oklch(25% 0.003 106.5)",
-          "oklch(35% 0.005 106.5)",
-          "oklch(45% 0.005 106.5)",
-          "oklch(55% 0.005 106.5)",
-          "oklch(68% 0.005 106.5)",
-          "oklch(82% 0.003 106.5)",
-          "oklch(95% 0.001 106.5)"
-        ]
-      },
-      "body-soft": {
-        "role": "neutral",
-        "displayName": "Worn Paper",
-        "canonical": "#b3b3ad",
-        "tonalRamp": [
-          "oklch(15% 0.003 106.6)",
-          "oklch(25% 0.005 106.6)",
-          "oklch(35% 0.007 106.6)",
-          "oklch(45% 0.008 106.6)",
-          "oklch(55% 0.008 106.6)",
-          "oklch(68% 0.007 106.6)",
-          "oklch(82% 0.004 106.6)",
-          "oklch(95% 0.001 106.6)"
-        ]
-      },
-      "sticker-ink": {
-        "role": "neutral",
-        "displayName": "Sticker Ink",
-        "canonical": "#141414",
-        "tonalRamp": [
-          "oklch(15% 0.0 89.9)",
-          "oklch(25% 0.0 89.9)",
-          "oklch(35% 0.0 89.9)",
-          "oklch(45% 0.0 89.9)",
-          "oklch(55% 0.0 89.9)",
-          "oklch(68% 0.0 89.9)",
-          "oklch(82% 0.0 89.9)",
-          "oklch(95% 0.0 89.9)"
-        ]
-      },
-      "sticker-ink-light": {
-        "role": "neutral",
-        "displayName": "White Ink",
-        "canonical": "#ffffff",
-        "tonalRamp": [
-          "oklch(15% 0.0 89.9)",
-          "oklch(25% 0.0 89.9)",
-          "oklch(35% 0.0 89.9)",
-          "oklch(45% 0.0 89.9)",
-          "oklch(55% 0.0 89.9)",
-          "oklch(68% 0.0 89.9)",
-          "oklch(82% 0.0 89.9)",
-          "oklch(95% 0.0 89.9)"
-        ]
-      },
-      "sticker-white": {
+      "wood": {
         "role": "secondary",
-        "displayName": "Sticker White",
-        "canonical": "#f2f2ee",
+        "displayName": "Walnut",
+        "canonical": "#4a2f1f",
         "tonalRamp": [
-          "oklch(15% 0.002 106.5)",
-          "oklch(25% 0.003 106.5)",
-          "oklch(35% 0.005 106.5)",
-          "oklch(45% 0.005 106.5)",
-          "oklch(55% 0.005 106.5)",
-          "oklch(68% 0.005 106.5)",
-          "oklch(82% 0.003 106.5)",
-          "oklch(95% 0.001 106.5)"
+          "#2f241d",
+          "#573e30",
+          "#82583f",
+          "#b1714b",
+          "#bf9277",
+          "#cdb2a3",
+          "#dfd2cb",
+          "#f5f2f0"
         ]
       },
-      "sticker-yellow": {
+      "wood-deep": {
         "role": "secondary",
-        "displayName": "Sticker Yellow",
-        "canonical": "#ffd500",
+        "displayName": "Deep Walnut",
+        "canonical": "#2b1b12",
         "tonalRamp": [
-          "oklch(15% 0.063 94.5)",
-          "oklch(25% 0.109 94.5)",
-          "oklch(35% 0.154 94.5)",
-          "oklch(45% 0.181 94.5)",
-          "oklch(55% 0.181 94.5)",
-          "oklch(68% 0.154 94.5)",
-          "oklch(82% 0.091 94.5)",
-          "oklch(95% 0.027 94.5)"
+          "#2f241d",
+          "#573e30",
+          "#82573f",
+          "#b16f4b",
+          "#bf9177",
+          "#cdb2a3",
+          "#dfd2cb",
+          "#f5f2f0"
         ]
       },
-      "sticker-blue": {
+      "wood-text": {
+        "role": "neutral",
+        "displayName": "Wood Text",
+        "canonical": "#f3e9dc",
+        "tonalRamp": [
+          "#31281b",
+          "#5b462c",
+          "#896638",
+          "#bb8641",
+          "#c6a070",
+          "#d1bb9e",
+          "#e1d7c9",
+          "#f5f3ef"
+        ]
+      },
+      "wood-text-soft": {
+        "role": "neutral",
+        "displayName": "Soft Wood Text",
+        "canonical": "#d2bea6",
+        "tonalRamp": [
+          "#2e271f",
+          "#534534",
+          "#7c6345",
+          "#a78155",
+          "#b79d7e",
+          "#c9baa7",
+          "#ddd6cd",
+          "#f4f2f0"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#f7f6f2",
+        "tonalRamp": [
+          "#2c2921",
+          "#4f4a38",
+          "#746c4d",
+          "#9b8f60",
+          "#b0a786",
+          "#c4bfac",
+          "#dbd9cf",
+          "#f4f3f1"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Card Stock",
+        "canonical": "#fcfcfa",
+        "tonalRamp": [
+          "#2c2c21",
+          "#4f4f37",
+          "#75754c",
+          "#9d9d5f",
+          "#b1b185",
+          "#c5c5ab",
+          "#dbdbcf",
+          "#f4f4f1"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#171717",
+        "tonalRamp": [
+          "#262626",
+          "#434343",
+          "#616161",
+          "#7e7e7e",
+          "#9b9b9b",
+          "#b8b8b8",
+          "#d5d5d5",
+          "#f2f2f2"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#56544f",
+        "tonalRamp": [
+          "#272725",
+          "#454441",
+          "#64625d",
+          "#838078",
+          "#9f9c97",
+          "#bab9b6",
+          "#d6d6d4",
+          "#f2f2f2"
+        ]
+      },
+      "ink-label": {
         "role": "secondary",
-        "displayName": "Sticker Blue",
-        "canonical": "#0b5bc9",
+        "displayName": "Label Green",
+        "canonical": "#1f5a41",
         "tonalRamp": [
-          "oklch(15% 0.065 259.1)",
-          "oklch(25% 0.111 259.1)",
-          "oklch(35% 0.158 259.1)",
-          "oklch(45% 0.185 259.1)",
-          "oklch(55% 0.185 259.1)",
-          "oklch(68% 0.158 259.1)",
-          "oklch(82% 0.093 259.1)",
-          "oklch(95% 0.028 259.1)"
+          "#1b3128",
+          "#2c5b47",
+          "#388967",
+          "#41ba87",
+          "#70c5a1",
+          "#9fd1bc",
+          "#c9e1d7",
+          "#eff5f3"
         ]
       },
-      "sticker-orange": {
+      "rule": {
+        "role": "neutral",
+        "displayName": "Pencil Rule",
+        "canonical": "#dcdad3",
+        "tonalRamp": [
+          "#292824",
+          "#49463e",
+          "#6a6657",
+          "#8c866f",
+          "#a5a091",
+          "#bebbb2",
+          "#d8d7d2",
+          "#f3f3f2"
+        ]
+      },
+      "highlight": {
         "role": "primary",
-        "displayName": "Cube Orange",
-        "canonical": "#ff5f14",
+        "displayName": "Highlighter Yellow",
+        "canonical": "#ffe14d",
         "tonalRamp": [
-          "oklch(15% 0.073 40.2)",
-          "oklch(25% 0.125 40.2)",
-          "oklch(35% 0.177 40.2)",
-          "oklch(45% 0.208 40.2)",
-          "oklch(55% 0.208 40.2)",
-          "oklch(68% 0.177 40.2)",
-          "oklch(82% 0.104 40.2)",
-          "oklch(95% 0.031 40.2)"
-        ]
-      },
-      "sticker-green": {
-        "role": "secondary",
-        "displayName": "Sticker Green",
-        "canonical": "#00a865",
-        "tonalRamp": [
-          "oklch(15% 0.054 156.6)",
-          "oklch(25% 0.093 156.6)",
-          "oklch(35% 0.131 156.6)",
-          "oklch(45% 0.154 156.6)",
-          "oklch(55% 0.154 156.6)",
-          "oklch(68% 0.131 156.6)",
-          "oklch(82% 0.077 156.6)",
-          "oklch(95% 0.023 156.6)"
-        ]
-      },
-      "sticker-red": {
-        "role": "secondary",
-        "displayName": "Sticker Red",
-        "canonical": "#d0233f",
-        "tonalRamp": [
-          "oklch(15% 0.072 19.5)",
-          "oklch(25% 0.123 19.5)",
-          "oklch(35% 0.174 19.5)",
-          "oklch(45% 0.204 19.5)",
-          "oklch(55% 0.204 19.5)",
-          "oklch(68% 0.174 19.5)",
-          "oklch(82% 0.102 19.5)",
-          "oklch(95% 0.031 19.5)"
-        ]
-      },
-      "blue-on-body": {
-        "role": "secondary",
-        "displayName": "Sky Blue",
-        "canonical": "#6aa2f2",
-        "tonalRamp": [
-          "oklch(15% 0.046 257.4)",
-          "oklch(25% 0.079 257.4)",
-          "oklch(35% 0.112 257.4)",
-          "oklch(45% 0.132 257.4)",
-          "oklch(55% 0.132 257.4)",
-          "oklch(68% 0.112 257.4)",
-          "oklch(82% 0.066 257.4)",
-          "oklch(95% 0.02 257.4)"
-        ]
-      },
-      "orange-on-body": {
-        "role": "primary",
-        "displayName": "Lifted Orange",
-        "canonical": "#ff7a3d",
-        "tonalRamp": [
-          "oklch(15% 0.062 43.2)",
-          "oklch(25% 0.107 43.2)",
-          "oklch(35% 0.151 43.2)",
-          "oklch(45% 0.178 43.2)",
-          "oklch(55% 0.178 43.2)",
-          "oklch(68% 0.151 43.2)",
-          "oklch(82% 0.089 43.2)",
-          "oklch(95% 0.027 43.2)"
-        ]
-      },
-      "green-on-body": {
-        "role": "secondary",
-        "displayName": "Mint",
-        "canonical": "#2fd08e",
-        "tonalRamp": [
-          "oklch(15% 0.056 160.1)",
-          "oklch(25% 0.096 160.1)",
-          "oklch(35% 0.136 160.1)",
-          "oklch(45% 0.16 160.1)",
-          "oklch(55% 0.16 160.1)",
-          "oklch(68% 0.136 160.1)",
-          "oklch(82% 0.08 160.1)",
-          "oklch(95% 0.024 160.1)"
-        ]
-      },
-      "red-on-body": {
-        "role": "secondary",
-        "displayName": "Coral Red",
-        "canonical": "#ff5c74",
-        "tonalRamp": [
-          "oklch(15% 0.069 15.2)",
-          "oklch(25% 0.119 15.2)",
-          "oklch(35% 0.168 15.2)",
-          "oklch(45% 0.198 15.2)",
-          "oklch(55% 0.198 15.2)",
-          "oklch(68% 0.168 15.2)",
-          "oklch(82% 0.099 15.2)",
-          "oklch(95% 0.03 15.2)"
+          "#3c3510",
+          "#746313",
+          "#b3970e",
+          "#fad001",
+          "#f2d544",
+          "#ecdb84",
+          "#eee6bc",
+          "#f8f6ec"
         ]
       }
     },
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "The name in the hero only, title case on two lines."
+        "purpose": "The name on the résumé sheet only."
       },
       "headline": {
         "displayName": "Headline",
-        "purpose": "Section headings, sticky beside content on wide screens; last words take the face's on-body color."
+        "purpose": "Story headings with one marked phrase."
       },
       "title": {
         "displayName": "Title",
-        "purpose": "Project and role names."
-      },
-      "lead": {
-        "displayName": "Lead",
-        "purpose": "The hero intro line, max 34ch; 1.25rem on phones."
+        "purpose": "Project and role titles inside stories."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Reading prose in worn paper, max 62ch."
+        "purpose": "Long prose in stories, max 62ch."
       },
       "label": {
         "displayName": "Label",
-        "purpose": "Definition-list terms in the face's on-body color, sentence case."
+        "purpose": "Definition-list labels in label green; nav at 600."
       },
-      "poster": {
-        "displayName": "Poster",
-        "purpose": "Big type on a cube face: 800, width 125, font-size 0.78 of one sticker row, line-height one row plus one gap. Mid lines 0.21 of a row."
-      },
-      "stat": {
-        "displayName": "Stat",
-        "purpose": "Result numerals: 800, width 118, 1.875rem, tabular, face on-body color."
+      "screen": {
+        "displayName": "Screen",
+        "purpose": "Monospace file list on the laptop display only."
       }
     },
     "shadows": [
       {
-        "name": "gap-spread",
-        "value": "0 0 0 var(--gap) #070707",
-        "purpose": "Paints the plastic gap around transparent cut lines over a photo or big-type block. A drawing tool, not depth."
+        "name": "on-desk",
+        "value": "0 1px 1px rgb(25 12 4 / .3), 0 12px 24px -10px rgb(20 9 2 / .7)",
+        "purpose": "Every paper, card and plastic object lying on the desk."
       },
       {
-        "name": "seam-outline",
-        "value": "inset 0 0 0 1px #2a2a2a",
-        "purpose": "1px hairline on quiet buttons and the pressed side button, standing in for a border."
+        "name": "held",
+        "value": "0 2px 2px rgb(25 12 4 / .3), 0 30px 44px -14px rgb(20 9 2 / .75)",
+        "purpose": "An object while dragged, with scale 1.035."
+      },
+      {
+        "name": "prop",
+        "value": "filter: drop-shadow(0 6px 8px rgb(20 9 2 / .55))",
+        "purpose": "SVG props: mug, plant, pencil."
+      },
+      {
+        "name": "lamp-light",
+        "value": "radial-gradient(38% 50% at var(--lx) var(--ly), rgb(255 222 170 / .6), rgb(255 196 128 / .26) 45%, transparent 75%); mix-blend-mode: soft-light",
+        "purpose": "Warm pool under the lamp; follows the lamp when dragged."
+      },
+      {
+        "name": "lamp-off",
+        "value": "rgb(8 4 2 / .55)",
+        "purpose": "Dark wash over the desk when the lamp is off."
+      },
+      {
+        "name": "story-scrim",
+        "value": "rgb(20 10 4 / .5)",
+        "purpose": "Behind an opening or closing story panel."
+      },
+      {
+        "name": "book-spine",
+        "value": "linear-gradient(90deg, rgb(0 0 0 / .35), rgb(255 255 255 / .12) 60%, transparent) over left 7%",
+        "purpose": "Paperback binding shading."
+      },
+      {
+        "name": "walnut-ground",
+        "value": "radial-gradient(120% 90% at 60% 30%, transparent 40%, rgb(20 10 4 / .45) 100%), fractalNoise grain SVG (baseFrequency 0.004 0.11, 900x300), linear-gradient(180deg, #553524, #45291b)",
+        "purpose": "The desk surface and page ground."
       }
     ],
     "motion": [
       {
-        "name": "ease-turn",
-        "value": "cubic-bezier(.16, 1, .3, 1)",
-        "purpose": "All movement: cube turn, arrow nudge, nav underline, mobile nav slide, photo zoom."
+        "name": "ease-out-quart",
+        "value": "cubic-bezier(.25, 1, .5, 1)",
+        "purpose": "Hover and held scale, nav underline, lamp fade, story content rise."
       },
       {
-        "name": "cube-turn",
-        "value": "750ms ease-turn",
-        "purpose": "Cube rotation to a snapped face; disabled while dragging."
+        "name": "zoom",
+        "value": "cubic-bezier(0.32, 0.72, 0, 1)",
+        "purpose": "Story panel grow and shrink: steep start, soft landing."
       },
       {
-        "name": "color-change",
-        "value": "200-250ms ease",
-        "purpose": "Background and text color on hover."
+        "name": "story-open",
+        "value": "panel transform from object (incl. rotation, 6px radius) to full screen 520ms zoom; scrim 0 to 1 420ms ease-out; content translateY(14px) and fade 280ms delay 240ms ease-out-quart",
+        "purpose": "Clicking an object or a nav link."
       },
       {
-        "name": "nav-underline",
-        "value": "300ms ease-turn",
-        "purpose": "Sticker-colored underline scaling in from the left."
+        "name": "story-close",
+        "value": "content fade 120ms ease-out; panel shrink onto object 400ms delay 60ms zoom; scrim fade 380ms delay 60ms; mid-open close reverses running animations",
+        "purpose": "Back to desk, Escape, browser Back."
       },
       {
-        "name": "mobile-nav-slide",
-        "value": "350ms ease-turn",
-        "purpose": "Bottom bar sliding away while the hero is visible."
+        "name": "story-reduced",
+        "value": "opacity crossfade 180ms in, 150ms out",
+        "purpose": "prefers-reduced-motion or no origin object."
       },
       {
-        "name": "photo-zoom",
-        "value": "600ms ease-turn, scale 1.03",
-        "purpose": "Linked photo faces on hover."
+        "name": "lamp-toggle",
+        "value": "opacity 400ms ease-out-quart",
+        "purpose": "Light pool and off wash."
+      },
+      {
+        "name": "desk-hover",
+        "value": "scale 1.015, 200ms ease-out-quart",
+        "purpose": "Fine pointers only."
+      },
+      {
+        "name": "press",
+        "value": "scale 0.97 (buttons) / 0.96 (Back to desk), 120ms ease",
+        "purpose": "Press feedback."
+      },
+      {
+        "name": "desk-drag",
+        "value": "5px threshold; 1:1 tracking; velocity from last 80ms of samples; friction v *= 0.0025^dt; spring +overflow*60*dt past an 8px inset; stop under 4px/s; dt capped at 32ms",
+        "purpose": "Mouse and pen from 768px. Touch never drags; reduced motion zeroes release velocity; only picked-up objects rise in z-order."
       },
       {
         "name": "reduced-motion",
-        "value": "transition-duration 0.01ms",
-        "purpose": "prefers-reduced-motion removes all transitions and smooth scroll."
+        "value": "transitions 0.01ms, no CSS animation",
+        "purpose": "prefers-reduced-motion: reduce."
       }
     ],
     "breakpoints": [
@@ -365,15 +297,15 @@
       },
       {
         "name": "md",
-        "value": "768px"
+        "value": "48rem (768px): free-placed desk, drag, props and lamp"
       },
       {
         "name": "lg",
-        "value": "1024px"
+        "value": "1024px: story 5:7 split"
       },
       {
         "name": "xl",
-        "value": "1280px"
+        "value": "1280px: footer desk hint"
       }
     ]
   },
@@ -382,110 +314,139 @@
       "name": "Primary Action",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "The single primary action per view (the résumé): cube orange with sticker ink.",
-      "html": "<a class=\"ds-action ds-action-primary\" href=\"#\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" fill=\"none\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Z\"/><path d=\"M14 3v5h5M9 13h6M9 17h6\"/></svg>Résumé (PDF)</a>",
-      "css": ".ds-action { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 3rem; padding: 0 1.15rem; border-radius: 7px; font-family: Archivo, system-ui, sans-serif; font-weight: 700; font-size: 0.95rem; text-decoration: none; transition: background-color 200ms ease; } .ds-action-primary { background: #ff5f14; color: #141414; } .ds-action-primary:hover { background: #ff7a3d; } .ds-action:focus-visible { outline: 2px solid #f2f2ee; outline-offset: 3px; }"
+      "description": "Solid ink button printed on paper; the résumé PDF.",
+      "html": "<button class=\"ds-action ds-action-primary\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" fill=\"none\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Z\"/><path d=\"M14 3v5h5M9 13h6M9 17h6\"/></svg>Résumé (PDF)</button>",
+      "css": ".ds-action{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:2.75rem;padding:0 1.1rem;border:0;border-radius:6px;font-family:Archivo,system-ui,sans-serif;font-weight:700;font-size:.95rem;cursor:pointer;transition:background-color 200ms ease,translate 160ms cubic-bezier(.25,1,.5,1),scale 120ms ease,box-shadow 200ms ease}.ds-action:active{scale:.97}.ds-action:focus-visible{outline:2px solid #ffe14d;outline-offset:3px}.ds-action-primary{background:#171717;color:#f7f6f2}.ds-action-primary:hover{background:#333;translate:0 -1px}"
     },
     {
       "name": "Quiet Action",
       "kind": "button",
       "refersTo": "button-quiet",
-      "description": "Secondary contact actions on raised plastic with a 1px seam.",
-      "html": "<a class=\"ds-action-q\" href=\"#\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" fill=\"none\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/><path d=\"m22 7-10 6L2 7\"/></svg>Email me</a>",
-      "css": ".ds-action-q { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 3rem; padding: 0 1.15rem; border-radius: 7px; font-family: Archivo, system-ui, sans-serif; font-weight: 700; font-size: 0.95rem; text-decoration: none; background: var(--color-plastic-raised, #1c1c1c); color: var(--color-body, #f2f2ee); box-shadow: inset 0 0 0 1px var(--color-plastic-line, #2a2a2a); transition: background-color 200ms ease; } .ds-action-q:hover { background: #262626; } .ds-action-q:focus-visible { outline: 2px solid #f2f2ee; outline-offset: 3px; }"
+      "description": "Outlined secondary action on paper; email and social links.",
+      "html": "<button class=\"ds-action ds-action-quiet\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" fill=\"none\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/><path d=\"m22 7-10 6L2 7\"/></svg>Email me</button>",
+      "css": ".ds-action{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:2.75rem;padding:0 1.1rem;border:0;border-radius:6px;font-family:Archivo,system-ui,sans-serif;font-weight:700;font-size:.95rem;cursor:pointer;transition:background-color 200ms ease,translate 160ms cubic-bezier(.25,1,.5,1),scale 120ms ease,box-shadow 200ms ease}.ds-action:active{scale:.97}.ds-action:focus-visible{outline:2px solid #ffe14d;outline-offset:3px}.ds-action-quiet{background:transparent;color:#171717;box-shadow:inset 0 0 0 1.5px color-mix(in oklab,#171717 22%,transparent)}.ds-action-quiet:hover{box-shadow:inset 0 0 0 1.5px #171717;translate:0 -1px}"
     },
     {
-      "name": "Side Button",
-      "kind": "chip",
-      "refersTo": "side-button",
-      "description": "Cube controls: a face swatch and the side's name; pressed shows the facing side.",
-      "html": "<div class=\"ds-sides\"><button class=\"ds-side\" aria-pressed=\"true\"><span class=\"ds-sw\" style=\"background:#f2f2ee\"></span>Hi</button><button class=\"ds-side\" aria-pressed=\"false\"><span class=\"ds-sw\" style=\"background:#ffd500\"></span>About</button><button class=\"ds-side\" aria-pressed=\"false\"><span class=\"ds-sw\" style=\"background:#0b5bc9\"></span>Work</button></div>",
-      "css": ".ds-sides { display: flex; gap: 0.375rem; padding: 1rem; background: #121212; } .ds-side { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.25rem; padding: 0 0.7rem; border: 0; border-radius: 6px; background: transparent; font-family: Archivo, system-ui, sans-serif; font-size: 0.85rem; font-weight: 600; color: #b3b3ad; cursor: pointer; transition: background-color 200ms ease, color 200ms ease; } .ds-side:hover { background: #1c1c1c; color: #f2f2ee; } .ds-side[aria-pressed=\"true\"] { background: #1c1c1c; color: #f2f2ee; box-shadow: inset 0 0 0 1px #2a2a2a; } .ds-side:focus-visible { outline: 2px solid #f2f2ee; outline-offset: 3px; } .ds-sw { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }"
-    },
-    {
-      "name": "Header Navigation",
+      "name": "Header Nav",
       "kind": "nav",
       "refersTo": "nav-link",
-      "description": "Sticky header links; hover draws an underline in the section's sticker color.",
-      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-link\" href=\"#\" style=\"--accent:#ffd500\">About</a><a class=\"ds-nav-link\" href=\"#\" style=\"--accent:#0b5bc9\">Work</a><a class=\"ds-nav-link\" href=\"#\" style=\"--accent:#ff5f14\">Experience</a><a class=\"ds-nav-link\" href=\"#\" style=\"--accent:#00a865\">Life</a><a class=\"ds-nav-link\" href=\"#\" style=\"--accent:#d0233f\">Contact</a></nav>",
-      "css": ".ds-nav { display: flex; gap: 0.25rem; padding: 0 1rem; height: 4rem; align-items: center; background: #121212; border-bottom: 1px solid #2a2a2a; font-family: Archivo, system-ui, sans-serif; font-size: 0.875rem; font-weight: 600; } .ds-nav-link { position: relative; display: block; padding: 0.5rem 0.75rem; color: #b3b3ad; text-decoration: none; transition: color 200ms ease; } .ds-nav-link::after { content: \"\"; position: absolute; left: 0.75rem; right: 0.75rem; bottom: 0.2rem; height: 2px; border-radius: 1px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform 300ms cubic-bezier(.16,1,.3,1); } .ds-nav-link:hover { color: #f2f2ee; } .ds-nav-link:hover::after { transform: scaleX(1); } .ds-nav-link:focus-visible { outline: 2px solid #f2f2ee; outline-offset: 3px; border-radius: 4px; }"
+      "description": "Sticky deep-walnut bar; each link opens a story from its object.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-nav-name\">Paul Lee</span><span><button class=\"ds-nav-link\">About</button><button class=\"ds-nav-link\">Work</button><button class=\"ds-nav-link\">Experience</button><button class=\"ds-nav-link\">Life</button><button class=\"ds-nav-link\">Contact</button></span></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;justify-content:space-between;height:4rem;padding:0 1.5rem;background:#2b1b12;border-bottom:1px solid rgb(255 255 255 / .15);font-family:Archivo,system-ui,sans-serif;}.ds-nav-name{color:#f3e9dc;font-weight:700}.ds-nav-link{position:relative;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .75rem;background:none;border:0;color:#d2bea6;font:600 .875rem Archivo,system-ui,sans-serif;cursor:pointer;transition:color 200ms ease}.ds-nav-link::after{content:\"\";position:absolute;left:.75rem;right:.75rem;bottom:.55rem;height:2px;background:#ffe14d;transform:scaleX(0);transform-origin:left;transition:transform 300ms cubic-bezier(.25,1,.5,1)}.ds-nav-link:hover{color:#f3e9dc}.ds-nav-link:hover::after{transform:scaleX(1)}.ds-nav-link:focus-visible{outline:2px solid #ffe14d;outline-offset:3px}"
     },
     {
-      "name": "Cube Face (poster)",
-      "kind": "custom",
-      "refersTo": "face",
-      "description": "One face: a 3×3 sticker block with plastic gaps drawn over row-locked big type and one small line inside a single sticker.",
-      "html": "<a class=\"ds-face\" href=\"#\" style=\"--face:#ffd500;--ink:#141414\"><span class=\"ds-cut\"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></span><span class=\"ds-poster\"><span class=\"ds-big\">3.92</span><span class=\"ds-small\">GPA in computer science</span></span></a>",
-      "css": ".ds-face { --s: 240px; --gap: 6px; --row: calc((var(--s) - 4 * var(--gap)) / 3); position: relative; display: block; width: var(--s); height: var(--s); padding: var(--gap); box-sizing: border-box; background: #070707; border-radius: 12px; overflow: hidden; text-decoration: none; font-family: Archivo, system-ui, sans-serif; } .ds-cut { position: absolute; inset: var(--gap); display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, 1fr); gap: var(--gap); border-radius: 6px; overflow: hidden; background: var(--face); transition: background-color 250ms ease; } .ds-face:hover .ds-cut { background: color-mix(in oklab, var(--face) 86%, black); } .ds-cut span { position: relative; z-index: 1; border-radius: 6px; box-shadow: 0 0 0 var(--gap) #070707; } .ds-poster { position: absolute; z-index: 0; inset: var(--gap); display: flex; flex-direction: column; justify-content: space-between; padding: 0 0.7rem 0.7rem; color: var(--ink); } .ds-big { font-stretch: 125%; font-variation-settings: 'wdth' 125; font-weight: 800; font-size: calc(var(--row) * 0.78); line-height: calc(var(--row) + var(--gap)); letter-spacing: -0.045em; } .ds-small { width: calc(var(--row) - 1.4rem); font-size: 0.72rem; font-weight: 650; line-height: 1.25; } .ds-face:focus-visible { outline: 2px solid #141414; outline-offset: -4px; }"
+      "name": "Résumé Sheet",
+      "kind": "card",
+      "refersTo": "resume-sheet",
+      "description": "The paper sheet carrying the name, intro and marked ask, lying on walnut.",
+      "html": "<div class=\"ds-wood\"><div class=\"ds-sheet\"><h1 class=\"ds-display\">Paul<br>Lee</h1><p class=\"ds-ask\"><span class=\"ds-mark\">Looking for a Summer 2027 SWE internship.</span></p></div></div>",
+      "css": ".ds-wood{padding:2rem;background:linear-gradient(180deg,#553524,#45291b)}.ds-sheet{background:#f7f6f2;color:#171717;border-radius:3px;padding:1.75rem;rotate:-1.2deg;box-shadow:0 1px 1px rgb(25 12 4 / .3),0 12px 24px -10px rgb(20 9 2 / .7);font-family:Archivo,system-ui,sans-serif;}.ds-display{margin:0;font-size:4rem;font-weight:800;font-stretch:125%;letter-spacing:-.035em;line-height:.88}.ds-ask{margin:1rem 0 0;font-weight:600}.ds-mark{background:linear-gradient(transparent 58%,#ffe14d 58%,#ffe14d 92%,transparent 92%);padding-inline:.06em}"
     },
     {
-      "name": "Cut Caption",
-      "kind": "custom",
-      "refersTo": "cut-caption",
-      "description": "A small sticker-colored tag set in the corner of a photo face.",
-      "html": "<span class=\"ds-cap-wrap\"><span class=\"ds-caption\">Hi, I’m Paul</span></span>",
-      "css": ".ds-cap-wrap { display: block; padding: 1.5rem; background: #2a2a2a; } .ds-caption { display: inline-block; padding: 0.35rem 0.6rem; border-radius: 4px; background: #f2f2ee; color: #141414; font-family: Archivo, system-ui, sans-serif; font-size: 0.95rem; font-weight: 700; line-height: 1.2; }"
+      "name": "Polaroid",
+      "kind": "card",
+      "refersTo": "polaroid",
+      "description": "Card-stock photo frame with a caption in the deep bottom border.",
+      "html": "<div class=\"ds-wood\"><figure class=\"ds-polaroid\"><div class=\"ds-photo\"></div><figcaption>Hi, I’m Paul</figcaption></figure></div>",
+      "css": ".ds-wood{padding:2rem;background:linear-gradient(180deg,#553524,#45291b)}.ds-polaroid{margin:0;width:11rem;background:#fcfcfa;padding:.7rem .7rem 0;border-radius:2px;rotate:5deg;box-shadow:0 1px 1px rgb(25 12 4 / .3),0 12px 24px -10px rgb(20 9 2 / .7);font-family:Archivo,system-ui,sans-serif;transition:scale 200ms cubic-bezier(.25,1,.5,1)}.ds-polaroid:hover{scale:1.015}.ds-photo{aspect-ratio:1;background:linear-gradient(135deg,#8a9bb0,#cdd6df)}.ds-polaroid figcaption{padding:.7rem .15rem .9rem;font-size:.9rem;font-weight:600;line-height:1.25;color:#171717}"
     },
     {
-      "name": "Section Heading",
+      "name": "Sticky Note",
+      "kind": "card",
+      "refersTo": "sticky-note",
+      "description": "Highlighter-yellow square that opens Contact.",
+      "html": "<div class=\"ds-wood\"><button class=\"ds-sticky\"><span class=\"ds-sticky-title\">Say hi</span><span class=\"ds-sticky-mail\">hello@example.com</span></button></div>",
+      "css": ".ds-wood{padding:2rem;background:linear-gradient(180deg,#553524,#45291b)}.ds-sticky{display:block;width:10rem;text-align:left;border:0;background:#ffe14d;color:#171717;padding:1.1rem 1.1rem 1.3rem;border-radius:1px;rotate:6deg;cursor:grab;box-shadow:0 1px 1px rgb(25 12 4 / .3),0 12px 24px -10px rgb(20 9 2 / .7);font-family:Archivo,system-ui,sans-serif;transition:scale 200ms cubic-bezier(.25,1,.5,1)}.ds-sticky:hover{scale:1.015}.ds-sticky:focus-visible{outline:2px solid #ffe14d;outline-offset:3px}.ds-sticky-title{display:block;font-size:1.5rem;font-weight:800;font-stretch:120%;letter-spacing:-.025em}.ds-sticky-mail{display:block;margin-top:.5rem;font-size:.75rem;font-weight:600}"
+    },
+    {
+      "name": "Internship Badge",
+      "kind": "card",
+      "refersTo": "badge",
+      "description": "Card-stock clip badge with a pill slot and a row of result numbers; opens Experience.",
+      "html": "<div class=\"ds-wood\"><div class=\"ds-badge\"><span class=\"ds-slot\"></span><span class=\"ds-co\">Company</span><span class=\"ds-role\">Software Engineering Intern</span><span class=\"ds-nums\"><span>40%</span><span>3x</span><span>12</span></span></div></div>",
+      "css": ".ds-wood{padding:2rem;background:linear-gradient(180deg,#553524,#45291b)}.ds-badge{width:11rem;background:#fcfcfa;color:#171717;border-radius:6px;padding:1rem;rotate:-7deg;box-shadow:0 1px 1px rgb(25 12 4 / .3),0 12px 24px -10px rgb(20 9 2 / .7);font-family:Archivo,system-ui,sans-serif;}.ds-slot{display:block;width:28%;height:.45rem;margin:0 auto .9rem;border-radius:999px;background:#2b1b12}.ds-co{display:block;font-size:1.125rem;font-weight:800;font-stretch:112%;letter-spacing:-.025em}.ds-role{display:block;margin-top:.25rem;font-size:.875rem;font-weight:600}.ds-nums{display:flex;gap:.75rem;margin-top:.75rem;padding-top:.75rem;border-top:1px solid #dcdad3;font-size:.875rem;font-weight:700;font-variant-numeric:tabular-nums}"
+    },
+    {
+      "name": "Laptop",
       "kind": "custom",
-      "refersTo": "headline",
-      "description": "Section heading whose last words wear the section's on-body face color.",
-      "html": "<div class=\"ds-sec\" style=\"--on:#6aa2f2\"><h2 class=\"ds-h\">Projects with <em>purpose.</em></h2><p class=\"ds-p\">Body prose in worn paper, held to 62 characters.</p></div>",
-      "css": ".ds-sec { padding: 2rem 1rem; background: #121212; border-top: 1px solid #2a2a2a; font-family: Archivo, system-ui, sans-serif; } .ds-h { margin: 0; font-stretch: 112%; font-variation-settings: 'wdth' 112; font-weight: 750; font-size: clamp(2rem, 4.6vw, 3.5rem); line-height: 1; letter-spacing: -0.03em; color: #f2f2ee; max-width: 18ch; text-wrap: balance; } .ds-h em { font-style: normal; color: var(--on); } .ds-p { margin: 1.5rem 0 0; font-size: 1.0625rem; line-height: 1.7; color: #b3b3ad; max-width: 62ch; }"
+      "refersTo": "laptop",
+      "description": "Laptop opened flat: black-glass screen with a mono file list over an aluminium deck; opens Work.",
+      "html": "<div class=\"ds-wood\"><div class=\"ds-laptop\"><div class=\"ds-screen\"><div class=\"ds-display-mono\"><div class=\"ds-bar\"><i></i><i></i><i></i><span>~/projects</span></div><div class=\"ds-files\"><span><b>transit-app/</b>2k riders</span><span><b>study-bot/</b>300 users</span></div></div></div><div class=\"ds-hinge\"></div><div class=\"ds-deck\"><div class=\"ds-keys\"></div><div class=\"ds-pad\"></div></div></div></div>",
+      "css": ".ds-wood{padding:2rem;background:linear-gradient(180deg,#553524,#45291b)}.ds-laptop{width:20rem;border-radius:10px;background:#c7cad0;rotate:-2deg;box-shadow:0 1px 1px rgb(25 12 4 / .3),0 12px 24px -10px rgb(20 9 2 / .7);}.ds-screen{background:#1b1d21;border-radius:10px 10px 2px 2px;padding:3.5%}.ds-display-mono{background:#0f1115;border-radius:3px;color:#d9dde4;font:.72rem/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;aspect-ratio:16/10;overflow:hidden}.ds-bar{display:flex;gap:.35rem;align-items:center;padding:.45rem .6rem;border-bottom:1px solid #23262c;color:#8b93a1}.ds-bar i{width:.5rem;height:.5rem;border-radius:50%;background:#3a3f48}.ds-bar span{margin-left:.5rem}.ds-files{display:grid;gap:.6rem;padding:.6rem .75rem;color:#9aa3b2}.ds-files b{display:block;color:#fff;font-weight:600}.ds-hinge{height:6px;background:linear-gradient(#9da1a8,#b9bcc2)}.ds-deck{padding:4% 5% 5%;background:#cfd2d7;border-radius:0 0 10px 10px}.ds-keys{height:0;padding-bottom:34%;border-radius:4px;background-color:#2a2c31;background-image:linear-gradient(90deg,#cfd2d7 1.5px,transparent 1.5px),linear-gradient(#cfd2d7 1.5px,transparent 1.5px);background-size:calc(100% / 14) 20%,100% 20%}.ds-pad{width:38%;margin:4% auto 0;height:0;padding-bottom:20%;border-radius:5px;background:#c2c5cb;box-shadow:inset 0 0 0 1px #b3b6bc}"
+    },
+    {
+      "name": "Story Panel",
+      "kind": "custom",
+      "refersTo": "story-panel-card",
+      "description": "Full-screen story in the material of its object, with the sticky Back to desk pill and a marked headline.",
+      "html": "<div class=\"ds-story\"><button class=\"ds-close\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/></svg>Back to desk</button><h2 class=\"ds-head\">Where I’ve <em>shipped.</em></h2><p class=\"ds-body\">One story per object, read in that object’s material.</p></div>",
+      "css": ".ds-story{background:#fcfcfa;color:#171717;padding:1.5rem 2rem 2.5rem;font-family:Archivo,system-ui,sans-serif;}.ds-close{float:right;display:inline-flex;align-items:center;gap:.45rem;min-height:2.75rem;padding:0 1rem;border:0;border-radius:999px;background:#171717;color:#f7f6f2;font:700 .875rem Archivo,system-ui,sans-serif;cursor:pointer;transition:scale 120ms ease,background-color 200ms ease}.ds-close:hover{background:#333}.ds-close:active{scale:.96}.ds-close:focus-visible{outline:2px solid #ffe14d;outline-offset:3px}.ds-head{clear:both;margin:1rem 0 0;max-width:16ch;font-size:2.5rem;font-weight:750;font-stretch:112%;line-height:1.02;letter-spacing:-.03em}.ds-head em{font-style:normal;background:linear-gradient(transparent 58%,#ffe14d 58%,#ffe14d 92%,transparent 92%);padding-inline:.06em}.ds-body{max-width:62ch;font-size:1.0625rem;line-height:1.7;color:#56544f}"
     }
   ],
   "narrative": {
-    "northStar": "The Solved Cube",
-    "overview": "The site is a Rubik's cube held up against black plastic. The page ground is the cube's body; every surface that carries content is a flat sticker in one of six cube colors, separated by the near-black plastic gap. A visitor turns the cube in the hero to preview six ideas, one per face, then reads the full detail in plain sections below, each wearing its face's color as its only accent.\n\nDensity is low and type is loud. One grotesk family carries everything, with the width axis doing the work other systems hand to a second typeface: expanded and heavy for the name and the cube's big type, normal width for reading. Color is never decorative; it is a key. Each section owns one face, and that color appears in its swatch, its heading's last words, its labels and tags, and nowhere else.\n\nThe world is flat on purpose. Stickers have small, squarish corners and no depth beyond the 3D cube itself. Photos and big type that span several stickers are cut by the plastic gaps drawn over them, so the grid of nine is never broken.",
+    "northStar": "The Desk Under the Lamp",
+    "overview": "The whole site is one desk seen from directly overhead: dark walnut with long stretched grain, darker toward its edges, lit by a warm pool from a brass desk lamp in the top-right corner. Everything that carries content is a real flat object lying on it: the résumé sheet, polaroids, a laptop opened flat with the project list on its screen, a clip-on internship badge, a paperback, a highlighter-yellow sticky note. Around them sit the things that make it a real desk: a coffee mug with a ring stain, a potted plant, a pencil, a small Rubik's cube. Nothing scrolls below the desk.\n\nObjects lie at slight angles the way things land, cast soft shadows onto the wood, and can be picked up with a mouse or pen and thrown. Clicking a content object zooms it: its outline grows, straightens and fills the screen in that object's own material, and the story is read there. Back to desk shrinks it home onto the object. The lamp is a switch; turning it off dims the whole desk.\n\nThe palette is wood under paper: two warm wood tones for ground and chrome, cool white paper and card, near-black ink, and one accent, highlighter yellow, used the way a marker is. Type is one variable family, Archivo, pushed wide and heavy for the name and headings and left at normal width for reading; monospace appears only on the laptop's screen. The build refuses the hero-plus-card-grid page, cream paper, and the previous Rubik's-cube world (the cube on the desk is a toy, not a system).",
     "keyCharacteristics": [
-      "Near-black plastic ground; six flat sticker colors, one per section.",
-      "One family (Archivo), hierarchy by width axis and weight.",
-      "A 3×3 sticker grid with plastic gaps cut through anything that spans it.",
-      "Small squarish radii; nothing reaches pill shape.",
-      "No gradients, glows, or elevation shadows; the only real depth is the rotating CSS 3D cube."
+      "Walnut ground: a stretched fractal-noise grain over a warm vertical gradient with a dark radial vignette.",
+      "A lamp-light overlay (soft-light radial pool) that follows the lamp when it is dragged, and a dark overlay that fades in when the lamp is switched off.",
+      "One accent: highlighter yellow as marker strokes, the sticky note, the Contact story, focus rings, selection and the nav underline.",
+      "Archivo variable: 125% width and 800 for the name, 112% for story headings, normal width for body.",
+      "Soft two-layer shadows under paper objects; drop-shadow filters under illustrated props; a deeper shadow and 103.5% scale while held.",
+      "Click-to-zoom stories: 520ms open on a steep-start curve, 400ms close, reversible mid-flight, linkable by #hash.",
+      "Physical drag on mouse and pen from 768px: 1:1 tracking, friction glide, spring back inside the desk. Touch never drags."
     ],
     "rules": [
       {
-        "name": "The One Face, One Color Rule",
-        "body": "Every section is assigned exactly one face color (About yellow, Work blue, Experience orange, Life green, Contact red; the hero is white). Within that section the color appears only as its swatch, the heading's emphasized words, list labels, tags, and stat numerals. A section never borrows another face's color.",
+        "name": "The One Marker Rule",
+        "body": "Yellow is the only accent and it behaves like a highlighter: a stroke behind words, a sticky note, a focus ring, the Contact panel. No yellow text, no yellow borders, no second accent.",
         "section": "colors"
       },
       {
-        "name": "The Two Values Per Hue Rule",
-        "body": "A face color has a sticker value (fills) and an on-body value (text on black). Sticker blue and sticker red are fill colors only; never set text on black in them. Use the on-body variant.",
+        "name": "The Wood and Paper Rule",
+        "body": "Content sits on paper or card; ground and chrome are wood. Text on wood uses only wood-text or wood-text-soft; text on paper uses ink, ink-soft or ink-label.",
         "section": "colors"
       },
       {
-        "name": "The Width Is the Voice Rule",
-        "body": "Hierarchy comes from Archivo's width axis and weight, never a second family. Expanded (110–125) for anything announced; normal width for anything read.",
+        "name": "The Props Are Not Palette Rule",
+        "body": "Prop material colors live only inside their illustrations. They never become UI fills, text colors or story tones.",
+        "section": "colors"
+      },
+      {
+        "name": "The Stretch Means Heading Rule",
+        "body": "Width above 100% is reserved for the name, headings and object titles. Body copy, captions and buttons stay at normal width.",
         "section": "typography"
       },
       {
-        "name": "The Row-Locked Type Rule",
-        "body": "Type painted across a cube face is sized to sticker rows so plastic gaps never slice through a letter horizontally. Small type on a face stays inside a single sticker's width.",
+        "name": "The Screen Owns Mono Rule",
+        "body": "Monospace appears only on the laptop's display. Numbers elsewhere use Archivo with tabular figures.",
         "section": "typography"
       },
       {
-        "name": "The Flat Sticker Rule",
-        "body": "Stickers are flat color. Hover darkens a sticker by mixing 14% black into its color; it never lifts, glows, or gains a shadow.",
+        "name": "The On-The-Desk Rule",
+        "body": "Only things lying on the desk cast shadows. If it is printed on paper, part of the chrome, or a story panel, it is flat.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Light Is a Layer Rule",
+        "body": "Lighting is an overlay over the whole desk, never a per-object glow.",
         "section": "elevation"
       }
     ],
     "dos": [
-      "Do give every new section one face color and use its on-body variant for text accents on black.",
-      "Do build anything that spans stickers as a cut block, with the plastic gap drawn over it.",
-      "Do lock big type on a face to sticker rows (0.78 × row size, line-height row + gap).",
-      "Do set hierarchy with Archivo's width axis: 125 for display and poster, 112 for headings, 110 for titles, normal for body.",
-      "Do keep the single primary action in cube orange with sticker ink.",
-      "Do use ease-turn (`cubic-bezier(.16, 1, .3, 1)`) for movement and 200–250ms ease for color changes, and honor reduced motion."
+      "Do add new content as a new object lying on the desk, with the lying-on-the-desk shadow, a small rotation, and its own story panel in its material.",
+      "Do mark one key phrase per heading with the yellow marker stroke, and switch it to an ink underline on a yellow panel.",
+      "Do keep objects physical: 1:1 drag on mouse and pen, glide and spring on release, never drag on touch, and stop dead under reduced motion.",
+      "Do open and close every story with the zoom from and back to its object, and crossfade under reduced motion.",
+      "Do gate hover effects behind `(hover: hover) and (pointer: fine)`.",
+      "Do keep text on the wood to wood-text and soft wood-text, and colored ink on paper to label green."
     ],
     "donts": [
-      "Don't add gradients, glows, bezels, meters, or elevation shadows; box-shadow is only for painting gaps and 1px seams.",
-      "Don't round anything into a pill; corners stop at 12px on a face and 7px on a control.",
-      "Don't set text on black in sticker blue or sticker red.",
-      "Don't introduce a second typeface or a seventh accent color.",
-      "Don't wrap section content in cards; use seam rules and the section grid."
+      "Don't add a second accent color or lift prop material colors into the UI.",
+      "Don't shadow anything printed on paper, the header, or a story panel.",
+      "Don't use monospace outside the laptop screen, or stretched Archivo for body copy.",
+      "Don't put content below the desk or lay it out as a hero over a grid of identical cards.",
+      "Don't use cream paper; paper and card stay cool white against the walnut.",
+      "Don't bring back the Rubik's-cube sticker palette as section colors; the toy cube is the only place those colors appear."
     ]
   }
 }
