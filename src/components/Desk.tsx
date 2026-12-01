@@ -1,5 +1,5 @@
 import { useCallback, useRef, useState, type CSSProperties, type MouseEvent, type PointerEvent, type ReactNode } from 'react'
-import { job, nowReading, photos, profile, projects, roles } from '../content'
+import { baking as bakes, job, nowReading, profile, projects, roles } from '../content'
 import { Icon } from './ui'
 import { useStory, type StoryId } from './storyContext'
 
@@ -224,7 +224,7 @@ function PencilArt() {
 /* The whole site: Paul's desk under a lamp. Every object is real content and opens its story full screen. */
 export function Desk() {
   const [lead] = roles
-  const [baking] = photos
+  const baking = bakes.favorites[1]
   const results = lead?.results?.slice(0, 3) ?? []
   const [lampOn, setLampOn] = useState(true)
   const lightRef = useRef<HTMLDivElement>(null)
@@ -291,11 +291,11 @@ export function Desk() {
           </DeskItem>
         )}
 
-        <DeskItem spot={{ x: 44, y: 70, w: 10, r: -10 }} story="life" focusId="reading" label={`Reading ${nowReading.title}. Open Life`} className="book">
+        <DeskItem spot={{ x: 44, y: 70, w: 10, r: -10 }} story="reading" label={`Reading ${nowReading.title}. Open Reading`} className="book">
           {nowReading.cover ? <img src={nowReading.cover.src} alt={nowReading.cover.alt} draggable={false} /> : <span className="block p-4 font-bold">{nowReading.title}</span>}
         </DeskItem>
 
-        <DeskItem spot={{ x: 24, y: 70, w: 15, r: -5 }} story="life" label={`Open Life: ${job.title}`} className="polaroid max-md:order-7">
+        <DeskItem spot={{ x: 24, y: 70, w: 15, r: -5 }} story="bus" label={`Open ${job.title}`} className="polaroid max-md:order-7">
           <figure className="m-0">
             <img src={job.photo.src} alt={job.photo.alt} draggable={false} className="object-[50%_30%]" />
             <figcaption>Yes, I drive the campus bus</figcaption>
@@ -303,10 +303,10 @@ export function Desk() {
         </DeskItem>
 
         {baking && (
-          <DeskItem spot={{ x: 80, y: 66, w: 13, r: 8 }} story="life" focusId="photos" label="Open Life" className="polaroid max-md:order-7">
+          <DeskItem spot={{ x: 80, y: 66, w: 13, r: 8 }} story="baking" label="Open Baking" className="polaroid max-md:order-7">
             <figure className="m-0">
               <img src={baking.src} alt={baking.alt} draggable={false} />
-              <figcaption>{baking.caption}</figcaption>
+              <figcaption>Homemade {baking.name.toLowerCase()}</figcaption>
             </figure>
           </DeskItem>
         )}

@@ -5,17 +5,25 @@ import { Work } from '../sections/Work'
 import { Experience } from '../sections/Experience'
 import { Life } from '../sections/Life'
 import { Contact } from '../sections/Contact'
+import { Baking, Bus, Cubing, Lifting, Reading, Running, Trips } from '../sections/Hobbies'
 import { Icon } from './ui'
 
 
 /* Each story opens in the material of the object it came from. */
-type Tone = 'card' | 'paper' | 'highlight' | 'screen' | 'album'
+type Tone = 'card' | 'paper' | 'highlight' | 'screen' | 'album' | 'iron'
 const stories: Record<StoryId, { title: string; tone: Tone; body: (focus?: string) => ReactNode }> = {
   about: { title: 'About', tone: 'paper', body: () => <About /> },
   work: { title: 'Work', tone: 'screen', body: (focus) => <Work focus={focus} /> },
   experience: { title: 'Experience', tone: 'card', body: () => <Experience /> },
   life: { title: 'Life', tone: 'album', body: () => <Life /> },
   contact: { title: 'Contact', tone: 'highlight', body: () => <Contact /> },
+  running: { title: 'Running', tone: 'paper', body: () => <Running /> },
+  lifting: { title: 'Lifting', tone: 'iron', body: () => <Lifting /> },
+  baking: { title: 'Baking', tone: 'card', body: () => <Baking /> },
+  reading: { title: 'Reading', tone: 'paper', body: () => <Reading /> },
+  cubing: { title: 'Cubing', tone: 'screen', body: () => <Cubing /> },
+  bus: { title: 'Driving for UTS', tone: 'card', body: () => <Bus /> },
+  trips: { title: 'Road trips', tone: 'album', body: () => <Trips /> },
 }
 const isStory = (value: string): value is StoryId => value in stories
 
@@ -54,6 +62,7 @@ export function StoryProvider({ children }: { children: ReactNode }) {
   const onClosed = useRef<(() => void) | undefined>(undefined)
   const phase = useRef<'closed' | 'opening' | 'open' | 'closing'>('closed')
   const running = useRef<Animation[]>([])
+  const swapping = useRef(false)
 
   const findOrigin = (id: StoryId) => document.querySelector<HTMLElement>(`[data-story="${id}"]`)
 
@@ -123,9 +132,39 @@ export function StoryProvider({ children }: { children: ReactNode }) {
     setOpenId(id)
   }, [])
 
+  /* From inside one story to another: the panel stays, its page crossfades, and closing fades instead of zooming. */
+  const go = useCallback((id: StoryId) => {
+    if (phase.current !== 'open') return
+    const content = contentRef.current
+    const swap = () => {
+      if (origin.current) origin.current.style.visibility = ''
+      origin.current = null
+      setFocus(undefined)
+      // Keep whether this story pushed a history entry, so closing still knows whether to go Back.
+      const pushed = Boolean((history.state as { story?: string } | null)?.story)
+      history.replaceState(pushed ? { story: id } : null, '', `#${id}`)
+      swapping.current = true
+      setOpenId(id)
+    }
+    if (!content || reducedMotion()) return swap()
+    content.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 140, easing: 'ease-out', fill: 'forwards' }).finished.then(swap, swap)
+  }, [])
+
   // Run the zoom once the dialog has rendered with its story.
   useEffect(() => {
     if (!openId) return
+    if (swapping.current) {
+      swapping.current = false
+      const panel = panelRef.current
+      const content = contentRef.current
+      if (panel) panel.scrollTop = 0
+      if (content) {
+        content.getAnimations().forEach((animation) => animation.cancel())
+        content.animate([{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], { duration: 240, easing: OUT })
+      }
+      dialogRef.current?.querySelector<HTMLElement>('.story-close')?.focus({ preventScroll: true })
+      return
+    }
     const dialog = dialogRef.current
     const panel = panelRef.current
     const content = contentRef.current
@@ -192,7 +231,7 @@ export function StoryProvider({ children }: { children: ReactNode }) {
   const story = openId ? stories[openId] : null
 
   return (
-    <StoryContext.Provider value={{ open }}>
+    <StoryContext.Provider value={{ open, go }}>
       {children}
       <dialog
         ref={dialogRef}

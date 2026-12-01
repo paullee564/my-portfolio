@@ -234,6 +234,90 @@ a, button { -webkit-tap-highlight-color: transparent; }
   .hobby-tag { padding: 0.55rem 0.95rem; border-radius: 4px; background: #f3e9dc; color: var(--color-ink); font-weight: 700; }
   .record { width: 7rem; height: 7rem; border-radius: 50%; background: radial-gradient(circle, var(--color-highlight) 0 16%, #111 16.5% 18%, #1c1c1c 18.5%), repeating-radial-gradient(circle, #1a1a1a 0 2px, #222 2px 4px); }
 
+  /* Hobby pages. */
+  .tone-iron { background: #1b1d20; color: #eef0f4; }
+  .tone-iron .section-heading em { background: none; color: var(--color-highlight); }
+  .tone-iron .story-close { background: var(--color-paper); color: var(--color-ink); }
+
+  .stat-row { display: flex; flex-wrap: wrap; gap: 1.5rem 2.5rem; }
+  .stat-row dt { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-ink-label); }
+  .stat-row dd { margin-top: 0.3rem; font-size: 1.6rem; font-weight: 800; letter-spacing: -0.01em; font-stretch: 110%; }
+
+  /* Running: a race bib and the course as a ruler. */
+  .bib { position: relative; container-type: inline-size; width: min(100%, 26rem); aspect-ratio: 5 / 4; padding: 1.4rem 1.6rem; background: #fdfdfb; border-radius: 6px; rotate: -2.5deg; box-shadow: 0 2px 3px rgb(0 0 0 / .15), 0 30px 50px -24px rgb(0 0 0 / .45); display: flex; flex-direction: column; color: var(--color-ink); }
+  .bib > i { position: absolute; width: 0.7rem; height: 0.7rem; border-radius: 50%; background: #c8c4bc; box-shadow: inset 0 1px 1px rgb(0 0 0 / .35); }
+  .bib > i:nth-child(1) { top: 0.7rem; left: 0.7rem; } .bib > i:nth-child(2) { top: 0.7rem; right: 0.7rem; }
+  .bib > i:nth-child(3) { bottom: 0.7rem; left: 0.7rem; } .bib > i:nth-child(4) { bottom: 0.7rem; right: 0.7rem; }
+  .bib-band { margin: 0.4rem -0.4rem 0; padding: 0.45rem 0.8rem; border-radius: 3px; background: #1f3a8a; color: #fff; font-size: 0.85rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; text-align: center; }
+  .bib-number { margin: auto 0 0; text-align: center; font-size: 22cqw; font-weight: 900; font-stretch: 112%; letter-spacing: -0.04em; line-height: 0.9; font-variant-numeric: tabular-nums; }
+  .bib-unit { margin: 0.2rem 0 auto; text-align: center; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--color-ink-soft); }
+  .bib-small { width: 100%; aspect-ratio: auto; height: 100%; padding: 0.7rem 0.9rem; rotate: -3deg; scale: 0.82; }
+  .bib-small .bib-band { font-size: 0.6rem; } .bib-small .bib-number { font-size: 22cqw; } .bib-small .bib-unit { font-size: 0.6rem; }
+  .bib-small > i { width: 0.45rem; height: 0.45rem; }
+
+  .course { position: relative; height: 0.9rem; margin: 0 1.5rem 0 0.5rem; border-radius: 999px; background: linear-gradient(90deg, var(--color-ink) 0 50%, #1f3a8a 50% 100%); }
+  .course-mark { position: absolute; top: 50%; translate: -50% -50%; width: 2px; height: 2.2rem; background: var(--color-ink); }
+  .course-mark b { position: absolute; top: calc(100% + 0.4rem); left: 50%; translate: -50% 0; font-size: 0.85rem; font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .course-half, .course-finish { height: 3.4rem; background: #1f3a8a; }
+  .course-half b, .course-finish b { top: auto; bottom: calc(100% + 0.4rem); color: #1f3a8a; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.75rem; }
+  .course-finish b { left: auto; right: 0; translate: 0 0; }
+  @media (width < 40rem) { .course-mark:not(.course-half, .course-finish):nth-of-type(even) b { display: none; } }
+
+  /* Lifting: barbells loaded with real plates. */
+  .lift { display: grid; grid-template-columns: minmax(9rem, auto) minmax(0, 1fr); grid-template-areas: "label bar" "label plates"; align-items: center; gap: 0.4rem 2rem; padding: 1.4rem 1.6rem; border-radius: 10px; background: #23262a; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .06); }
+  .lift-label { grid-area: label; }
+  .lift .barbell { grid-area: bar; }
+  .lift-plates { grid-area: plates; text-align: center; font-family: var(--font-mono); font-size: 0.8rem; color: #8b9099; }
+  @media (width < 40rem) { .lift { grid-template-columns: 1fr; grid-template-areas: "label" "bar" "plates"; } }
+  .barbell { display: flex; align-items: center; justify-content: center; gap: 2px; height: 7rem; }
+  .barbell .bar { flex: 1; min-width: 3rem; max-width: 22rem; height: 0.55rem; border-radius: 2px; background: repeating-linear-gradient(90deg, #b9bcc2 0 2px, #9da1a8 2px 4px); }
+  .barbell .sleeve { width: 1.6rem; height: 0.8rem; border-radius: 2px; background: linear-gradient(#e2e4e8, #8e9299); }
+  .barbell .collar { width: 0.5rem; height: 1.4rem; border-radius: 2px; background: linear-gradient(#d4d6da, #7c8087); }
+  .plate { display: block; flex: none; width: 1rem; border-radius: 3px; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .08), inset -3px 0 0 rgb(0 0 0 / .2); }
+  .plate-45 { height: 100%; background: #2d62c6; }
+  .plate-35 { height: 86%; background: #e3b324; }
+  .plate-25 { height: 72%; background: #2f8f4e; }
+  .plate-10 { height: 52%; width: 0.7rem; background: #e9e9e6; }
+  .plate-5, .plate-2-5 { height: 40%; width: 0.55rem; background: #45494f; }
+  .barbell-small { height: 4.5rem; padding: 0 1rem; width: 80%; }
+  .barbell-small .plate { width: 0.55rem; } .barbell-small .bar { height: 0.3rem; } .barbell-small .sleeve { width: 0.8rem; height: 0.45rem; } .barbell-small .collar { width: 0.3rem; height: 0.8rem; }
+
+  /* Baking: recipe cards. */
+  .recipe { background: #fffdf8; padding: 0.75rem; border-radius: 6px; box-shadow: 0 1px 0 rgb(0 0 0 / .08), 0 18px 30px -20px rgb(60 30 10 / .45); background-image: repeating-linear-gradient(transparent 0 1.75rem, rgb(31 90 65 / .08) 1.75rem calc(1.75rem + 1px)); }
+  .recipe-name { display: flex; align-items: baseline; gap: 0.75rem; padding: 0.9rem 0.25rem 0.35rem; font-size: 1.5rem; font-weight: 800; letter-spacing: -0.01em; font-stretch: 110%; }
+  .recipe-name span { font-family: var(--font-mono); font-size: 0.85rem; font-weight: 600; color: var(--color-ink-label); }
+  .tone-card .print { box-shadow: 0 1px 2px rgb(0 0 0 / .15), 0 16px 26px -16px rgb(60 30 10 / .5); }
+
+  /* Reading: typeset covers for the series. */
+  .type-cover { display: flex; flex-direction: column; justify-content: space-between; min-height: 15rem; padding: 1.6rem; border-radius: 3px 8px 8px 3px; box-shadow: inset 6px 0 0 rgb(0 0 0 / .25), 0 24px 40px -20px rgb(0 0 0 / .5); }
+  .type-cover-title { font-size: clamp(2rem, 4.5vw, 3rem); font-weight: 900; font-stretch: 120%; letter-spacing: -0.02em; line-height: 0.95; text-transform: uppercase; }
+  .type-cover-author { font-size: 0.9rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
+  .cover-red { background: #7d1414; color: #f1c86b; }
+  .cover-night { background: #172033; color: #e9e1cf; }
+
+  /* Cubing: a stackmat timer and the face after each step. */
+  .timer { display: flex; align-items: center; gap: 1rem; padding: 1.2rem 1.6rem; border-radius: 14px; background: #0b0c0f; box-shadow: 0 0 0 1px #2a2e36, inset 0 2px 10px rgb(0 0 0 / .6); }
+  .timer-label { font-family: var(--font-mono); font-size: 0.8rem; font-weight: 700; color: #0b0c0f; background: var(--color-highlight); padding: 0.2rem 0.45rem; border-radius: 3px; }
+  .timer-digits { font-family: var(--font-mono); font-size: clamp(4rem, 10vw, 6.5rem); font-weight: 700; line-height: 1; color: #ff5a4a; text-shadow: 0 0 18px rgb(255 90 74 / .45); font-variant-numeric: tabular-nums; }
+  .step { padding: 1.4rem; border-radius: 10px; background: #181b20; box-shadow: 0 0 0 1px #2a2e36; }
+  .cube-face { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; width: 9rem; padding: 6px; border-radius: 10px; background: #0b0c0f; }
+  .cube-face i { aspect-ratio: 1; border-radius: 4px; }
+  .cube-face-small { width: 5.5rem; gap: 3px; padding: 4px; border-radius: 8px; }
+  .cube-face-small i { border-radius: 3px; }
+
+  /* Life: the contents page. */
+  .life-tile { display: block; width: 100%; height: 100%; padding: 0.75rem 0.75rem 1.2rem; text-align: left; border-radius: 8px; background: rgb(255 255 255 / .05); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .08); transition: translate 200ms var(--ease-out-quart), background-color 200ms ease, scale 120ms ease; }
+  .life-tile:active { scale: 0.98; }
+  .life-tile-art { position: relative; display: grid; place-items: center; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 5px; background: #3a2618; }
+  .life-tile-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: scale 400ms var(--ease-out-quart); }
+  @media (width >= 40rem) { li:first-child > .life-tile .life-tile-art { aspect-ratio: 32 / 9.6; } .life-tile-art .bib-small { width: 32%; } }
+  .life-tile-art .bib-small { width: 62%; height: 78%; }
+  .life-tile > span:not(.life-tile-art) { padding-inline: 0.25rem; }
+  @media (hover: hover) and (pointer: fine) {
+    .life-tile:hover { translate: 0 -2px; background: rgb(255 255 255 / .09); }
+    .life-tile:hover .life-tile-art img:not(.object-contain) { scale: 1.03; }
+  }
+
   /* What was clicked in the room gets a brief marker flash when its story opens. */
   .story-focus { animation: story-focus 1.8s var(--ease-out-quart); }
   @keyframes story-focus { 0%, 40% { box-shadow: 0 0 0 4px var(--color-highlight); } 100% { box-shadow: 0 0 0 4px transparent; } }

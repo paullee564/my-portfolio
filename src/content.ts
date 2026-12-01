@@ -124,16 +124,76 @@ export const job = {
   label: 'On the job',
   title: 'Driving for UTS',
   text: 'Fun fact: I hold a commercial driver’s license, so my part-time job is driving a transit bus for University Transit Service, UVA’s bus system.',
+  tenure: 'About a year',
+  why: 'The best part is the people: the other drivers, and riders I would never meet in a classroom.',
   photo: { src: '/images/paul-portrait.jpg', alt: 'Paul in the driver’s seat of a UTS bus, turning to smile at the camera' },
 }
 
-export const photos: Photo[] = [
-  { src: '/images/baking.jpg', alt: 'Freshly baked chocolate-glazed donuts', caption: 'Baking, then sharing.' },
-  { src: '/images/lake.jpg', alt: 'A mountain lake framed by evergreens', caption: 'More time outside.' },
-  { src: '/images/caving.jpg', alt: 'A caving trip with a friend', caption: 'Always up to explore.' },
-]
+/* Each hobby has its own page, opened from its object in the room. */
+export const running = {
+  race: 'Paris Marathon',
+  year: 2027,
+  km: 42.195,
+  miles: 26.2,
+}
 
-export const hobbies: string[] = ['Running', 'Baking', 'Bodybuilding', 'Reading', 'Rubik’s cube']
+export const lifting = {
+  style: 'Bodybuilding-focused, science-based',
+  split: 'Full body',
+  perWeek: 3,
+  /* Best lifts in pounds, on a 45 lb bar. */
+  lifts: [
+    { name: 'Bench', lb: 295 },
+    { name: 'Squat', lb: 315 },
+    { name: 'Deadlift', lb: 455 },
+  ],
+}
+
+export const baking: { favorites: (Photo & { name: string })[]; more: (Photo & { name: string })[] } = {
+  favorites: [
+    { name: 'Pizza', src: '/images/baking/pizza.webp', alt: 'A homemade cheese pizza with a blistered crust, cooling on a wire rack' },
+    { name: 'Doughnuts', src: '/images/baking/doughnuts.webp', alt: 'A tray of homemade glazed doughnuts: chocolate, pink and classic glaze' },
+    { name: 'Biscoff cheesecake', src: '/images/baking/biscoff-cheesecake.webp', alt: 'A whole Biscoff cheesecake topped with crushed cookie crumbs' },
+    { name: 'Sticky toffee pudding', src: '/images/baking/sticky-toffee.webp', alt: 'A sticky toffee pudding with glossy toffee sauce on a blue-rimmed plate' },
+  ],
+  more: [
+    { name: 'Cinnamon rolls', src: '/images/baking/cinnamon-rolls.webp', alt: 'A pan of cinnamon rolls with cream cheese icing' },
+    { name: 'Chocolate chip cookies', src: '/images/baking/cookies.webp', alt: 'Six large chocolate chip cookies cooling on a rack' },
+    { name: 'Cannoli', src: '/images/baking.jpg', alt: 'A plate of homemade cannoli dusted with powdered sugar, the ends studded with chocolate chips' },
+    { name: 'Rolls with pink icing', src: '/images/baking/strawberry-rolls.webp', alt: 'A pan of sweet rolls with pink icing' },
+    { name: 'Cookies-and-cream rolls', src: '/images/baking/oreo-rolls.webp', alt: 'A pan of iced rolls topped with crushed chocolate cookies' },
+    { name: 'Another batch of cookies', src: '/images/baking/cookies-rack.webp', alt: 'Thin, crisp chocolate chip cookies on a cooling rack' },
+  ],
+}
+
+export const reading = {
+  favorites: [
+    { series: 'Red Rising', author: 'Pierce Brown' },
+    { series: 'The Will of the Many', author: 'James Islington' },
+  ],
+}
+
+export const cubing = {
+  best: 12.8,
+  method: 'CFOP',
+  steps: [
+    { name: 'Cross', note: 'Four edges around the first center' },
+    { name: 'F2L', note: 'First two layers, pair by pair' },
+    { name: 'OLL', note: '2-look: orient the last layer in two algorithms' },
+    { name: 'PLL', note: 'Full PLL: all 21 cases, one look' },
+  ],
+}
+
+export const trips: { title: string; text: string; photos: Photo[] } = {
+  title: 'Two road trips',
+  text: 'One through Canada, one along the West Coast.',
+  photos: [
+    { src: '/images/trips/glacier-lake.webp', alt: 'Paul giving two thumbs up in front of a half-frozen mountain lake' },
+    { src: '/images/lake.jpg', alt: 'A mountain lake framed by evergreens' },
+    { src: '/images/caving.jpg', alt: 'A caving trip with a friend' },
+    { src: '/images/trips/snow.webp', alt: 'Paul and a friend standing on a mountain road in falling snow' },
+  ],
+}
 
 /* Leave `cover` out and a placeholder is shown instead of a cover image. */
 export const nowReading: { title: string; author: string; cover?: Photo } = {
