@@ -239,7 +239,7 @@ a, button { -webkit-tap-highlight-color: transparent; }
   .life-tile:active { scale: 0.98; }
   .life-tile-art { position: relative; display: grid; place-items: center; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 5px; background: #3a2618; }
   .life-tile-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: scale 400ms var(--ease-out-quart); }
-  @media (width >= 40rem) { li:first-child > .life-tile .life-tile-art { aspect-ratio: 32 / 9.6; } .life-tile-art .bib-small { width: 32%; } }
+  @media (width >= 40rem) { .life-wide > .life-tile .life-tile-art { aspect-ratio: 32 / 9.6; } .life-tile-art .bib-small { width: 32%; } }
   .life-tile-art .bib-small { width: 62%; height: 78%; }
   .life-tile > span:not(.life-tile-art) { padding-inline: 0.25rem; }
   @media (hover: hover) and (pointer: fine) {

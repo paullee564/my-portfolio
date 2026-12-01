@@ -201,6 +201,12 @@ export const trips: { title: string; text: string; photos: Photo[] } = {
   ],
 }
 
+/* Activities with a place in the room whose pages are still being made: each opens a coming-soon screen. */
+export const comingSoon = {
+  abroad: { title: 'Study abroad', city: 'Siena', country: 'Italy', line: 'Photos and stories from studying abroad are on their way.' },
+  photo: { title: 'Photography & video', line: 'My photos and video edits are on their way.' },
+}
+
 /* Leave `cover` out and a placeholder is shown instead of a cover image. */
 export const nowReading: { title: string; author: string; cover?: Photo } = {
   title: 'Mistborn: The Final Empire',

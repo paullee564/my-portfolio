@@ -12,7 +12,7 @@ import { useStory, type StoryId } from './storyContext'
 
 /*
  * Paul's room at night: a cut-away corner with the desk under a lamp, a bookshelf, a cork board,
- * framed photos, running shoes, dumbbells and a plate of doughnuts. Everything is built in code from
+ * framed photos, a globe, a camera, running shoes, dumbbells and a plate of doughnuts. Everything is built in code from
  * rounded shapes and painted canvas textures, lit by the lamps and a soft environment, with ambient
  * occlusion where things meet. Hovering names a thing; clicking it flies the camera in and opens its
  * story, and closing the story flies back out.
@@ -288,6 +288,107 @@ function doughnut(glazeColor: string, seed: number, sprinkles: boolean) {
   }
   d.scale.y = 0.78
   return d
+}
+
+/* A rough world map as land ranges per 7.5-degree band of latitude (columns 0 to 47 run from 180W to 180E). Stylized, for a globe on a shelf. */
+const LAND: [number, number][][] = [
+  [], [],
+  [[2, 15], [17, 21], [30, 46]],
+  [[1, 5], [6, 14], [18, 20], [25, 27], [28, 46]],
+  [[3, 9], [12, 15], [23, 23], [22, 28], [28, 44]],
+  [[4, 15], [23, 29], [29, 42]],
+  [[5, 14], [22, 28], [30, 41], [42, 43]],
+  [[6, 13], [22, 29], [29, 32], [32, 40]],
+  [[7, 11], [21, 30], [29, 32], [33, 35], [35, 39]],
+  [[8, 11], [21, 30], [30, 31], [33, 34], [36, 37]],
+  [[10, 12], [21, 29], [34, 34], [36, 37], [40, 40]],
+  [[13, 17], [24, 29], [37, 42]],
+  [[13, 19], [25, 29], [38, 43]],
+  [[13, 19], [25, 29]],
+  [[14, 19], [25, 28], [30, 30], [40, 44]],
+  [[14, 18], [25, 27], [39, 44]],
+  [[14, 17], [26, 27], [40, 43]],
+  [[14, 16], [46, 46]],
+  [[14, 15]],
+  [], [],
+  [[0, 47]], [[0, 47]], [[0, 47]],
+]
+
+/* A desk globe: an antique-map sphere tilted on a brass meridian, on a turned wooden base. */
+function globe(radius: number) {
+  const map = canvasTexture(1024, 512, (ctx) => {
+    ctx.fillStyle = '#3c6e8f'
+    ctx.fillRect(0, 0, 1024, 512)
+    const cell = 1024 / 48
+    ctx.fillStyle = '#e6d6a8'
+    LAND.forEach((ranges, row) => {
+      for (const [from, to] of ranges) {
+        for (let col = from; col <= to; col++) {
+          ctx.beginPath()
+          ctx.arc((col + 0.5) * cell, (row + 0.5) * cell, cell * 0.78, 0, Math.PI * 2)
+          ctx.fill()
+        }
+      }
+    })
+    ctx.strokeStyle = 'rgba(255,255,255,.18)'
+    ctx.lineWidth = 1.5
+    for (let x = 0; x <= 1024; x += 1024 / 12) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, 512); ctx.stroke() }
+    for (let y = 0; y <= 512; y += 512 / 6) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(1024, y); ctx.stroke() }
+  })
+  const g = new THREE.Group()
+  const brass = mat(BRASS, { metalness: 0.85, roughness: 0.3 })
+  g.add(lathe([[0, 0], [radius * 0.7, 0], [radius * 0.7, radius * 0.08], [radius * 0.25, radius * 0.22], [radius * 0.1, radius * 0.3], [0, radius * 0.3]], mat(WALNUT, { roughness: 0.4 })))
+  g.add(place(cyl(radius * 0.05, radius * 0.05, radius * 0.4, brass, 12), 0, radius * 0.45, 0))
+  const tilted = place(new THREE.Group(), 0, radius * 1.65, 0)
+  tilted.rotation.z = 0.41
+  const sphere = mesh(new THREE.SphereGeometry(radius, 48, 32), new THREE.MeshPhysicalMaterial({ map, roughness: 0.35, clearcoat: 0.5 }))
+  // Turned so Italy faces the room, with a red pin on Siena (placed by the same mapping the sphere uses for its texture).
+  sphere.rotation.y = -1.06
+  const [lon, lat] = [11.33, 43.32]
+  const phi = ((lon + 180) / 360) * Math.PI * 2
+  const theta = ((90 - lat) / 180) * Math.PI
+  const pinAt = new THREE.Vector3(-Math.cos(phi) * Math.sin(theta), Math.cos(theta), Math.sin(phi) * Math.sin(theta))
+  const pin = mesh(new THREE.SphereGeometry(radius * 0.07, 12, 12), mat('#d0233f', { roughness: 0.3, emissive: '#5a0a12' }))
+  pin.position.copy(pinAt).multiplyScalar(radius * 1.03)
+  sphere.add(pin)
+  tilted.add(sphere)
+  const meridian = mesh(new THREE.TorusGeometry(radius * 1.08, radius * 0.035, 10, 64, Math.PI * 1.3), brass)
+  meridian.rotation.z = -Math.PI * 0.15
+  tilted.add(meridian)
+  g.add(tilted)
+  return g
+}
+
+/* A mirrorless camera: body with a leather band, a grip, a viewfinder hump, dials, and a lens whose glass catches the room. */
+function camera3d() {
+  const g = new THREE.Group()
+  const body = mat('#1c1c1e', { roughness: 0.5 })
+  const leather = mat('#2b2b2d', { roughness: 0.95 })
+  const metal = mat('#c2c5cb', { metalness: 0.9, roughness: 0.28 })
+  g.add(place(box(0.15, 0.09, 0.055, body, 0.012), 0, 0.045, 0))
+  g.add(place(box(0.152, 0.045, 0.057, leather, 0.006), 0, 0.04, 0))
+  g.add(place(box(0.036, 0.086, 0.034, leather, 0.014), 0.058, 0.044, 0.024))
+  const hump = cyl(0.024, 0.036, 0.032, body, 4)
+  hump.rotation.y = Math.PI / 4
+  hump.position.set(-0.01, 0.105, 0)
+  g.add(hump)
+  for (const [x, r] of [[0.035, 0.013], [-0.05, 0.011]] as const) g.add(place(cyl(r, r, 0.009, metal, 24), x, 0.094, 0))
+  g.add(place(cyl(0.006, 0.006, 0.006, metal, 16), 0.06, 0.093, 0.016))
+  const lens = place(new THREE.Group(), -0.008, 0.045, 0.027)
+  const barrel = cyl(0.033, 0.035, 0.065, body, 40)
+  barrel.rotation.x = Math.PI / 2
+  barrel.position.z = 0.032
+  const ring = cyl(0.036, 0.036, 0.014, leather, 40)
+  ring.rotation.x = Math.PI / 2
+  ring.position.z = 0.045
+  const trim = cyl(0.0355, 0.0355, 0.004, metal, 40)
+  trim.rotation.x = Math.PI / 2
+  trim.position.z = 0.012
+  const glass = mesh(new THREE.CircleGeometry(0.026, 40), new THREE.MeshPhysicalMaterial({ color: '#16243f', roughness: 0.04, metalness: 0.3, clearcoat: 1, iridescence: 0.6 }))
+  glass.position.z = 0.0655
+  lens.add(barrel, ring, trim, glass)
+  g.add(lens)
+  return g
 }
 
 /* ---------- The room ---------- */
@@ -661,6 +762,15 @@ function buildRoom(scene: THREE.Scene, loader: THREE.TextureLoader) {
     bus.add(wheel)
   }
   scene.add(spot('bus', 'Model bus', 'My part-time job: driving the bus', { story: 'bus' }, bus))
+
+  // A globe on top of the shelf: study abroad, page coming soon.
+  const world = place(globe(0.12), -2.8, 1.985, 1.15, 0.3)
+  scene.add(spot('globe', 'Globe', 'Study abroad in Siena · coming soon', { story: 'abroad' }, world))
+
+  // A camera on the desk: photography and video, page coming soon.
+  const cam = place(camera3d(), -0.84, 1.03, -2.12, 0.75)
+  cam.scale.setScalar(1.15)
+  scene.add(spot('camera', 'Camera', 'Photography & video · coming soon', { story: 'photo' }, cam))
 
   // Running shoes, kicked off by the shelf, side-on to the view so their profile shows.
   const shoes = place(new THREE.Group(), -1.95, 0, 1.95, 1.05)
