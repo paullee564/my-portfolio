@@ -184,49 +184,63 @@ export function Baking() {
 
 /* ---------- Reading: the book, on the shelf ---------- */
 
-const seriesLook = [
-  { tone: 'spine-red', h: 92 },
-  { tone: 'spine-night', h: 97 },
-]
-const filler = [
-  { c: '#5b4a3a', h: 78, w: 2.1 }, { c: '#8a6d4c', h: 84, w: 1.6 }, { c: '#2f4a5e', h: 72, w: 2.4 },
-  { c: '#c9a227', h: 80, w: 1.4 }, { c: '#3b5d46', h: 88, w: 2 }, { c: '#7a2e2e', h: 70, w: 1.8 },
-]
+/* Each spine is dressed for its book: cloth color, type, and one small ornament. Height is a share of the shelf. */
+const spineLooks: Record<string, { look: string; h: number; w: number }> = {
+  'Red Rising': { look: 'redrising', h: 0.9, w: 3.9 },
+  'The Will of the Many': { look: 'will', h: 0.97, w: 4.2 },
+  'Why We Sleep': { look: 'sleep', h: 0.8, w: 3.5 },
+  'Project Hail Mary': { look: 'hailmary', h: 0.87, w: 3.8 },
+  'The Black Swan': { look: 'swan', h: 0.83, w: 3.4 },
+  'Crime and Punishment': { look: 'crime', h: 0.95, w: 4.7 },
+}
+
+function Spine({ title, author }: { title: string; author: string }) {
+  const look = spineLooks[title] ?? { look: 'plain', h: 0.85, w: 3.6 }
+  return (
+    <span className={`spine spine-${look.look}`} style={{ '--h': look.h, '--w': `${look.w}rem` } as CSSProperties} aria-hidden="true">
+      <span className="spine-band" />
+      <span className="spine-title">{title}</span>
+      <span className="spine-mark" />
+      <span className="spine-author">{author.split(' ').at(-1)}</span>
+      <span className="spine-band" />
+    </span>
+  )
+}
 
 export function Reading() {
   return (
     <Page id="reading">
       <p className="enter page-kicker" style={enter(0)}>Reading</p>
       <h2 id="reading-heading" className="section-heading enter" style={enter(1)}>On the <em>shelf.</em></h2>
-      <p className="enter mt-5 max-w-[40ch] text-lg leading-snug text-[#d8ccb4]" style={enter(2)}>What I’m reading now, and my favorite series.</p>
+      <p className="enter mt-5 max-w-[40ch] text-lg leading-snug text-[#d8ccb4]" style={enter(2)}>What I’m reading now, my favorite series, and a few more I’ve read.</p>
 
-      {/* The shelf itself: what I’m reading stands face-out, the favorite series stand beside it. */}
-      <div className="shelf enter mt-14" style={enter(3)}>
-        <div className="shelf-row">
-          {nowReading.cover && (
-            <figure className="book-face m-0">
-              <img src={nowReading.cover.src} alt={nowReading.cover.alt} />
-              <figcaption className="bookmark">Now reading</figcaption>
-            </figure>
-          )}
-          {reading.favorites.map((book, index) => (
-            <span key={book.series} className={`spine ${seriesLook[index]?.tone ?? ''}`} style={{ height: `${seriesLook[index]?.h ?? 90}%` }} title={`${book.series} · ${book.author}`}>
-              <span className="spine-title">{book.series}</span>
-              <span className="spine-author">{book.author.split(' ').at(-1)}</span>
-            </span>
-          ))}
-          {filler.map((book, index) => (
-            <span key={index} className="spine spine-plain" style={{ height: `${book.h}%`, width: `${book.w}rem`, background: book.c }} aria-hidden="true" />
-          ))}
-          <span className="book-lean" aria-hidden="true" />
+      {/* The bookcase: what I’m reading face-out beside the favorites, then the rest. On wide screens the two shelves meet as one. */}
+      <div className="bookcase enter mt-14" style={enter(3)}>
+        <div className="shelf">
+          <div className="shelf-row">
+            {nowReading.cover && (
+              <figure className="book-face m-0">
+                <img src={nowReading.cover.src} alt={nowReading.cover.alt} />
+                <figcaption className="bookmark">Now reading</figcaption>
+              </figure>
+            )}
+            {reading.favorites.map((book) => <Spine key={book.series} title={book.series} author={book.author} />)}
+          </div>
+          <div className="shelf-plank" aria-hidden="true" />
         </div>
-        <div className="shelf-plank" aria-hidden="true" />
+        <div className="shelf">
+          <div className="shelf-row">
+            {reading.alsoOnShelf.map((book) => <Spine key={book.title} title={book.title} author={book.author} />)}
+            <span className="bookend" aria-hidden="true" />
+          </div>
+          <div className="shelf-plank" aria-hidden="true" />
+        </div>
       </div>
 
-      <div className="mt-14 grid gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="mt-14 grid gap-6 md:grid-cols-3">
         <section className="plaque enter" style={enter(4)} aria-labelledby="now-reading">
           <h3 id="now-reading" className="plaque-label">Now reading</h3>
-          <p className="display mt-3 text-[clamp(1.9rem,4vw,2.8rem)] leading-[0.98]">{nowReading.title}</p>
+          <p className="display mt-3 text-[clamp(1.7rem,3vw,2.3rem)] leading-[0.98]">{nowReading.title}</p>
           <p className="mt-2 text-lg text-[#d8ccb4]">{nowReading.author}</p>
         </section>
         <section className="plaque enter" style={enter(5)} aria-labelledby="favorite-series">
@@ -234,8 +248,19 @@ export function Reading() {
           <ul className="mt-3 grid gap-3">
             {reading.favorites.map((book) => (
               <li key={book.series}>
-                <p className="text-2xl font-extrabold leading-tight tracking-tight [font-stretch:110%]">{book.series}</p>
+                <p className="text-xl font-extrabold leading-tight tracking-tight [font-stretch:110%]">{book.series}</p>
                 <p className="text-[#d8ccb4]">{book.author}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+        <section className="plaque enter" style={enter(6)} aria-labelledby="also-read">
+          <h3 id="also-read" className="plaque-label">Also on the shelf</h3>
+          <ul className="mt-3 grid gap-2">
+            {reading.alsoOnShelf.map((book) => (
+              <li key={book.title}>
+                <p className="font-extrabold leading-tight">{book.title}</p>
+                <p className="text-sm text-[#d8ccb4]">{book.author}</p>
               </li>
             ))}
           </ul>

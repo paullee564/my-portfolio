@@ -160,8 +160,8 @@ export const baking: { favorites: (Photo & { name: string })[]; more: (Photo & {
     { name: 'Cinnamon rolls', src: '/images/baking/cinnamon-rolls.webp', alt: 'A pan of cinnamon rolls with cream cheese icing' },
     { name: 'Chocolate chip cookies', src: '/images/baking/cookies.webp', alt: 'Six large chocolate chip cookies cooling on a rack' },
     { name: 'Cannoli', src: '/images/baking.jpg', alt: 'A plate of homemade cannoli dusted with powdered sugar, the ends studded with chocolate chips' },
-    { name: 'Rolls with pink icing', src: '/images/baking/strawberry-rolls.webp', alt: 'A pan of sweet rolls with pink icing' },
-    { name: 'Cookies-and-cream rolls', src: '/images/baking/oreo-rolls.webp', alt: 'A pan of iced rolls topped with crushed chocolate cookies' },
+    { name: 'Strawberry shortcake cinnamon rolls', src: '/images/baking/strawberry-rolls.webp', alt: 'A pan of strawberry shortcake cinnamon rolls with pink strawberry icing' },
+    { name: 'Oreo cinnamon rolls', src: '/images/baking/oreo-rolls.webp', alt: 'A pan of iced cinnamon rolls topped with crushed Oreos' },
     { name: 'Another batch of cookies', src: '/images/baking/cookies-rack.webp', alt: 'Thin, crisp chocolate chip cookies on a cooling rack' },
   ],
 }
@@ -170,6 +170,12 @@ export const reading = {
   favorites: [
     { series: 'Red Rising', author: 'Pierce Brown' },
     { series: 'The Will of the Many', author: 'James Islington' },
+  ],
+  alsoOnShelf: [
+    { title: 'Why We Sleep', author: 'Matthew Walker' },
+    { title: 'Project Hail Mary', author: 'Andy Weir' },
+    { title: 'The Black Swan', author: 'Nassim Nicholas Taleb' },
+    { title: 'Crime and Punishment', author: 'Fyodor Dostoevsky' },
   ],
 }
 

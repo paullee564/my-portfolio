@@ -106,20 +106,62 @@
       #1d2b24;
   }
   .tone-library .page-kicker { color: #d9b77a; }
-  .shelf { position: relative; }
-  .shelf-row { display: flex; align-items: flex-end; gap: 0.3rem; height: clamp(15rem, 34vw, 22rem); padding: 0 1rem; overflow: hidden; }
-  .shelf-plank { height: 1.4rem; border-radius: 2px; background: linear-gradient(#8a5d3b, #5f3d24); box-shadow: 0 18px 30px -12px rgb(0 0 0 / .7), inset 0 2px 0 rgb(255 255 255 / .12); }
-  .book-face { position: relative; flex: none; height: 100%; margin-right: 1.2rem; }
+  /* The bookcase: two shelves, side by side on wide screens so the planks meet. */
+  .bookcase { --shelf-h: clamp(16rem, 26vw, 21rem); display: grid; gap: 2.5rem; }
+  @media (width >= 64rem) { .bookcase { grid-template-columns: auto minmax(0, 1fr); gap: 0; } }
+  .shelf-row { display: flex; align-items: flex-end; gap: 0.25rem; height: var(--shelf-h); padding: 0 1rem; }
+  .shelf-plank { height: 1.4rem; background: linear-gradient(#8a5d3b, #5f3d24); box-shadow: 0 18px 30px -12px rgb(0 0 0 / .7), inset 0 2px 0 rgb(255 255 255 / .12); }
+  .book-face { position: relative; flex: none; height: 95%; margin-right: 1rem; }
   .book-face img { height: 100%; width: auto; border-radius: 2px 4px 4px 2px; box-shadow: inset 4px 0 0 rgb(0 0 0 / .3), 0 16px 30px -10px rgb(0 0 0 / .7); }
   .bookmark { position: absolute; top: -0.2rem; right: 1rem; padding: 2.2rem 0.45rem 0.6rem; background: #b23a2e; color: #fff; font-size: 0.65rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; writing-mode: vertical-rl; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 0.5rem), 0 100%); }
-  .spine { position: relative; flex: none; display: flex; flex-direction: column; justify-content: space-between; align-items: center; width: 3.6rem; padding: 0.9rem 0 0.8rem; border-radius: 3px 3px 1px 1px; box-shadow: inset 3px 0 0 rgb(255 255 255 / .12), inset -4px 0 0 rgb(0 0 0 / .25), 0 10px 20px -10px rgb(0 0 0 / .6); transition: translate 260ms var(--ease-out-quart); }
-  .spine-title { writing-mode: vertical-rl; rotate: 180deg; font-size: 1.05rem; font-weight: 900; font-stretch: 115%; letter-spacing: 0.02em; text-transform: uppercase; white-space: nowrap; }
-  .spine-author { font-size: 0.62rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
-  .spine-red { background: linear-gradient(90deg, #6a1010, #8e1a1a 40%, #6a1010); color: #f1c86b; }
-  .spine-night { background: linear-gradient(90deg, #121a2b, #1d2a44 40%, #121a2b); color: #e9e1cf; }
-  .spine-plain { padding: 0; }
-  .book-lean { flex: none; width: 2rem; height: 74%; margin-left: 0.6rem; border-radius: 3px; background: #4a3a6b; rotate: 12deg; transform-origin: bottom left; box-shadow: inset 3px 0 0 rgb(255 255 255 / .1); }
-  @media (hover: hover) and (pointer: fine) { .spine:hover { translate: 0 -1.1rem; } }
+
+  /* A spine: a rounded cloth cover (light down the middle, dark at the edges), gilt bands, the title reading top to bottom. */
+  .spine {
+    --ink: #f1e6c8; --cloth: #555; --band: #c9a45a;
+    position: relative; flex: none; display: flex; flex-direction: column; align-items: center; gap: 0.7rem;
+    width: var(--w); height: calc(var(--shelf-h) * var(--h)); padding: 0.7rem 0 0.75rem;
+    border-radius: 3px 3px 1px 1px; color: var(--ink);
+    background:
+      repeating-linear-gradient(0deg, rgb(255 255 255 / .035) 0 1px, transparent 1px 3px),
+      linear-gradient(90deg, rgb(0 0 0 / .45), rgb(0 0 0 / .05) 18%, rgb(255 255 255 / .16) 42%, rgb(255 255 255 / .03) 62%, rgb(0 0 0 / .4)),
+      var(--cloth);
+    box-shadow: 0 12px 22px -10px rgb(0 0 0 / .7);
+    transition: translate 260ms var(--ease-out-quart);
+  }
+  @media (hover: hover) and (pointer: fine) { .spine:hover { translate: 0 -1rem; } }
+  .spine-band { flex: none; width: 100%; height: 0.55rem; border-block: 2px solid var(--band); opacity: .9; }
+  .spine-title { flex: 1; min-height: 0; overflow: hidden; writing-mode: vertical-rl; font-size: clamp(0.78rem, 1.15vw, 1rem); font-weight: 900; letter-spacing: 0.05em; text-transform: uppercase; line-height: 1.12; text-wrap: balance; }
+  .spine-author { flex: none; max-width: calc(100% - 0.3rem); overflow: hidden; font-size: 0.55rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; opacity: .9; }
+  .spine-mark { flex: none; width: 1.1rem; height: 1.1rem; }
+
+  .spine-redrising { --cloth: #7c0f12; --ink: #ecc56b; --band: #ecc56b; }
+  .spine-redrising .spine-title { font-stretch: 125%; letter-spacing: 0.1em; }
+  .spine-redrising .spine-mark { rotate: 45deg; width: 0.8rem; height: 0.8rem; background: var(--ink); box-shadow: 0 0 0 3px var(--cloth), 0 0 0 4px var(--ink); }
+
+  .spine-will { --cloth: #16233f; --ink: #dfe3ea; --band: #9aa6bb; }
+  .spine-will .spine-title { font-weight: 600; font-stretch: 100%; letter-spacing: 0.22em; }
+  .spine-will .spine-mark { height: 0.9rem; background: linear-gradient(var(--ink) 0 2px, transparent 2px 6px, var(--ink) 6px 8px, transparent 8px 12px, var(--ink) 12px 14px); }
+
+  .spine-sleep { --cloth: linear-gradient(#0d1a36, #1f3a6e); --ink: #f3ead2; --band: transparent; }
+  .spine-sleep .spine-title { text-transform: none; font-weight: 700; font-stretch: 90%; letter-spacing: 0.02em; font-size: clamp(0.9rem, 1.4vw, 1.15rem); }
+  .spine-sleep .spine-mark { border-radius: 50%; box-shadow: inset -0.32rem 0.1rem 0 0 #f3ead2; rotate: -20deg; }
+
+  .spine-hailmary { --cloth: #e0662a; --ink: #14203a; --band: #14203a; }
+  .spine-hailmary .spine-title { font-stretch: 112%; }
+  .spine-hailmary .spine-mark { background: radial-gradient(circle at 30% 30%, #fff 0 1.5px, transparent 2px), radial-gradient(circle at 75% 55%, #fff 0 1.2px, transparent 1.7px), radial-gradient(circle at 40% 80%, #fff 0 1px, transparent 1.5px), #14203a; border-radius: 50%; }
+
+  .spine-swan { --cloth: #141414; --ink: #f4f4f0; --band: transparent; }
+  .spine-swan .spine-title { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 400; text-transform: none; letter-spacing: 0.04em; font-size: clamp(0.95rem, 1.45vw, 1.2rem); }
+  .spine-swan .spine-mark { width: 0.15rem; height: 1.6rem; background: var(--ink); }
+
+  /* A leather classic: raised ribs across the spine, gilt serif title. */
+  .spine-crime { --cloth: #4a1414; --ink: #e2c27a; --band: #e2c27a; }
+  .spine-crime .spine-author { letter-spacing: 0.02em; }
+  .spine-crime .spine-title { font-family: Georgia, "Times New Roman", serif; font-weight: 700; letter-spacing: 0.12em; }
+  .spine-crime .spine-band { height: 0.5rem; border: 0; background: linear-gradient(rgb(255 255 255 / .2), rgb(0 0 0 / .35)); box-shadow: 0 1px 0 rgb(0 0 0 / .4); border-radius: 2px; }
+  .spine-crime .spine-mark { width: 100%; height: 0.5rem; background: linear-gradient(rgb(255 255 255 / .2), rgb(0 0 0 / .35)); border-radius: 2px; }
+
+  .bookend { flex: none; align-self: flex-end; width: 1.2rem; height: calc(var(--shelf-h) * 0.55); margin-left: 0.3rem; border-radius: 3px 3px 0 0; background: linear-gradient(90deg, #8d6c3c, #d9b77a 45%, #8d6c3c); box-shadow: 0 10px 18px -8px rgb(0 0 0 / .7); }
   .plaque { padding: 1.5rem 1.6rem; border-radius: 6px; background: rgb(0 0 0 / .25); box-shadow: inset 0 0 0 1px rgb(217 183 122 / .35); }
   .plaque-label { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #d9b77a; }
 
@@ -144,7 +186,8 @@
   .cube-face i { aspect-ratio: 1; border-radius: 4px; }
   .cube-face-small { width: 5.5rem; gap: 3px; padding: 4px; border-radius: 8px; }
   .cube-face-small i { border-radius: 3px; }
-  .cube3d-stage { --s: 9rem; width: var(--s); height: var(--s); perspective: 40rem; }
+  /* Fixed size: if a flex row squeezed it, the faces would stay 9rem deep and the cube would turn into a box. */
+  .cube3d-stage { --s: 9rem; flex: none; width: var(--s); height: var(--s); perspective: 40rem; }
   .cube3d { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transform: rotateX(-24deg) rotateY(36deg); animation: cube-turn 14s linear infinite; }
   .cube3d-face { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; padding: 6px; border-radius: 12px; background: #0b0c0f; backface-visibility: hidden; }
   .cube3d-face i { border-radius: 5px; box-shadow: inset 0 -3px 0 rgb(0 0 0 / .15); }

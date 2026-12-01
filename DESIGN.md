@@ -250,7 +250,8 @@ The scene's materials are a closed palette that lives only inside the canvas:
 
 **Display Font:** Archivo (variable, width 62 to 125, weight 400 to 900), with system-ui fallback
 **Body Font:** Archivo, normal width
-**Label/Mono Font:** ui-monospace stack, only on screens
+**Label/Mono Font:** ui-monospace stack, only on screens and instruments
+**Book Serif (exception):** Georgia, only on the spines of The Black Swan and Crime and Punishment, so classic printed books look printed
 
 **Character:** One grotesque stretched to do two jobs: wide and black for names, headings and figures, read like a letterhead; plain and open for reading.
 
@@ -267,7 +268,7 @@ The scene's materials are a closed palette that lives only inside the canvas:
 ### Named Rules
 **The Stretch Means Heading Rule.** Width above 100% is for display, headings, titles and figures only. Body, captions, buttons and tags stay at normal width.
 
-**The Screen Owns Mono Rule.** Monospace appears only on screen surfaces (the code window, the laptop's texture). Numbers elsewhere are Archivo with tabular figures.
+**The Screen Owns Mono Rule.** Monospace appears only where a real object would print or display it: the code window, the stackmat timer, the bus's LED sign, plate counts and recipe numbers. Numbers elsewhere are Archivo with tabular figures.
 
 ## Layout
 
@@ -323,19 +324,28 @@ Every hotspot is a group of meshes that each own their materials. On hover (mous
 ### Story panel (signature)
 A modal dialog. Open: the panel starts laid over the origin's outline with 6px corners and transforms to full screen in 520ms on cubic-bezier(0.32, 0.72, 0, 1); the scrim fades in 420ms; content rises 14px and fades in 280ms after 240ms. Close: content fades in 120ms, the panel shrinks back over 400ms (60ms delay), the scrim fades over 380ms. A close caught mid-open reverses. Reduced motion crossfades (180ms in, 150ms out). Escape, the close pill and browser Back all close; each story owns a #hash. When an object targets part of a story, that part gets a 4px yellow ring that fades over 1.8s once the zoom lands.
 
-Tones: **paper** for the portrait's profile, **card** for the badge, **highlight** for the note, **screen** for the laptop, **album** (deep walnut) for photos and hobbies. On screen and album the close pill inverts to paper with ink.
+Tones: every story is set on the surface of the object it came from (see Story surfaces). **highlight** for the note, **screen** for the laptop, **album** (deep walnut) for the Life contents page. On dark surfaces the close pill inverts to paper with ink and heading accents turn yellow instead of highlighted.
 
 ### Back to the room
-A pill (999px, 2.75rem, 700 at 0.875rem) with a close icon, sticky at the panel's top right.
+A pill (999px, 2.75rem, 700 at 0.875rem) with a close icon, in a zero-height sticky bar at the panel's top right. It never floats, so it can't narrow the page beside it.
 
 ### Code window
 The laptop's story: a 12px screen-window panel with a three-dot titlebar showing ~/projects/name in mono, a tab column of project folders (mono name, small period), and the README: a mono "README.md" label, the title, a yellow stat figure beside its label, description in screen-text, impact in muted grey, and a "## Stack" row of 4px mono chips. The selected tab is #2a2f38 with white text and a 2px yellow inset edge; arrow keys move between tabs.
 
-### ID badge and readout
-The badge story: a card-stock badge (10px, rotated -2 degrees, max 20rem) with a deep-walnut clip slot, a square portrait, the name in 800 at 115%, role, company and a hairline-ruled period; beside it the headline, summary, and a results readout of card cells separated by 1px rule gaps, figures in label green. Other roles and education follow as hairline-divided rows.
+### Story surfaces
+Each story page is set on its object's surface, with one moment that moves once the zoom lands. Elements arrive in order (`.enter`: rise 18px and fade, 620ms, 420ms plus 70ms per step); reduced motion shows everything at rest.
+- **About, sage wall:** the room's plaster (#a3ad9c) above dark green panelling with a cream rail. The portrait hangs in a walnut frame with a cream mat under a brass picture light; facts are white gallery labels; the stack is chips on the panelling.
+- **Experience, cork board:** speckled cork. The ID badge hangs from a blue lanyard; the headline and summary are a pinned paper; each result is a ruled index card with a colored push pin, slightly tilted.
+- **Running, track:** terracotta track with faint lane curves. A race bib whose number is 42.195; the course is a straight lane where a runner dot travels to a checkered finish as the distance counts up.
+- **Lifting, gym floor:** black rubber with colored flecks and a large outlined total behind the heading. Each lift is a barbell loaded with real plates per side (45 blue, 35 yellow, 25 green) on a wood platform line; plates slide on one by one.
+- **Baking, granite counter:** the headline on a taped, ruled index card over a taped hero photo; favorites as tilted "Recipe No." cards; the rest as prints in a masonry column.
+- **Reading, library:** green wall with a warm lamp glow; a bookcase where the current book stands face-out with a red bookmark ribbon and every other book is a designed spine (cloth texture, rounded shading, gilt bands, a per-book ornament) that lifts on hover; three plaques list the books.
+- **Cubing, competition mat:** near-black with a faint grid; a CSS 3D cube turning slowly (fixed size, never squeezed) and a playable stackmat timer that compares your time to the 12.8 PB.
+- **Driving for UTS, road:** asphalt with a double yellow line (hidden on narrow screens); an amber dot-matrix LED destination sign as the heading, the photo in a bus-window frame, the quote as a speech bubble, facts on bus-stop signs.
+- **Road trips, map:** topographic contour paper; photos as postcards with perforated stamps and a postmark, joined by a dashed route that draws itself.
 
 ### Album page
-The life story on deep walnut: a tilted bus print beside its text, three square prints at varied tilts, hobby tags as wood-text chips (4px, 700), and a reading and on-repeat row: the book cover, and a CSS vinyl record (grooved black with a yellow label).
+The Life contents page on deep walnut: one tile per hobby page (art, title, one line), each swapping the open story in place, and an on-repeat row with a CSS vinyl record.
 
 ### Giant note
 The Contact story: the whole panel is highlighter yellow, a Display Note line, the email as a huge text link, and Résumé, LinkedIn and GitHub actions.
