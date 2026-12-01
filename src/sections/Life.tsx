@@ -1,10 +1,10 @@
 import type { ReactNode } from 'react'
-import { baking, cubing, job, lifting, nowReading, onRepeat, running, trips } from '../content'
+import { baking, comingSoon, cubing, job, lifting, nowReading, onRepeat, running, trips } from '../content'
 import { useStory, type StoryId } from '../components/storyContext'
 import { Barbell, Bib, CubeFace } from './Hobbies'
 
 /* The album's contents page: one tile per thing in the room, each opening its own page in place. */
-const tiles: { id: StoryId; title: string; line: string; art: ReactNode }[] = [
+const tiles: { id: StoryId; title: string; line: string; art: ReactNode; soon?: boolean }[] = [
   { id: 'running', title: 'Running', line: `Training for the ${running.year} ${running.race}`, art: <Bib small /> },
   { id: 'baking', title: 'Baking', line: 'Pizza, doughnuts, cheesecake and more', art: baking.favorites[1] && <img src={baking.favorites[1].src} alt="" loading="lazy" /> },
   { id: 'bus', title: 'Driving for UTS', line: 'My part-time job, behind the wheel of a transit bus', art: <img src={job.photo.src} alt="" loading="lazy" className="object-[50%_25%]" /> },
@@ -12,6 +12,8 @@ const tiles: { id: StoryId; title: string; line: string; art: ReactNode }[] = [
   { id: 'trips', title: 'Road trips', line: trips.text, art: trips.photos[0] && <img src={trips.photos[0].src} alt="" loading="lazy" className="object-[50%_75%]" /> },
   { id: 'reading', title: 'Reading', line: `Now: ${nowReading.title.split(':')[0]}`, art: nowReading.cover && <img src={nowReading.cover.src} alt="" loading="lazy" className="object-contain p-4" /> },
   { id: 'lifting', title: 'Lifting', line: lifting.lifts.map((lift) => `${lift.lb}`).join(' / ') + ' lb: bench, squat, deadlift', art: <Barbell small /> },
+  { id: 'abroad', title: comingSoon.abroad.title, line: 'A passport page waiting for its stamps', art: <span className="mini-stamp">Soon</span>, soon: true },
+  { id: 'photo', title: comingSoon.photo.title, line: 'Photos and edits, still developing', art: <span className="mini-viewfinder" />, soon: true },
 ]
 
 export function Life() {
@@ -23,9 +25,9 @@ export function Life() {
 
       <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {tiles.map((tile, index) => (
-          <li key={tile.id} className={index === 0 ? 'sm:col-span-2' : undefined}>
+          <li key={tile.id} className={index === 0 || tile.soon ? 'life-wide sm:col-span-2' : undefined}>
             <button type="button" className="life-tile" onClick={() => go(tile.id)}>
-              <span className="life-tile-art">{tile.art}</span>
+              <span className="life-tile-art">{tile.soon && <span className="soon-chip">Coming soon</span>}{tile.art}</span>
               <span className="mt-4 block text-xl font-extrabold tracking-tight [font-stretch:110%]">{tile.title}</span>
               <span className="mt-1 block text-wood-text-soft">{tile.line}</span>
             </button>

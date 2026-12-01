@@ -3,6 +3,7 @@ import { createContext, useContext } from 'react'
 export type StoryId =
   | 'about' | 'work' | 'experience' | 'life' | 'contact'
   | 'running' | 'lifting' | 'baking' | 'reading' | 'cubing' | 'bus' | 'trips'
+  | 'abroad' | 'photo'
 
 type StoryApi = {
   open: (id: StoryId, origin?: HTMLElement | null, focusId?: string, onClosed?: () => void) => void

@@ -257,8 +257,66 @@
   .lanyard-strap { position: absolute; top: -6rem; left: 50%; width: 1.4rem; height: 11.5rem; translate: -50% 0; border-radius: 0 0 3px 3px; background: repeating-linear-gradient(180deg, #1f3a8a 0 1.4rem, #24448f 1.4rem 2.8rem); box-shadow: 0 6px 10px rgb(0 0 0 / .25); }
   .lanyard .id-badge { position: relative; }
 
+  /* ---------- Study abroad: an open passport ---------- */
+  .tone-passport { background: radial-gradient(70rem 40rem at 50% 0%, #2a3d6b, #16213d); }
+  .tone-passport .story-close { background: var(--color-paper); color: var(--color-ink); }
+  .passport { display: grid; max-width: 64rem; margin-inline: auto; border-radius: 10px; padding: 0.7rem; background: #1b2a52; box-shadow: 0 40px 70px -30px rgb(0 0 0 / .8), inset 0 0 0 1px rgb(255 255 255 / .08); }
+  @media (width >= 52rem) { .passport { grid-template-columns: 1fr 1fr; } }
+  .passport-page {
+    position: relative; min-height: 26rem; padding: clamp(1.6rem, 4vw, 3rem); color: var(--color-ink);
+    background:
+      repeating-radial-gradient(circle at 30% 40%, transparent 0 9px, rgb(31 90 65 / .07) 9px 10px),
+      repeating-linear-gradient(60deg, transparent 0 14px, rgb(31 58 138 / .05) 14px 15px),
+      #f4efe2;
+  }
+  .passport-page:first-child { border-radius: 6px 2px 2px 6px; box-shadow: inset -22px 0 30px -24px rgb(0 0 0 / .45); }
+  .passport-page:last-child { border-radius: 2px 6px 6px 2px; box-shadow: inset 22px 0 30px -24px rgb(0 0 0 / .45); }
+  .passport-mrz { position: absolute; inset: auto clamp(1.6rem, 4vw, 3rem) 1.4rem; overflow: hidden; white-space: nowrap; font-family: var(--font-mono); font-size: 0.85rem; letter-spacing: 0.2em; color: rgb(23 23 23 / .45); }
+  .passport-stamps { display: grid; place-items: center; }
+  @media (width < 52rem) { .passport-page:first-child { min-height: 20rem; } .passport-page:first-child { border-radius: 6px 6px 2px 2px; } .passport-page:last-child { border-radius: 2px 2px 6px 6px; } }
+  .visa-slot { position: absolute; top: 2rem; left: 2rem; display: grid; place-items: end start; width: 8rem; height: 5.5rem; padding: 0.4rem 0.6rem; border: 2px dashed rgb(31 58 138 / .3); border-radius: 6px; font-size: 0.65rem; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: rgb(31 58 138 / .45); }
+  .visa-slot-tilt { top: auto; left: auto; bottom: 2rem; right: 2rem; rotate: 8deg; border-radius: 50%; width: 7rem; height: 7rem; place-items: center; }
+  /* The stamp comes down once: oversized and faint, then pressed flat. */
+  .stamp-soon { display: grid; place-items: center; width: 13rem; height: 13rem; border-radius: 50%; color: #b8322a; border: 5px solid currentColor; box-shadow: inset 0 0 0 4px #f4efe2, inset 0 0 0 7px currentColor; rotate: -12deg; text-transform: uppercase; text-align: center; line-height: 1; mix-blend-mode: multiply; animation: stamp-down 380ms cubic-bezier(.2, .9, .3, 1.2) 900ms backwards; }
+  .stamp-soon span { font-size: 0.8rem; font-weight: 800; letter-spacing: 0.24em; }
+  .stamp-soon b { margin: -1.4rem 0; font-size: 3.2rem; font-weight: 900; font-stretch: 120%; letter-spacing: -0.02em; }
+  @keyframes stamp-down { from { opacity: 0; scale: 1.6; } 70% { opacity: 1; } }
+
+  /* ---------- Photography & video: a viewfinder in the darkroom ---------- */
+  .tone-darkroom { color: #f6ece8; background: radial-gradient(60rem 34rem at 50% -10%, rgb(200 30 20 / .45), transparent 70%), #140505; }
+  .tone-darkroom .story-close { background: var(--color-paper); color: var(--color-ink); }
+  .tone-darkroom .section-heading em { background: none; color: #ff6a55; }
+  .tone-darkroom .page-kicker { color: #ff9a8a; }
+  .viewfinder { position: relative; display: grid; place-items: center; aspect-ratio: 16 / 9; min-height: 22rem; padding: 3.5rem 1.5rem; border-radius: 8px; background: radial-gradient(ellipse at center, rgb(255 255 255 / .04), transparent 70%), #0b0303; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .06), inset 0 0 120px rgb(0 0 0 / .9); }
+  .vf-corner { position: absolute; width: 2.4rem; height: 2.4rem; border: 0 solid rgb(255 255 255 / .8); }
+  .vf-tl { top: 1rem; left: 1rem; border-width: 3px 0 0 3px; } .vf-tr { top: 1rem; right: 1rem; border-width: 3px 3px 0 0; }
+  .vf-bl { bottom: 1rem; left: 1rem; border-width: 0 0 3px 3px; } .vf-br { bottom: 1rem; right: 1rem; border-width: 0 3px 3px 0; }
+  .vf-hud { position: absolute; display: flex; align-items: center; gap: 0.6rem; font-family: var(--font-mono); font-size: 0.9rem; font-weight: 700; letter-spacing: 0.08em; color: rgb(255 255 255 / .85); }
+  .vf-hud-left { top: 1.6rem; left: 4rem; } .vf-hud-right { top: 1.6rem; right: 4rem; }
+  .vf-hud-bottom { bottom: 1.6rem; left: 50%; translate: -50% 0; gap: 1.4rem; color: rgb(255 255 255 / .6); }
+  .rec-dot { width: 0.7rem; height: 0.7rem; border-radius: 50%; background: #ff3b30; box-shadow: 0 0 10px #ff3b30; animation: rec-blink 1s steps(1) infinite; }
+  @keyframes rec-blink { 50% { opacity: 0; } }
+  .vf-battery { width: 1.6rem; height: 0.75rem; border: 2px solid currentColor; border-radius: 2px; background: linear-gradient(90deg, currentColor 70%, transparent 70%) 1px 1px / calc(100% - 2px) calc(100% - 2px) no-repeat; }
+  .vf-center { position: relative; text-align: center; display: grid; justify-items: center; }
+  .vf-focus { position: absolute; inset: -1.6rem -2.4rem; border: 2px solid rgb(120 255 140 / .55); border-radius: 4px; -webkit-mask: linear-gradient(#000, #000) 0 0 / 1.2rem 1.2rem no-repeat, linear-gradient(#000, #000) 100% 0 / 1.2rem 1.2rem no-repeat, linear-gradient(#000, #000) 0 100% / 1.2rem 1.2rem no-repeat, linear-gradient(#000, #000) 100% 100% / 1.2rem 1.2rem no-repeat; mask: linear-gradient(#000, #000) 0 0 / 1.2rem 1.2rem no-repeat, linear-gradient(#000, #000) 100% 0 / 1.2rem 1.2rem no-repeat, linear-gradient(#000, #000) 0 100% / 1.2rem 1.2rem no-repeat, linear-gradient(#000, #000) 100% 100% / 1.2rem 1.2rem no-repeat; animation: focus-hunt 2.4s var(--ease-out-quart) 700ms backwards; }
+  @keyframes focus-hunt { 0% { scale: 1.25; opacity: 0; } 40% { scale: 0.94; opacity: 1; } 70% { scale: 1.03; } }
+  @media (width < 40rem) { .viewfinder { aspect-ratio: auto; min-height: 28rem; } .vf-focus { inset: -1.2rem -0.4rem; } .vf-hud-left { left: 1.4rem; top: 3.6rem; } .vf-hud-right { right: 1.4rem; top: 3.6rem; } }
+  /* Film: dark base, sprocket holes top and bottom, empty frames. */
+  .filmstrip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.5rem; padding: 1.6rem 0.6rem; border-radius: 4px; background: linear-gradient(90deg, #140505 0.35rem, transparent 0.35rem) 0.3rem 0.45rem / 1.1rem 0.55rem repeat-x, linear-gradient(90deg, #140505 0.35rem, transparent 0.35rem) 0.3rem calc(100% - 0.45rem) / 1.1rem 0.55rem repeat-x, #3a2416; }
+  .film-frame { position: relative; aspect-ratio: 3 / 2; border-radius: 2px; background: linear-gradient(135deg, #24140c, #1a0d07); }
+  .film-frame b { position: absolute; bottom: -1.3rem; left: 0.2rem; font-family: var(--font-mono); font-size: 0.6rem; font-weight: 700; color: #e3a25a; }
+  @media (width < 40rem) { .filmstrip { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 2rem; } }
+
+  /* Life tiles for coming-soon pages. */
+  .soon-chip { position: absolute; top: 0.6rem; right: 0.6rem; z-index: 1; padding: 0.25rem 0.55rem; border-radius: 999px; background: var(--color-highlight); color: var(--color-ink); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+  .mini-stamp { display: grid; place-items: center; width: 6.5rem; height: 6.5rem; border-radius: 50%; border: 3px solid #e0564b; box-shadow: inset 0 0 0 3px #3a2618, inset 0 0 0 5px #e0564b; color: #e0564b; rotate: -12deg; font-size: 1.3rem; font-weight: 900; font-stretch: 120%; text-transform: uppercase; }
+  .mini-viewfinder { position: relative; display: block; width: 46%; aspect-ratio: 16 / 9; }
+  .mini-viewfinder::before, .mini-viewfinder::after { content: ""; position: absolute; inset: 0; border: 2px solid rgb(255 255 255 / .75); }
+  .mini-viewfinder::before { -webkit-mask: linear-gradient(#000, #000) 0 0 / 1rem 1rem no-repeat, linear-gradient(#000, #000) 100% 0 / 1rem 1rem no-repeat, linear-gradient(#000, #000) 0 100% / 1rem 1rem no-repeat, linear-gradient(#000, #000) 100% 100% / 1rem 1rem no-repeat; mask: linear-gradient(#000, #000) 0 0 / 1rem 1rem no-repeat, linear-gradient(#000, #000) 100% 0 / 1rem 1rem no-repeat, linear-gradient(#000, #000) 0 100% / 1rem 1rem no-repeat, linear-gradient(#000, #000) 100% 100% / 1rem 1rem no-repeat; }
+  .mini-viewfinder::after { inset: auto auto 0.5rem 0.6rem; width: 0.55rem; height: 0.55rem; border: 0; border-radius: 50%; background: #ff3b30; box-shadow: 0 0 8px #ff3b30; }
+
   @media (prefers-reduced-motion: reduce) {
     .enter, .lift .plate, .route path { animation: none; }
-    .cube3d { animation: none; }
+    .cube3d, .stamp-soon, .rec-dot, .vf-focus { animation: none; }
   }
 }

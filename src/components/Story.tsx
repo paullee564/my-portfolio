@@ -6,11 +6,12 @@ import { Experience } from '../sections/Experience'
 import { Life } from '../sections/Life'
 import { Contact } from '../sections/Contact'
 import { Baking, Bus, Cubing, Lifting, Reading, Running, Trips } from '../sections/Hobbies'
+import { Photography, StudyAbroad } from '../sections/ComingSoon'
 import { Icon } from './ui'
 
 
 /* Each story opens in the material of the object it came from. */
-type Tone = 'card' | 'paper' | 'highlight' | 'screen' | 'album' | 'track' | 'rubber' | 'counter' | 'library' | 'mat' | 'road' | 'map' | 'wall' | 'cork'
+type Tone = 'card' | 'paper' | 'highlight' | 'screen' | 'album' | 'track' | 'rubber' | 'counter' | 'library' | 'mat' | 'road' | 'map' | 'wall' | 'cork' | 'passport' | 'darkroom'
 const stories: Record<StoryId, { title: string; tone: Tone; body: (focus?: string) => ReactNode }> = {
   about: { title: 'About', tone: 'wall', body: () => <About /> },
   work: { title: 'Work', tone: 'screen', body: (focus) => <Work focus={focus} /> },
@@ -24,6 +25,8 @@ const stories: Record<StoryId, { title: string; tone: Tone; body: (focus?: strin
   cubing: { title: 'Cubing', tone: 'mat', body: () => <Cubing /> },
   bus: { title: 'Driving for UTS', tone: 'road', body: () => <Bus /> },
   trips: { title: 'Road trips', tone: 'map', body: () => <Trips /> },
+  abroad: { title: 'Study abroad', tone: 'passport', body: () => <StudyAbroad /> },
+  photo: { title: 'Photography & video', tone: 'darkroom', body: () => <Photography /> },
 }
 const isStory = (value: string): value is StoryId => value in stories
 
