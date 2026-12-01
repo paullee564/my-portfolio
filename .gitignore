@@ -29,3 +29,8 @@ Portfolio Pics/
 .playwright-mcp/
 .taste-skill/
 shots/
+
+# Local agent tooling: installed skills and the preview-server config
+.agents/
+skills-lock.json
+.claude/launch.json
