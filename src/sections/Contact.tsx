@@ -1,24 +1,20 @@
 import { profile } from '../content'
-import { ArrowBadge, Icon, StopHeading } from '../components/ui'
+import { Icon } from '../components/ui'
 
+/* The sticky note, opened up: the note itself, with the email big enough to hit from across the room. */
 export function Contact() {
   return (
-    <section id="contact" aria-labelledby="contact-heading" className="scroll-mt-8">
-      <StopHeading number="05" kicker="End of the line" id="contact-heading">
-        Let&apos;s build something <em className="text-coral">useful.</em>
-      </StopHeading>
-      <div className="shell" data-reveal>
-        <div className="core textured flex flex-col gap-4 p-4 text-white sm:flex-row sm:items-center sm:justify-between sm:p-5" style={{ background: 'linear-gradient(155deg, #ef8466 0%, #e05a3c 100%)' }}>
-          <a href={`mailto:${profile.email}`} className="group relative flex min-w-0 items-center gap-3">
-            <span className="grid size-11 shrink-0 place-items-center rounded-full bg-white/20"><Icon name="mail" className="size-5" /></span>
-            <span className="min-w-0">
-              <span className="block font-mono text-[10px] font-bold uppercase tracking-[.2em] text-white/80">Email me</span>
-              <span className="link-underline block truncate font-display text-xl sm:text-2xl">{profile.email}</span>
-            </span>
-          </a>
-          <a href={profile.resume} target="_blank" rel="noreferrer" className="pill-button group relative justify-between bg-white py-2 pl-5 pr-2 text-night sm:justify-start">Résumé · PDF <ArrowBadge tone="dark" /></a>
-        </div>
+    <article aria-labelledby="contact-heading">
+      <div className="mx-auto flex min-h-[100svh] max-w-5xl flex-col justify-center px-5 py-24 sm:px-10">
+      <h2 id="contact-heading" className="display text-[clamp(3.2rem,10vw,8rem)]">Let&apos;s build something useful.</h2>
+      <p className="mt-8 max-w-[42ch] text-xl leading-snug">Open to Summer 2027 software engineering internships. Email is the fastest way to reach me.</p>
+      <a href={`mailto:${profile.email}`} className="text-link mt-8 self-start break-all text-[clamp(1.6rem,4.6vw,3.2rem)] font-extrabold tracking-tight [font-stretch:110%]">{profile.email}</a>
+      <div className="mt-10 flex flex-wrap gap-3">
+        <a href={profile.resume} target="_blank" rel="noreferrer" className="action action-primary"><Icon name="file" className="size-5" />Résumé (PDF)</a>
+        <a href={profile.linkedin} target="_blank" rel="noreferrer" className="action action-quiet"><Icon name="linkedin" className="size-5" />LinkedIn</a>
+        <a href={profile.github} target="_blank" rel="noreferrer" className="action action-quiet"><Icon name="github" className="size-5" />GitHub</a>
       </div>
-    </section>
+      </div>
+    </article>
   )
 }
