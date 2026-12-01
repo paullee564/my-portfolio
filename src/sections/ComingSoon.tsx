@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { comingSoon } from '../content'
 import { enter } from './useCountUp'
+import { cities, mainland, project, sardinia, sicily, toPath, viewBox } from './italy'
 
 /*
  * Coming-soon pages for activities that have a place in the room but no page yet. Each still gets its
@@ -9,21 +10,54 @@ import { enter } from './useCountUp'
 
 /* ---------- Study abroad: the globe, opened as a passport ---------- */
 
+/* Italy drawn in passport ink, its outline tracing itself in, with a pin dropping on Siena. */
+function ItalyMap() {
+  const [sx, sy] = project(cities.siena.at)
+  return (
+    <figure className="m-0 w-full">
+    <figcaption className="sr-only">Map of Italy with {comingSoon.abroad.city} marked in Tuscany, between Florence and Rome.</figcaption>
+    <svg className="italy mx-auto block" viewBox={viewBox} aria-hidden="true">
+      <text className="italy-sea" x="140" y="335">Mar Tirreno</text>
+      <text className="italy-sea" x="250" y="120">Mar Adriatico</text>
+      {[mainland, sicily, sardinia].map((shape, index) => (
+        <path key={index} className="italy-land" d={toPath(shape)} pathLength={1} />
+      ))}
+      {[cities.florence, cities.rome].map((city) => {
+        const [x, y] = project(city.at)
+        return (
+          <g key={city.name} className="italy-city">
+            <circle cx={x} cy={y} r="3.5" />
+            <text x={x + 8} y={y + 4}>{city.name}</text>
+          </g>
+        )
+      })}
+      {/* Siena: a red dot with a pulse, and a callout line out into the sea to its label. */}
+      <g className="italy-pin">
+        <circle className="italy-pulse" cx={sx} cy={sy} r="7" style={{ transformOrigin: `${sx}px ${sy}px` }} />
+        <polyline className="italy-leader" points={`${sx - 4},${sy + 3} ${sx - 48},${sy + 40} ${sx - 140},${sy + 40}`} />
+        <circle cx={sx} cy={sy} r="5.5" />
+        <text className="italy-pin-label" x={sx - 140} y={sy + 33}>{comingSoon.abroad.city}</text>
+        <text className="italy-pin-sub" x={sx - 140} y={sy + 56}>Tuscany</text>
+      </g>
+    </svg>
+    </figure>
+  )
+}
+
 export function StudyAbroad() {
+  const { city, country } = comingSoon.abroad
   return (
     <article aria-labelledby="abroad-heading" className="mx-auto max-w-6xl px-5 pb-24 pt-20 sm:px-10 lg:pt-24">
       <div className="passport enter" style={enter(0)}>
         <div className="passport-page">
           <p className="page-kicker">Passport · Visas</p>
-          <h2 id="abroad-heading" className="section-heading">Study <em>abroad.</em></h2>
-          <p className="mt-6 max-w-[30ch] text-xl leading-snug">This page is still being stamped. {comingSoon.abroad.line}</p>
+          <h2 id="abroad-heading" className="section-heading">Study abroad in <em>{city}.</em></h2>
+          <p className="mt-6 max-w-[30ch] text-xl leading-snug">I’m heading to {city}, {country}, to study abroad. {comingSoon.abroad.line}</p>
+          <p className="stamp-soon stamp-soon-small"><span>Coming</span><b>Soon</b><span>{city}</span></p>
           <p className="passport-mrz" aria-hidden="true">P&lt;&lt;&lt;&lt;LEE&lt;&lt;PAUL&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</p>
         </div>
-        <div className="passport-page passport-stamps">
-          <span className="visa-slot" aria-hidden="true">Entry</span>
-          <span className="visa-slot visa-slot-tilt" aria-hidden="true">Exit</span>
-          {/* The one stamp that's down so far. */}
-          <p className="stamp-soon"><span>Coming</span><b>Soon</b><span>Study abroad</span></p>
+        <div className="passport-page passport-map">
+          <ItalyMap />
         </div>
       </div>
     </article>

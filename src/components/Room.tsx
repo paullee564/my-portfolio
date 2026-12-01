@@ -342,7 +342,15 @@ function globe(radius: number) {
   const tilted = place(new THREE.Group(), 0, radius * 1.65, 0)
   tilted.rotation.z = 0.41
   const sphere = mesh(new THREE.SphereGeometry(radius, 48, 32), new THREE.MeshPhysicalMaterial({ map, roughness: 0.35, clearcoat: 0.5 }))
-  sphere.rotation.y = -1.2
+  // Turned so Italy faces the room, with a red pin on Siena (placed by the same mapping the sphere uses for its texture).
+  sphere.rotation.y = -1.06
+  const [lon, lat] = [11.33, 43.32]
+  const phi = ((lon + 180) / 360) * Math.PI * 2
+  const theta = ((90 - lat) / 180) * Math.PI
+  const pinAt = new THREE.Vector3(-Math.cos(phi) * Math.sin(theta), Math.cos(theta), Math.sin(phi) * Math.sin(theta))
+  const pin = mesh(new THREE.SphereGeometry(radius * 0.07, 12, 12), mat('#d0233f', { roughness: 0.3, emissive: '#5a0a12' }))
+  pin.position.copy(pinAt).multiplyScalar(radius * 1.03)
+  sphere.add(pin)
   tilted.add(sphere)
   const meridian = mesh(new THREE.TorusGeometry(radius * 1.08, radius * 0.035, 10, 64, Math.PI * 1.3), brass)
   meridian.rotation.z = -Math.PI * 0.15
@@ -757,7 +765,7 @@ function buildRoom(scene: THREE.Scene, loader: THREE.TextureLoader) {
 
   // A globe on top of the shelf: study abroad, page coming soon.
   const world = place(globe(0.12), -2.8, 1.985, 1.15, 0.3)
-  scene.add(spot('globe', 'Globe', 'Study abroad · coming soon', { story: 'abroad' }, world))
+  scene.add(spot('globe', 'Globe', 'Study abroad in Siena · coming soon', { story: 'abroad' }, world))
 
   // A camera on the desk: photography and video, page coming soon.
   const cam = place(camera3d(), -0.84, 1.03, -2.12, 0.75)

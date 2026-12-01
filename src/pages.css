@@ -282,6 +282,27 @@
   .stamp-soon b { margin: -1.4rem 0; font-size: 3.2rem; font-weight: 900; font-stretch: 120%; letter-spacing: -0.02em; }
   @keyframes stamp-down { from { opacity: 0; scale: 1.6; } 70% { opacity: 1; } }
 
+  /* The map page: Italy in passport-blue ink, Siena pinned in stamp red. */
+  .passport-map { display: grid; place-items: center; padding-block: 2rem; }
+  .italy { width: 100%; max-width: 24rem; height: auto; overflow: visible; }
+  .italy-land { fill: rgb(31 58 138 / .08); stroke: #1f3a8a; stroke-width: 1.6; stroke-linejoin: round; stroke-dasharray: 1; animation: italy-draw 1.8s var(--ease-out-quart) 500ms backwards, italy-fill 600ms ease-out 1.6s backwards; }
+  @keyframes italy-draw { from { stroke-dashoffset: 1; } }
+  @keyframes italy-fill { from { fill: transparent; } }
+  .italy-sea { font-size: 11px; font-style: italic; letter-spacing: 0.18em; text-transform: uppercase; fill: rgb(31 58 138 / .4); }
+  .italy-city circle { fill: #1f3a8a; }
+  .italy-city text { font-size: 12px; font-weight: 700; fill: #1f3a8a; }
+  .italy-pin { fill: #b8322a; animation: pin-drop 520ms cubic-bezier(.2, .9, .3, 1.3) 1.7s backwards; }
+  @keyframes pin-drop { from { opacity: 0; translate: 0 -10px; } }
+  .italy-pin-label { font-size: 22px; font-weight: 900; font-stretch: 115%; fill: #b8322a; }
+  .italy-pin-sub { font-size: 11px; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; fill: #b8322a; }
+  .italy-leader { fill: none; stroke: #b8322a; stroke-width: 1.6; }
+  .italy-pulse { fill: none; stroke: #b8322a; stroke-width: 2; animation: pin-pulse 2s ease-out 2.2s infinite; }
+  @keyframes pin-pulse { from { scale: 0.4; opacity: 0.9; } to { scale: 2.4; opacity: 0; } }
+  .stamp-soon-small { position: absolute; right: 2rem; bottom: 3.6rem; width: 9rem; height: 9rem; border-width: 4px; }
+  .stamp-soon-small span { font-size: 0.6rem; }
+  .stamp-soon-small b { margin: -0.9rem 0; font-size: 2.2rem; }
+  @media (width < 52rem) { .passport-page:first-child { min-height: 26rem; } .stamp-soon-small { right: 1.2rem; bottom: 3rem; width: 7.5rem; height: 7.5rem; } .stamp-soon-small b { font-size: 1.8rem; } }
+
   /* ---------- Photography & video: a viewfinder in the darkroom ---------- */
   .tone-darkroom { color: #f6ece8; background: radial-gradient(60rem 34rem at 50% -10%, rgb(200 30 20 / .45), transparent 70%), #140505; }
   .tone-darkroom .story-close { background: var(--color-paper); color: var(--color-ink); }
@@ -317,6 +338,6 @@
 
   @media (prefers-reduced-motion: reduce) {
     .enter, .lift .plate, .route path { animation: none; }
-    .cube3d, .stamp-soon, .rec-dot, .vf-focus { animation: none; }
+    .cube3d, .stamp-soon, .rec-dot, .vf-focus, .italy-land, .italy-pin, .italy-pulse { animation: none; }
   }
 }
