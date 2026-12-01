@@ -10,20 +10,20 @@ import { Icon } from './ui'
 
 
 /* Each story opens in the material of the object it came from. */
-type Tone = 'card' | 'paper' | 'highlight' | 'screen' | 'album' | 'iron'
+type Tone = 'card' | 'paper' | 'highlight' | 'screen' | 'album' | 'track' | 'rubber' | 'counter' | 'library' | 'mat' | 'road' | 'map' | 'wall' | 'cork'
 const stories: Record<StoryId, { title: string; tone: Tone; body: (focus?: string) => ReactNode }> = {
-  about: { title: 'About', tone: 'paper', body: () => <About /> },
+  about: { title: 'About', tone: 'wall', body: () => <About /> },
   work: { title: 'Work', tone: 'screen', body: (focus) => <Work focus={focus} /> },
-  experience: { title: 'Experience', tone: 'card', body: () => <Experience /> },
+  experience: { title: 'Experience', tone: 'cork', body: () => <Experience /> },
   life: { title: 'Life', tone: 'album', body: () => <Life /> },
   contact: { title: 'Contact', tone: 'highlight', body: () => <Contact /> },
-  running: { title: 'Running', tone: 'paper', body: () => <Running /> },
-  lifting: { title: 'Lifting', tone: 'iron', body: () => <Lifting /> },
-  baking: { title: 'Baking', tone: 'card', body: () => <Baking /> },
-  reading: { title: 'Reading', tone: 'paper', body: () => <Reading /> },
-  cubing: { title: 'Cubing', tone: 'screen', body: () => <Cubing /> },
-  bus: { title: 'Driving for UTS', tone: 'card', body: () => <Bus /> },
-  trips: { title: 'Road trips', tone: 'album', body: () => <Trips /> },
+  running: { title: 'Running', tone: 'track', body: () => <Running /> },
+  lifting: { title: 'Lifting', tone: 'rubber', body: () => <Lifting /> },
+  baking: { title: 'Baking', tone: 'counter', body: () => <Baking /> },
+  reading: { title: 'Reading', tone: 'library', body: () => <Reading /> },
+  cubing: { title: 'Cubing', tone: 'mat', body: () => <Cubing /> },
+  bus: { title: 'Driving for UTS', tone: 'road', body: () => <Bus /> },
+  trips: { title: 'Road trips', tone: 'map', body: () => <Trips /> },
 }
 const isStory = (value: string): value is StoryId => value in stories
 
@@ -245,9 +245,12 @@ export function StoryProvider({ children }: { children: ReactNode }) {
         <div ref={scrimRef} className="story-scrim" aria-hidden="true" />
         <div ref={panelRef} className={`story-panel tone-${story?.tone ?? 'paper'}`}>
           <div ref={contentRef}>
-            <button type="button" className="story-close" onClick={requestClose}>
-              <Icon name="close" className="size-4" />Back to the room
-            </button>
+            {/* A zero-height sticky bar, so the button stays in the corner without pushing or narrowing the page. */}
+            <div className="story-close-bar">
+              <button type="button" className="story-close" onClick={requestClose}>
+                <Icon name="close" className="size-4" />Back to the room
+              </button>
+            </div>
             {story?.body(focus)}
           </div>
         </div>
